@@ -356,10 +356,6 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/rust_packages" TYPE FILE FILES "/home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins/ament_cmake_index/share/ament_index/resource_index/rust_packages/hector_gazebo_plugins")
-endif()
-
-if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/hector_gazebo_plugins" TYPE DIRECTORY FILES "/home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins/rosidl_generator_rs/hector_gazebo_plugins/rust")
 endif()
 

@@ -2,8 +2,6 @@ file(REMOVE_RECURSE
   "../rosidl_generator_rs/slg_msgs/rust/Cargo.toml"
   "../rosidl_generator_rs/slg_msgs/rust/build.rs"
   "../rosidl_generator_rs/slg_msgs/rust/src/lib.rs"
-  "../rosidl_generator_rs/slg_msgs/rust/src/msg.rs"
-  "../rosidl_generator_rs/slg_msgs/rust/src/msg/rmw.rs"
   "CMakeFiles/slg_msgs__rs"
 )
 

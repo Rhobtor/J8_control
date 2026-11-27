@@ -1,0 +1,153 @@
+[0.437s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_sensor_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_sensor_pkg -- -j16 -l16
+[0.842s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.842s] -- Found gazebo_dev: 3.9.0 (/opt/ros/humble/share/gazebo_dev/cmake)
+[0.842s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.844s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.844s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.845s] -- Searching for dependencies of ignition-math6
+[0.845s] -- Looking for OGRE...
+[0.845s] -- Found Ogre Ghadamon (1.9.0)
+[0.845s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.846s] -- Looking for OGRE_Paging...
+[0.847s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.847s] -- Looking for OGRE_Terrain...
+[0.847s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.847s] -- Looking for OGRE_Property...
+[0.847s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.847s] -- Looking for OGRE_RTShaderSystem...
+[0.847s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.847s] -- Looking for OGRE_Volume...
+[0.847s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.847s] -- Looking for OGRE_Overlay...
+[0.848s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[1.054s] -- Looking for ignition-math6 -- found version 6.16.0
+[1.057s] -- Looking for ignition-transport8 -- found version 8.2.1
+[1.057s] -- Searching for dependencies of ignition-transport8
+[1.095s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[1.117s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.119s] -- Checking for module 'libzmq >= 4'
+[1.139s] --   Found libzmq , version 4.3.4
+[1.200s] -- Checking for module 'uuid'
+[1.215s] --   Found uuid, version 2.37.2
+[1.261s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.262s] -- Searching for dependencies of ignition-msgs5
+[1.298s] -- Looking for ignition-math6 -- found version 6.16.0
+[1.305s] -- Checking for module 'tinyxml2'
+[1.324s] --   Found tinyxml2, version 9.0.0
+[1.363s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.364s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.365s] -- Searching for dependencies of ignition-common3
+[1.365s] -- Looking for dlfcn.h - found
+[1.365s] -- Looking for libdl - found
+[1.383s] -- Searching for <ignition-common3> component [graphics]
+[1.384s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[1.385s] -- Searching for dependencies of ignition-common3-graphics
+[1.386s] -- Looking for ignition-math6 -- found version 6.16.0
+[1.388s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[1.389s] -- Searching for dependencies of ignition-fuel_tools4
+[1.451s] -- Checking for module 'jsoncpp'
+[1.471s] --   Found jsoncpp, version 1.9.5
+[1.522s] -- Checking for module 'libzip'
+[1.537s] --   Found libzip, version 1.7.3
+[1.580s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.581s] -- Looking for ignition-math6 -- found version 6.16.0
+[1.581s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.585s] -- Gazebo version: 11.10
+[1.586s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[1.617s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.622s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.635s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.648s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.673s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.735s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.747s] -- Found rmw_cyclonedds_cpp: 1.3.6 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[1.781s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.889s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.923s] -- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.966s] -- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+[1.999s] -- Found tf2_geometry_msgs: 0.25.24 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[2.034s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.034s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.544s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.867s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.455s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.462s] -- Configured cppcheck include dirs: /home/rhobtor/PHD/j8_control/J8_control/src/gazebo_sim_pkgs/fix_position_pkg/include;$<BUILD_INTERFACE:/home/rhobtor/PHD/j8_control/J8_control/src/gazebo_sim_pkgs/fix_position_pkg/include>
+[3.462s] -- Configured cppcheck exclude dirs and/or files: 
+[3.469s] -- Added test 'lint_cmake' to check CMake code style
+[3.486s] -- Added test 'uncrustify' to check C / C++ code style
+[3.487s] -- Configured uncrustify additional arguments: 
+[3.488s] -- Added test 'xmllint' to check XML markup files
+[3.497s] -- Configuring done
+[4.226s] -- Generating done
+[4.392s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_sensor_pkg
+[4.734s] [35m[1mConsolidate compiler generated dependencies of target gazebo_ros_gps_sensor_mod[0m
+[4.747s] [35m[1mConsolidate compiler generated dependencies of target gazebo_ros_fixposition_plugin[0m
+[4.751s] [35m[1mConsolidate compiler generated dependencies of target gazebo_ros_imu_sensor_mod[0m
+[5.211s] [ 16%] [32mBuilding CXX object CMakeFiles/gazebo_ros_gps_sensor_mod.dir/src/gazebo_ros_fixposition_gps_sensor.cpp.o[0m
+[5.221s] [ 33%] [32mBuilding CXX object CMakeFiles/gazebo_ros_fixposition_plugin.dir/src/gazebo_ros_fixposition.cpp.o[0m
+[5.253s] [ 50%] [32mBuilding CXX object CMakeFiles/gazebo_ros_imu_sensor_mod.dir/src/gazebo_ros_fixposition_imu_sensor.cpp.o[0m
+[16.971s] In file included from [01m[K/home/rhobtor/PHD/j8_control/J8_control/src/gazebo_sim_pkgs/fix_position_pkg/src/gazebo_ros_fixposition_imu_sensor.cpp:29[m[K:
+[16.971s] [01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+[16.971s]    35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+[16.971s]       |  [01;35m[K^~~~~~~[m[K
+[34.338s] [01m[K/home/rhobtor/PHD/j8_control/J8_control/src/gazebo_sim_pkgs/fix_position_pkg/src/gazebo_ros_fixposition_gps_sensor.cpp:[m[K In member function ‘[01m[Kvirtual void gazebo_plugins::GazeboRosGpsSensor::Load(gazebo::sensors::SensorPtr, sdf::v9::ElementPtr)[m[K’:
+[34.338s] [01m[K/home/rhobtor/PHD/j8_control/J8_control/src/gazebo_sim_pkgs/fix_position_pkg/src/gazebo_ros_fixposition_gps_sensor.cpp:92:9:[m[K [01;35m[Kwarning: [m[Ktypedef ‘[01m[Kusing SNT = enum gazebo::sensors::SensorNoiseType[m[K’ locally defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-local-typedefs-Wunused-local-typedefs]8;;[m[K]
+[34.338s]    92 |   using [01;35m[KSNT[m[K = gazebo::sensors::SensorNoiseType;
+[34.338s]       |         [01;35m[K^~~[m[K
+[36.356s] [01m[K/home/rhobtor/PHD/j8_control/J8_control/src/gazebo_sim_pkgs/fix_position_pkg/src/gazebo_ros_fixposition_imu_sensor.cpp:[m[K In member function ‘[01m[Kvoid gazebo_plugins::GazeboRosImuSensorPrivate::OnUpdate()[m[K’:
+[36.356s] [01m[K/home/rhobtor/PHD/j8_control/J8_control/src/gazebo_sim_pkgs/fix_position_pkg/src/gazebo_ros_fixposition_imu_sensor.cpp:161:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knav_orientation[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[36.356s]   161 |   float [01;35m[Knav_orientation[m[K = 10000*deg_orientation;
+[36.357s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[43.100s] [ 66%] [32m[1mLinking CXX shared library libgazebo_ros_gps_sensor_mod.so[0m
+[43.911s] [ 66%] Built target gazebo_ros_gps_sensor_mod
+[44.989s] [ 83%] [32m[1mLinking CXX shared library libgazebo_ros_imu_sensor_mod.so[0m
+[45.842s] [ 83%] Built target gazebo_ros_imu_sensor_mod
+[56.019s] [100%] [32m[1mLinking CXX shared library libgazebo_ros_fixposition_plugin.so[0m
+[56.952s] [100%] Built target gazebo_ros_fixposition_plugin
+[56.966s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_sensor_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_sensor_pkg -- -j16 -l16
+[56.969s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_sensor_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_sensor_pkg
+[56.972s] -- Install configuration: ""
+[56.972s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/environment/library_path.sh
+[56.973s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/environment/library_path.dsv
+[56.973s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/lib/libgazebo_ros_fixposition_plugin.so
+[56.998s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/lib/libgazebo_ros_fixposition_plugin.so" to ""
+[56.998s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/lib/libgazebo_ros_imu_sensor_mod.so
+[57.002s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/lib/libgazebo_ros_imu_sensor_mod.so" to ""
+[57.003s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/lib/libgazebo_ros_gps_sensor_mod.so
+[57.008s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/lib/libgazebo_ros_gps_sensor_mod.so" to ""
+[57.008s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//urdf
+[57.008s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//urdf/fixposition_main.xacro
+[57.009s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//urdf/fixposition_sensor.xacro
+[57.009s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//urdf/fixposition_holder.xacro
+[57.009s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes
+[57.009s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Central_fixposition_holder.STL
+[57.009s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Front_camera.STL
+[57.009s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Fixposition_lower_case.STL
+[57.009s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Central_fixposition_feet.STL
+[57.009s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Right_fixposition_holder.STL
+[57.009s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Left_fixposition_holder.STL
+[57.010s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Fix_position_metal_frame.STL
+[57.010s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Fix_position_left_antenna.STL
+[57.010s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Fixposition_right_antenna.STL
+[57.010s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Left_fixposition_feet.STL
+[57.010s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Fixposition_camera.STL
+[57.010s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Fixposition_upper_case.STL
+[57.010s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Right_fixposition_feet.STL
+[57.010s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg//meshes/Fixposion_base.STL
+[57.010s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/ament_index/resource_index/package_run_dependencies/fixposition_sensor_pkg
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/ament_index/resource_index/parent_prefix_path/fixposition_sensor_pkg
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/environment/ament_prefix_path.sh
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/environment/ament_prefix_path.dsv
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/environment/path.sh
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/environment/path.dsv
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/local_setup.bash
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/local_setup.sh
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/local_setup.zsh
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/local_setup.dsv
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/package.dsv
+[57.011s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/ament_index/resource_index/packages/fixposition_sensor_pkg
+[57.012s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/cmake/ament_cmake_export_libraries-extras.cmake
+[57.012s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/cmake/fixposition_sensor_pkgConfig.cmake
+[57.013s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/cmake/fixposition_sensor_pkgConfig-version.cmake
+[57.014s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_sensor_pkg/share/fixposition_sensor_pkg/package.xml
+[57.014s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_sensor_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_sensor_pkg

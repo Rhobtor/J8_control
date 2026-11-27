@@ -246,7 +246,7 @@ ARGJ801_ctl_platform: /opt/ros/humble/lib/librosidl_typesupport_c.so
 ARGJ801_ctl_platform: /opt/ros/humble/lib/librcpputils.so
 ARGJ801_ctl_platform: /opt/ros/humble/lib/librosidl_runtime_c.so
 ARGJ801_ctl_platform: /opt/ros/humble/lib/librcutils.so
-ARGJ801_ctl_platform: /usr/local/lib/liblcm.so.1.5.1
+ARGJ801_ctl_platform: /usr/local/lib/liblcm.so.1.5.0
 ARGJ801_ctl_platform: /usr/lib/x86_64-linux-gnu/libyaml-cpp.so.0.7.0
 ARGJ801_ctl_platform: CMakeFiles/ARGJ801_ctl_platform.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable ARGJ801_ctl_platform"

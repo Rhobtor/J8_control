@@ -66,6 +66,7 @@ class ControlWidget(QWidget):
     pathControlModeChanged = Signal(str)
     demPurePursuitStatusChanged = Signal(str, bool)
     demYawInvertedChanged = Signal(bool)
+    explorationUnityChanged = Signal(bool)
 
     """
     UI:
@@ -175,6 +176,10 @@ class ControlWidget(QWidget):
         self.chk_invert_dem_yaw.setChecked(False)
         self.chk_invert_dem_yaw.toggled.connect(self.demYawInvertedChanged.emit)
         root.addWidget(self.chk_invert_dem_yaw)
+        self.chk_exploration_unity = QCheckBox('Exploración: ejes Unity (sin marcar: robot real)')
+        self.chk_exploration_unity.setChecked(False)
+        self.chk_exploration_unity.toggled.connect(self.explorationUnityChanged.emit)
+        root.addWidget(self.chk_exploration_unity)
         dem_row = QHBoxLayout()
         self.b_start_dem = QPushButton('Iniciar DEM')
         self.b_start_dem.clicked.connect(self._on_start_dem)

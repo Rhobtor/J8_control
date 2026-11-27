@@ -680,14 +680,14 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
   /usr/include/c++/11/bits/sstream.tcc \
   /opt/ros/humble/include/ament_index_cpp/ament_index_cpp/get_package_share_directory.hpp \
   /opt/ros/humble/include/ament_index_cpp/ament_index_cpp/visibility_control.h \
-  /usr/include/GeographicLib/Geocentric.hpp \
+  /usr/local/include/GeographicLib/Geocentric.hpp \
   /usr/include/c++/11/vector \
   /usr/include/c++/11/bits/stl_vector.h \
   /usr/include/c++/11/bits/stl_bvector.h \
   /usr/include/c++/11/bits/vector.tcc \
-  /usr/include/GeographicLib/Constants.hpp \
-  /usr/include/GeographicLib/Config.h \
-  /usr/include/GeographicLib/Math.hpp \
+  /usr/local/include/GeographicLib/Constants.hpp \
+  /usr/local/include/GeographicLib/Config.h \
+  /usr/local/include/GeographicLib/Math.hpp \
   /usr/include/c++/11/cmath \
   /usr/include/math.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
@@ -727,7 +727,7 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
   /usr/include/c++/11/bits/node_handle.h \
   /usr/include/c++/11/bits/unordered_map.h \
   /usr/include/c++/11/bits/erase_if.h \
-  /usr/include/GeographicLib/UTMUPS.hpp \
+  /usr/local/include/GeographicLib/UTMUPS.hpp \
   /usr/include/c++/11/iostream \
   /usr/include/c++/11/filesystem \
   /usr/include/c++/11/bits/fs_fwd.h \
@@ -836,14 +836,7 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
   /usr/include/strings.h \
   /opt/ros/humble/include/rcutils/rcutils/snprintf.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -853,7 +846,14 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
   /opt/ros/humble/include/rmw/rmw/events_statuses/offered_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/requested_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -1434,8 +1434,6 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_value__builder.hpp:
 
-/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__type_support.hpp:
-
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__builder.hpp:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter__type_support.hpp:
@@ -1723,8 +1721,6 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 /usr/include/c++/11/utility:
 
 /usr/include/c++/11/bits/functional_hash.h:
-
-/usr/include/stdc-predef.h:
 
 /opt/ros/humble/include/tracetools/tracetools/tracetools.h:
 
@@ -2024,6 +2020,8 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 
 /usr/include/c++/11/bits/std_thread.h:
 
+/usr/include/stdint.h:
+
 /usr/include/c++/11/bits/cpp_type_traits.h:
 
 /usr/include/endian.h:
@@ -2121,6 +2119,8 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 /usr/include/x86_64-linux-gnu/bits/local_lim.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/stdbool.h:
+
+/usr/include/c++/11/string_view:
 
 /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h:
 
@@ -2249,6 +2249,8 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 /usr/include/c++/11/tr1/gamma.tcc:
 
 /opt/ros/humble/include/nav_msgs/nav_msgs/msg/rosidl_generator_cpp__visibility_control.hpp:
+
+/usr/include/c++/11/cctype:
 
 /usr/include/c++/11/iomanip:
 
@@ -2392,6 +2394,8 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 
 /usr/include/alloca.h:
 
+/usr/local/include/GeographicLib/Config.h:
+
 /opt/ros/humble/include/std_srvs/std_srvs/srv/detail/trigger__builder.hpp:
 
 /opt/ros/humble/include/rcl/rcl/types.h:
@@ -2472,10 +2476,6 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 
 /usr/include/x86_64-linux-gnu/c++/11/bits/ctype_inline.h:
 
-/usr/include/stdint.h:
-
-/usr/include/GeographicLib/UTMUPS.hpp:
-
 /usr/include/c++/11/bits/basic_ios.tcc:
 
 /usr/include/c++/11/bits/enable_special_members.h:
@@ -2505,10 +2505,6 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 /usr/include/fenv.h:
 
 /opt/ros/humble/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h:
-
-/usr/include/c++/11/string_view:
-
-/usr/include/GeographicLib/Config.h:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/set_parameters_result__type_support.hpp:
 
@@ -2884,11 +2880,19 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 
 /opt/ros/humble/include/ament_index_cpp/ament_index_cpp/visibility_control.h:
 
-/usr/include/GeographicLib/Geocentric.hpp:
+/usr/local/include/GeographicLib/Geocentric.hpp:
 
-/usr/include/c++/11/cctype:
+/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__type_support.hpp:
 
-/usr/include/GeographicLib/Math.hpp:
+/usr/local/include/GeographicLib/UTMUPS.hpp:
+
+/opt/ros/humble/include/rcl/rcl/log_level.h:
+
+/usr/include/stdc-predef.h:
+
+/usr/local/include/GeographicLib/Constants.hpp:
+
+/usr/local/include/GeographicLib/Math.hpp:
 
 /usr/include/c++/11/charconv:
 
@@ -2910,8 +2914,6 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/set_parameters__traits.hpp:
 
-/usr/include/GeographicLib/Constants.hpp:
-
 /opt/ros/humble/include/rcutils/rcutils/types/rcutils_ret.h:
 
 /opt/ros/humble/include/rmw/rmw/init_options.h:
@@ -2926,25 +2928,11 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 
 /opt/ros/humble/include/rmw/rmw/visibility_control.h:
 
-/opt/ros/humble/include/rcl/rcl/log_level.h:
-
 /opt/ros/humble/include/rcl/rcl/macros.h:
 
 /opt/ros/humble/include/rcutils/rcutils/error_handling.h:
 
 /usr/include/c++/11/stdlib.h:
-
-/opt/ros/humble/include/rcutils/rcutils/types.h:
-
-/opt/ros/humble/include/rcutils/rcutils/types/hash_map.h:
-
-/opt/ros/humble/include/rcutils/rcutils/qsort.h:
-
-/opt/ros/humble/include/rclcpp/rclcpp/detail/rmw_implementation_specific_subscription_payload.hpp:
-
-/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
-
-/opt/ros/humble/include/rmw/rmw/rmw.h:
 
 /usr/include/x86_64-linux-gnu/c++/11/bits/gthr.h:
 
@@ -2967,6 +2955,18 @@ CMakeFiles/path_manager_node.dir/src/path_manager.cpp.o: /home/rhobtor/PHD/j8_co
 /opt/ros/humble/include/rmw/rmw/events_statuses/offered_deadline_missed.h:
 
 /opt/ros/humble/include/rmw/rmw/events_statuses/requested_deadline_missed.h:
+
+/opt/ros/humble/include/rcutils/rcutils/types.h:
+
+/opt/ros/humble/include/rcutils/rcutils/types/hash_map.h:
+
+/opt/ros/humble/include/rcutils/rcutils/qsort.h:
+
+/opt/ros/humble/include/rclcpp/rclcpp/detail/rmw_implementation_specific_subscription_payload.hpp:
+
+/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
+
+/opt/ros/humble/include/rmw/rmw/rmw.h:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/set_parameters.hpp:
 

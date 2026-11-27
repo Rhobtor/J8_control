@@ -1,0 +1,24 @@
+[0.036s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf -- -j16 -l16
+[0.849s] -- Configuring done
+[0.849s] -- Generating done
+[0.849s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf
+[0.849s] [35m[1mConsolidate compiler generated dependencies of target fixposition_gnss_tf[0m
+[0.849s] [ 50%] [32mBuilding CXX object CMakeFiles/fixposition_gnss_tf.dir/src/gnss_tf.cpp.o[0m
+[3.257s] [100%] [32m[1mLinking CXX shared library libfixposition_gnss_tf.so[0m
+[3.551s] [100%] Built target fixposition_gnss_tf
+[3.990s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf -- -j16 -l16
+[3.991s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf
+[8.771s] -- Install configuration: "Release"
+[8.771s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/./include
+[8.771s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/./include/fixposition_gnss_tf
+[8.771s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/./include/fixposition_gnss_tf/gnss_tf.hpp
+[8.771s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/libfixposition_gnss_tf.so
+[8.772s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/libfixposition_gnss_tf.so
+[8.772s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/cmake/fixposition_gnss_tf/fixposition_gnss_tf-targets.cmake
+[8.773s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/cmake/fixposition_gnss_tf/fixposition_gnss_tf-targets-release.cmake
+[8.773s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/include/fixposition_gnss_tf
+[8.774s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/include/fixposition_gnss_tf/gnss_tf.hpp
+[8.775s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/share/fixposition_gnss_tf/package.xml
+[8.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/cmake/fixposition_gnss_tf/fixposition_gnss_tf-config.cmake
+[8.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/cmake/fixposition_gnss_tf/fixposition_gnss_tf-config-version.cmake
+[8.813s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf

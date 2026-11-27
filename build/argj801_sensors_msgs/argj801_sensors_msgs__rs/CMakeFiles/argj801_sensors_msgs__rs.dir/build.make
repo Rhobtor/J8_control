@@ -69,13 +69,14 @@ include argj801_sensors_msgs__rs/CMakeFiles/argj801_sensors_msgs__rs.dir/progres
 argj801_sensors_msgs__rs/CMakeFiles/argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs
 argj801_sensors_msgs__rs/CMakeFiles/argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/build.rs
 argj801_sensors_msgs__rs/CMakeFiles/argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/Cargo.toml
-argj801_sensors_msgs__rs/CMakeFiles/argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/src/msg.rs
-argj801_sensors_msgs__rs/CMakeFiles/argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/src/msg/rmw.rs
 
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/lib/rosidl_generator_rs/rosidl_generator_rs
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action.rs.em
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action/rmw.rs.em
+rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/build.rs.em
+rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/Cargo.toml.em
+rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/lib.rs.em
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg.rs.em
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg/rmw.rs.em
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/srv.rs.em
@@ -84,8 +85,6 @@ rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/msg_rmw.rs.em
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_idiomatic.rs.em
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
-rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: rosidl_adapter/argj801_sensors_msgs/msg/MotorTelemetry.idl
-rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: rosidl_adapter/argj801_sensors_msgs/msg/Odometer.idl
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: rosidl_adapter/argj801_sensors_msgs/msg/MotorTelemetry.idl
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: rosidl_adapter/argj801_sensors_msgs/msg/Odometer.idl
 rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs: /opt/ros/humble/share/std_msgs/msg/Bool.idl
@@ -129,18 +128,10 @@ rosidl_generator_rs/argj801_sensors_msgs/rust/build.rs: rosidl_generator_rs/argj
 rosidl_generator_rs/argj801_sensors_msgs/rust/Cargo.toml: rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/argj801_sensors_msgs/rust/Cargo.toml
 
-rosidl_generator_rs/argj801_sensors_msgs/rust/src/msg.rs: rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/argj801_sensors_msgs/rust/src/msg.rs
-
-rosidl_generator_rs/argj801_sensors_msgs/rust/src/msg/rmw.rs: rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/argj801_sensors_msgs/rust/src/msg/rmw.rs
-
 argj801_sensors_msgs__rs: argj801_sensors_msgs__rs/CMakeFiles/argj801_sensors_msgs__rs
 argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/Cargo.toml
 argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/build.rs
 argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/src/lib.rs
-argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/src/msg.rs
-argj801_sensors_msgs__rs: rosidl_generator_rs/argj801_sensors_msgs/rust/src/msg/rmw.rs
 argj801_sensors_msgs__rs: argj801_sensors_msgs__rs/CMakeFiles/argj801_sensors_msgs__rs.dir/build.make
 .PHONY : argj801_sensors_msgs__rs
 

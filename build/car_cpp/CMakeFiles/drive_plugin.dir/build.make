@@ -265,7 +265,7 @@ libdrive_plugin.so: /usr/lib/x86_64-linux-gnu/libignition-common3.so.3.14.0
 libdrive_plugin.so: /usr/lib/x86_64-linux-gnu/libuuid.so
 libdrive_plugin.so: /usr/lib/x86_64-linux-gnu/libuuid.so
 libdrive_plugin.so: /usr/lib/x86_64-linux-gnu/libignition-msgs5.so.5.8.1
-libdrive_plugin.so: /usr/lib/x86_64-linux-gnu/libignition-math6.so.6.17.0
+libdrive_plugin.so: /usr/lib/x86_64-linux-gnu/libignition-math6.so.6.16.0
 libdrive_plugin.so: /usr/lib/x86_64-linux-gnu/libprotobuf.so
 libdrive_plugin.so: CMakeFiles/drive_plugin.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/rhobtor/PHD/j8_control/J8_control/build/car_cpp/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libdrive_plugin.so"

@@ -356,10 +356,6 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/rust_packages" TYPE FILE FILES "/home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform_interfaces/ament_cmake_index/share/ament_index/resource_index/rust_packages/argj801_ctl_platform_interfaces")
-endif()
-
-if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/argj801_ctl_platform_interfaces" TYPE DIRECTORY FILES "/home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform_interfaces/rosidl_generator_rs/argj801_ctl_platform_interfaces/rust")
 endif()
 

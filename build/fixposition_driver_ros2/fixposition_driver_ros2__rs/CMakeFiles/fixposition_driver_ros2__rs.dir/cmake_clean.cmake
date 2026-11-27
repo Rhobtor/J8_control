@@ -2,8 +2,6 @@ file(REMOVE_RECURSE
   "../rosidl_generator_rs/fixposition_driver_ros2/rust/Cargo.toml"
   "../rosidl_generator_rs/fixposition_driver_ros2/rust/build.rs"
   "../rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs"
-  "../rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg.rs"
-  "../rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg/rmw.rs"
   "CMakeFiles/fixposition_driver_ros2__rs"
 )
 

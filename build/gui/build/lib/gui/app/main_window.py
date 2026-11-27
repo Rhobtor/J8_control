@@ -30,7 +30,9 @@ from PySide6.QtCore import QSize
 
 from PySide6.QtWidgets import QSizePolicy, QGridLayout
 import rclpy
+from rcl_interfaces.srv import SetParameters
 from rclpy.node import Node
+from rclpy.parameter import Parameter
 from rclpy.qos import DurabilityPolicy, QoSProfile, ReliabilityPolicy
 from std_msgs.msg import String, Float32MultiArray
 from sensor_msgs.msg import NavSatFix
@@ -663,6 +665,8 @@ class RosSide(Node):
         self._dem_lookahead_distance = 2.0
         self._dem_max_angular_speed = 0.6
         self._dem_simulation_axes = False
+        self._dem_planner_simulation_axes_applied = None
+        self._dem_planner_parameter_update_pending = False
 
         # --- Compatibilidad con GUI_pkg (parámetros y defaults) ---
         from gui.ros_api import cuadrigaGuiDefaults, cuadrigaGuiParams, namespaced
@@ -722,6 +726,7 @@ class RosSide(Node):
         self.dem_path_callback = None
         self.dem_planning_status_callback = None
         self.dem_temporal_callback = None
+        self.exploration_status_callback = None
 
         self.cli_change_fsm = self.create_client(ChangeMode, srv_change_fsm)
         self.cli_get_state = self.create_client(GetMode, srv_get_state)
@@ -747,9 +752,21 @@ class RosSide(Node):
         self._msg_String = MsgString
         self.pub_dem_goal = self.create_publisher(PoseStamped, '/dem/goal_wgs84', 10)
         self.dem_goal_retry_timer = self.create_timer(0.25, self._retry_dem_goal)
+        self.dem_planner_parameter_client = self.create_client(
+            SetParameters, '/dem_planner/set_parameters'
+        )
+        self.dem_planner_parameter_timer = self.create_timer(
+            1.0, self._sync_dem_planner_simulation_axes
+        )
         dem_path_qos = QoSProfile(depth=1)
         dem_path_qos.reliability = ReliabilityPolicy.RELIABLE
         dem_path_qos.durability = DurabilityPolicy.TRANSIENT_LOCAL
+        self.pub_exploration_area = self.create_publisher(
+            MsgString, '/exploration/area_wgs84', dem_path_qos
+        )
+        self.sub_exploration_status = self.create_subscription(
+            MsgString, '/exploration/status', self._on_exploration_status, dem_path_qos
+        )
         self.sub_dem_path = self.create_subscription(
             Path, '/dem/global_path_wgs84', self._on_dem_path, dem_path_qos
         )
@@ -809,6 +826,15 @@ class RosSide(Node):
         self.cli_config_dynamic = self.create_client(ConfigDynamicPureCtrl, srv_config_dynamic)
         self.cli_config_dynamic_la = self.create_client(ConfigDynamicLAPureCtrl, srv_config_dynamic_la)
         self.cli_config_stanley = self.create_client(ConfigStanleyCtrl, srv_config_stanley)
+
+    def send_exploration_area(self, payload: str):
+        message = self._msg_String()
+        message.data = payload
+        self.pub_exploration_area.publish(message)
+
+    def _on_exploration_status(self, message):
+        if self.exploration_status_callback is not None:
+            self.exploration_status_callback(message.data)
 
     def send_dem_goal(self, latitude: float, longitude: float):
         message = PoseStamped()
@@ -926,6 +952,53 @@ class RosSide(Node):
     def set_dem_yaw_inverted(self, enabled: bool):
         self._dem_simulation_axes = bool(enabled)
         self._dem_odom_pose = None
+        self._dem_planner_simulation_axes_applied = None
+        self._sync_dem_planner_simulation_axes()
+
+    def _sync_dem_planner_simulation_axes(self):
+        desired = self._dem_simulation_axes
+        if (
+            self._dem_planner_simulation_axes_applied == desired
+            or self._dem_planner_parameter_update_pending
+            or not self.dem_planner_parameter_client.service_is_ready()
+        ):
+            return
+
+        self._dem_planner_parameter_update_pending = True
+        request = SetParameters.Request()
+        request.parameters = [
+            Parameter(
+                'simulation_axes', Parameter.Type.BOOL, desired
+            ).to_parameter_msg(),
+        ]
+        future = self.dem_planner_parameter_client.call_async(request)
+        future.add_done_callback(
+            lambda completed, requested=desired: self._on_dem_planner_simulation_axes_set(
+                completed, requested
+            )
+        )
+
+    def _on_dem_planner_simulation_axes_set(self, future, requested: bool):
+        self._dem_planner_parameter_update_pending = False
+        try:
+            response = future.result()
+        except Exception as error:
+            self.get_logger().error(
+                f'No se pudo configurar simulation_axes en /dem_planner: {error}'
+            )
+            return
+
+        failures = [result.reason for result in response.results if not result.successful]
+        if failures:
+            self.get_logger().error(
+                'El planificador DEM rechazó simulation_axes='
+                f'{requested}: {"; ".join(reason or "sin motivo" for reason in failures)}'
+            )
+            return
+
+        self._dem_planner_simulation_axes_applied = requested
+        mode = 'Unity' if requested else 'robot real'
+        self.get_logger().info(f'Planificador DEM configurado para {mode}')
 
     def start_dem_pure_pursuit(self, cfg: dict) -> bool:
         if not self._dem_local_path or (self._dem_request_id and not self._dem_planning_ready):
@@ -1431,6 +1504,7 @@ class MainWindow(QMainWindow):
     _requestDemPathUpdate = Signal(object)
     _requestDemPlanningStatus = Signal(object)
     _requestDemTemporalUpdate = Signal(str, object)
+    _requestExplorationStatus = Signal(str)
 
     def __init__(self, defer_ros_start=True):
         super().__init__()
@@ -1498,6 +1572,7 @@ class MainWindow(QMainWindow):
         self._requestDemPathUpdate.connect(self._on_dem_path_received)
         self._requestDemPlanningStatus.connect(self._on_dem_planning_status_received)
         self._requestDemTemporalUpdate.connect(self._on_dem_temporal_received)
+        self._requestExplorationStatus.connect(self._on_exploration_status)
         self._persons_fanet_timer = QTimer(self)
         self._persons_fanet_timer.setInterval(100)
         self._persons_fanet_timer.timeout.connect(self._flush_persons_fanet_detections)
@@ -1564,12 +1639,27 @@ class MainWindow(QMainWindow):
         self.btn_plan_dem.clicked.connect(self._on_plan_dem_clicked)
         self.lbl_dem_status = QLabel('DEM: sin posición')
         self.lbl_dem_status.setMaximumWidth(170)
+        self.btn_draw_exploration = QPushButton('Dibujar zona')
+        self.btn_draw_exploration.clicked.connect(
+            lambda: self._js_call('window.beginExplorationArea();')
+        )
+        self.btn_finish_exploration = QPushButton('Terminar zona')
+        self.btn_finish_exploration.clicked.connect(
+            lambda: self._js_call('window.finishExplorationArea();')
+        )
+        self.lbl_exploration_status = QLabel('Exploración: sin zona')
+        self.btn_draw_exploration.setVisible(False)
+        self.btn_finish_exploration.setVisible(False)
+        self.lbl_exploration_status.setVisible(False)
         self.cmb_dem_view.setVisible(False)
         self.btn_plan_dem.setVisible(False)
         self.lbl_dem_status.setVisible(False)
         map_controls_row.addWidget(self.cmb_dem_view)
         map_controls_row.addWidget(self.btn_plan_dem)
         map_controls_row.addWidget(self.lbl_dem_status)
+        map_controls_row.addWidget(self.btn_draw_exploration)
+        map_controls_row.addWidget(self.btn_finish_exploration)
+        map_controls_row.addWidget(self.lbl_exploration_status)
         map_controls_row.addStretch(1)
         rv.addWidget(map_controls_bar)
 
@@ -1617,15 +1707,28 @@ class MainWindow(QMainWindow):
         self.control_tab = ControlWidget(self._ros)
         self.control_tab.pathControlModeChanged.connect(self._on_path_control_mode_changed)
         self.control_tab.demYawInvertedChanged.connect(self._on_dem_yaw_inverted_changed)
+        self.control_tab.explorationUnityChanged.connect(self._on_exploration_unity_changed)
         self.tabs.addTab(self.control_tab, 'Control')
 
     def _on_dem_yaw_inverted_changed(self, enabled: bool):
+        if bool(enabled) != self._simulation_axes_enabled and hasattr(self, 'web'):
+            self.mission_tab.set_exploration_points([])
+            if self._ros is not None:
+                self._ros.send_exploration_area('{"clear":true}')
+            self._js_call('window.clearExplorationArea();')
         self._simulation_axes_enabled = bool(enabled)
         self._simulation_heading_offset_deg = 0.0
         self.mission_tab.set_heading_offset_degrees(self._simulation_heading_offset_deg)
         self.mission_tab.set_simulation_axes_enabled(enabled)
         if self._ros is not None:
             self._ros.set_dem_yaw_inverted(enabled)
+
+    def _on_exploration_unity_changed(self, enabled: bool):
+        mode = 'unity' if enabled else 'real'
+        self.mission_tab.set_exploration_points([])
+        if self._ros is not None:
+            self._ros.send_exploration_area('{"clear":true}')
+        self._js_call(f'window.setExplorationMode({json.dumps(mode)});')
 
     def _build_tab_persons(self):
         self.persons_tab = PersonsWidget()
@@ -2412,6 +2515,7 @@ class MainWindow(QMainWindow):
         self._ros.dem_path_callback = self._requestDemPathUpdate.emit
         self._ros.dem_planning_status_callback = self._requestDemPlanningStatus.emit
         self._ros.dem_temporal_callback = self._requestDemTemporalUpdate.emit
+        self._ros.exploration_status_callback = self._requestExplorationStatus.emit
         self._exec.add_node(self._ros)
 
         self._current_namespace = ns
@@ -2523,6 +2627,7 @@ class MainWindow(QMainWindow):
         self.bridge.plannedWaypoint.connect(self.mission_tab.on_planned_from_map)
         self.bridge.mapLayerChanged.connect(self._on_map_layer_changed)
         self.bridge.demCoverageStatus.connect(self._on_dem_coverage_status)
+        self.bridge.explorationArea.connect(self._on_exploration_area)
         channel = QWebChannel(self.web.page())
         channel.registerObject("bridge", self.bridge)
         self.web.page().setWebChannel(channel)
@@ -2560,6 +2665,7 @@ class MainWindow(QMainWindow):
         if not ok:
             return
         self._load_local_dem()
+        self._on_exploration_unity_changed(self.control_tab.chk_exploration_unity.isChecked())
         self._refresh_robot_markers()
         self._flush_js_queue()
 
@@ -2568,6 +2674,61 @@ class MainWindow(QMainWindow):
         self.cmb_dem_view.setVisible(dem_selected)
         self.btn_plan_dem.setVisible(dem_selected)
         self.lbl_dem_status.setVisible(dem_selected)
+        exploration_selected = str(layer_name) == 'exploration'
+        self.btn_draw_exploration.setVisible(exploration_selected)
+        self.btn_finish_exploration.setVisible(exploration_selected)
+        self.lbl_exploration_status.setVisible(exploration_selected)
+        self.mission_tab.show_exploration_points(exploration_selected)
+
+    def _on_exploration_area(self, payload: str):
+        try:
+            data = json.loads(payload)
+        except (ValueError, TypeError):
+            self.lbl_exploration_status.setText('Exploración: zona inválida')
+            return
+        if not isinstance(data, dict):
+            self.lbl_exploration_status.setText('Exploración: zona inválida')
+            return
+        if isinstance(data.get('error'), str):
+            self.lbl_exploration_status.setText('Exploración: ' + data['error'])
+            return
+        if data.get('clear') is True:
+            self.mission_tab.set_exploration_points([])
+        else:
+            points = data.get('coordinates')
+            if (not isinstance(points, list) or not 3 <= len(points) <= 1000
+                    or any(not isinstance(point, list) or len(point) != 2
+                           or any(not isinstance(value, (int, float))
+                                  or isinstance(value, bool) or not math.isfinite(value)
+                                  for value in point)
+                           or not (-180 <= point[0] <= 180 and -90 <= point[1] <= 90)
+                           for point in points)):
+                self.lbl_exploration_status.setText('Exploración: zona inválida')
+                return
+            self.mission_tab.set_exploration_points(points)
+        if self._ros is None:
+            self.lbl_exploration_status.setText('Exploración: ROS no conectado')
+            return
+        if data.get('clear') is not True:
+            unity = self.control_tab.chk_exploration_unity.isChecked()
+            if unity != self._simulation_axes_enabled or data.get('mode') != ('unity' if unity else 'real'):
+                self.lbl_exploration_status.setText('Exploración: comprueba los dos selectores de ejes')
+                return
+        self._ros.send_exploration_area(payload)
+        self.lbl_exploration_status.setText(
+            'Exploración: zona borrada' if data.get('clear') is True
+            else 'Exploración: zona enviada; comprueba /exploration/status'
+        )
+
+    def _on_exploration_status(self, payload: str):
+        try:
+            status = json.loads(payload)
+            if not isinstance(status, dict) or not isinstance(status.get('detail'), str):
+                raise ValueError('estado inválido')
+        except (ValueError, TypeError):
+            self.lbl_exploration_status.setText('Exploración: estado ROS inválido')
+            return
+        self.lbl_exploration_status.setText('Exploración: ' + status['detail'])
 
     def _on_dem_view_changed(self):
         mode = self.cmb_dem_view.currentData() or 'overlay'

@@ -17,6 +17,8 @@ def ros_side():
         _dem_planning_ready=False, _dem_pending_control_config=None,
         _dem_control_config=None, _dem_local_path=[], _dem_odom_pose=None,
         _dem_odom_monotonic=0.0, _dem_last_goal_publish=0.0,
+        _dem_simulation_axes=False, _dem_planner_simulation_axes_applied=None,
+        _dem_planner_parameter_update_pending=False,
     )
     node.get_clock.return_value.now.return_value.to_msg.return_value = Time(sec=100)
     node.pub_dem_goal.get_subscription_count.return_value = 1
@@ -61,6 +63,18 @@ def test_manual_stop_cancels_queued_execution():
     node._dem_pending_control_config = {"v_forward": .5}
     main_window.RosSide.stop_dem_pure_pursuit(node)
     assert node._dem_pending_control_config is None
+
+
+def test_real_robot_mode_is_forwarded_to_dem_planner():
+    node = ros_side()
+    node.dem_planner_parameter_client.service_is_ready.return_value = True
+
+    main_window.RosSide._sync_dem_planner_simulation_axes(node)
+
+    request = node.dem_planner_parameter_client.call_async.call_args.args[0]
+    parameter = request.parameters[0]
+    assert parameter.name == 'simulation_axes'
+    assert parameter.value.bool_value is False
 
 
 def test_waiting_pose_and_arrival_have_explicit_display_states():

@@ -69,13 +69,14 @@ include path_manager_interfaces__rs/CMakeFiles/path_manager_interfaces__rs.dir/p
 path_manager_interfaces__rs/CMakeFiles/path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs
 path_manager_interfaces__rs/CMakeFiles/path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/build.rs
 path_manager_interfaces__rs/CMakeFiles/path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/Cargo.toml
-path_manager_interfaces__rs/CMakeFiles/path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/src/srv.rs
-path_manager_interfaces__rs/CMakeFiles/path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/src/srv/rmw.rs
 
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/lib/rosidl_generator_rs/rosidl_generator_rs
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action.rs.em
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action/rmw.rs.em
+rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/build.rs.em
+rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/Cargo.toml.em
+rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/lib.rs.em
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg.rs.em
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg/rmw.rs.em
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/srv.rs.em
@@ -84,14 +85,6 @@ rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/sha
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/msg_rmw.rs.em
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_idiomatic.rs.em
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
-rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/WritePathToFile.idl
-rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/ReadPathFromFile.idl
-rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/ReturnRobotPath.idl
-rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/RobotPath.idl
-rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/GetFixFramePath.idl
-rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/GetLLPath.idl
-rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/PlanPath.idl
-rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/AssistEmergency.idl
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/WritePathToFile.idl
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/ReadPathFromFile.idl
 rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs: rosidl_adapter/path_manager_interfaces/srv/ReturnRobotPath.idl
@@ -184,18 +177,10 @@ rosidl_generator_rs/path_manager_interfaces/rust/build.rs: rosidl_generator_rs/p
 rosidl_generator_rs/path_manager_interfaces/rust/Cargo.toml: rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/path_manager_interfaces/rust/Cargo.toml
 
-rosidl_generator_rs/path_manager_interfaces/rust/src/srv.rs: rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/path_manager_interfaces/rust/src/srv.rs
-
-rosidl_generator_rs/path_manager_interfaces/rust/src/srv/rmw.rs: rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/path_manager_interfaces/rust/src/srv/rmw.rs
-
 path_manager_interfaces__rs: path_manager_interfaces__rs/CMakeFiles/path_manager_interfaces__rs
 path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/Cargo.toml
 path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/build.rs
 path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs
-path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/src/srv.rs
-path_manager_interfaces__rs: rosidl_generator_rs/path_manager_interfaces/rust/src/srv/rmw.rs
 path_manager_interfaces__rs: path_manager_interfaces__rs/CMakeFiles/path_manager_interfaces__rs.dir/build.make
 .PHONY : path_manager_interfaces__rs
 

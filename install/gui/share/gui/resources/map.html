@@ -117,6 +117,56 @@
       maxZoom: 19,
       attribution: 'Tiles © Esri — Source: Esri, Maxar, Earthstar Geographics'
     });
+    var exploration = L.layerGroup([L.tileLayer(ESRI_URL, {
+      maxZoom: 19,
+      attribution: 'Tiles © Esri — Source: Esri, Maxar, Earthstar Geographics'
+    })]);
+    var explorationPoints = [];
+    var explorationShape = null;
+    var explorationDrawing = false;
+    var explorationMode = 'real';
+
+    function clearExplorationArea() {
+      explorationPoints = [];
+      explorationDrawing = false;
+      if (explorationShape) { exploration.removeLayer(explorationShape); explorationShape = null; }
+      if (bridge && bridge.onExplorationArea) bridge.onExplorationArea(JSON.stringify({clear: true}));
+    }
+
+    function redrawExplorationArea() {
+      if (explorationShape) exploration.removeLayer(explorationShape);
+      explorationShape = explorationPoints.length >= 3
+        ? L.polygon(explorationPoints, {color: '#00c77b', weight: 3, fillOpacity: 0.15})
+        : L.polyline(explorationPoints, {color: '#00c77b', weight: 3});
+      explorationShape.addTo(exploration);
+    }
+
+    window.beginExplorationArea = function () {
+      if (!map.hasLayer(exploration)) return;
+      clearExplorationArea();
+      explorationDrawing = true;
+    };
+    window.finishExplorationArea = function () {
+      if (!explorationDrawing || explorationPoints.length < 3) {
+        if (bridge && bridge.onExplorationArea) {
+          bridge.onExplorationArea(JSON.stringify({error: 'la zona necesita al menos tres vértices'}));
+        }
+        return;
+      }
+      explorationDrawing = false;
+      if (bridge && bridge.onExplorationArea) {
+        bridge.onExplorationArea(JSON.stringify({
+          mode: explorationMode,
+          coordinates: explorationPoints.map(function (p) { return [p[1], p[0]]; })
+        }));
+      }
+    };
+    window.setExplorationMode = function (mode) {
+      if (mode !== 'real' && mode !== 'unity') return;
+      if (mode !== explorationMode) clearExplorationArea();
+      explorationMode = mode;
+    };
+    window.clearExplorationArea = clearExplorationArea;
 
     var demBounds = null;
     var dem = L.layerGroup([esriDem]);
@@ -331,7 +381,8 @@
       'OSM': osm,
       'Satélite (Esri)': esriSat,
       'DEM': dem,
-      'DEM temporal': demTemporal
+      'DEM temporal': demTemporal,
+      'Exploración': exploration
     };
     L.control.layers(baseMaps, {}, { position: 'topright', collapsed: false }).addTo(map);
     map.on('baselayerchange', function (event) {
@@ -340,7 +391,8 @@
       }
       if (bridge && bridge.onMapLayerChanged) {
         bridge.onMapLayerChanged(
-          event.layer === dem ? 'dem' : (event.layer === demTemporal ? 'dem_temporal' : 'other')
+          event.layer === dem ? 'dem' : (event.layer === demTemporal ? 'dem_temporal' :
+          (event.layer === exploration ? 'exploration' : 'other'))
         );
       }
       var temporalLegend = document.getElementById('dem-temporal-legend');
@@ -599,6 +651,13 @@
 
     map.on('click', function (e) {
       var lat = e.latlng.lat, lon = e.latlng.lng;
+      if (map.hasLayer(exploration)) {
+        if (explorationDrawing) {
+          explorationPoints.push([lat, lon]);
+          redrawExplorationArea();
+        }
+        return;
+      }
       if ((map.hasLayer(dem) || map.hasLayer(demTemporal)) && !pointInsideDem(lat, lon)) {
         console.warn('[DEM] punto rechazado: fuera de la zona con elevación', lat, lon);
         return;
@@ -609,7 +668,16 @@
         if (bridge && bridge.onGuidedTarget) bridge.onGuidedTarget(lat, lon);
       }
     });
-    map.on('contextmenu', function () { popPlanned(); });
+    map.on('contextmenu', function () {
+      if (map.hasLayer(exploration)) {
+        if (explorationDrawing && explorationPoints.length) {
+          explorationPoints.pop();
+          redrawExplorationArea();
+        }
+        return;
+      }
+      popPlanned();
+    });
     window.addEventListener('keydown', function (ev) {
       if ((ev.ctrlKey||ev.metaKey) && String(ev.key).toLowerCase() === 'z') popPlanned();
     });

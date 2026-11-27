@@ -69,13 +69,14 @@ include security_check_interfaces__rs/CMakeFiles/security_check_interfaces__rs.d
 security_check_interfaces__rs/CMakeFiles/security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs
 security_check_interfaces__rs/CMakeFiles/security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/build.rs
 security_check_interfaces__rs/CMakeFiles/security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/Cargo.toml
-security_check_interfaces__rs/CMakeFiles/security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/src/srv.rs
-security_check_interfaces__rs/CMakeFiles/security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/src/srv/rmw.rs
 
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/lib/rosidl_generator_rs/rosidl_generator_rs
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action.rs.em
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action/rmw.rs.em
+rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/build.rs.em
+rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/Cargo.toml.em
+rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/lib.rs.em
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg.rs.em
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg/rmw.rs.em
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/srv.rs.em
@@ -84,8 +85,6 @@ rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/s
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/msg_rmw.rs.em
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_idiomatic.rs.em
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
-rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: rosidl_adapter/security_check_interfaces/srv/PasswordCheck.idl
-rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: rosidl_adapter/security_check_interfaces/srv/GetSecurityCheckStatus.idl
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: rosidl_adapter/security_check_interfaces/srv/PasswordCheck.idl
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: rosidl_adapter/security_check_interfaces/srv/GetSecurityCheckStatus.idl
 rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs: /opt/ros/humble/share/std_msgs/msg/Bool.idl
@@ -129,17 +128,9 @@ rosidl_generator_rs/security_check_interfaces/rust/build.rs: rosidl_generator_rs
 rosidl_generator_rs/security_check_interfaces/rust/Cargo.toml: rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/security_check_interfaces/rust/Cargo.toml
 
-rosidl_generator_rs/security_check_interfaces/rust/src/srv.rs: rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/security_check_interfaces/rust/src/srv.rs
-
-rosidl_generator_rs/security_check_interfaces/rust/src/srv/rmw.rs: rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/security_check_interfaces/rust/src/srv/rmw.rs
-
 security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/Cargo.toml
 security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/build.rs
 security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs
-security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/src/srv.rs
-security_check_interfaces__rs: rosidl_generator_rs/security_check_interfaces/rust/src/srv/rmw.rs
 security_check_interfaces__rs: security_check_interfaces__rs/CMakeFiles/security_check_interfaces__rs
 security_check_interfaces__rs: security_check_interfaces__rs/CMakeFiles/security_check_interfaces__rs.dir/build.make
 .PHONY : security_check_interfaces__rs

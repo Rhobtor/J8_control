@@ -317,14 +317,7 @@ CMakeFiles/ublox_gps_node.dir/src/node_main.cpp.o: /home/rhobtor/PHD/j8_control/
   /usr/include/strings.h \
   /opt/ros/humble/include/rcutils/rcutils/snprintf.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -334,7 +327,14 @@ CMakeFiles/ublox_gps_node.dir/src/node_main.cpp.o: /home/rhobtor/PHD/j8_control/
   /opt/ros/humble/include/rmw/rmw/events_statuses/offered_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/requested_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -2212,6 +2212,20 @@ CMakeFiles/ublox_gps_node.dir/src/node_main.cpp.o: /home/rhobtor/PHD/j8_control/
 
 /home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/include/ublox_msgs/ublox_msgs/msg/detail/mga_gal__builder.hpp:
 
+/home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/ublox/ublox_gps/include/ublox_gps/raw_data_pa.hpp:
+
+/opt/ros/humble/include/rclcpp/rclcpp/experimental/buffers/ring_buffer_implementation.hpp:
+
+/usr/include/asio/detail/work_dispatcher.hpp:
+
+/opt/ros/humble/include/rcl/rcl/error_handling.h:
+
+/opt/ros/humble/include/rclcpp/rclcpp/detail/rmw_implementation_specific_subscription_payload.hpp:
+
+/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
+
+/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/include/ublox_msgs/ublox_msgs/msg/detail/mon_hw6__builder.hpp:
+
 /opt/ros/humble/include/rmw/rmw/events_statuses/requested_deadline_missed.h:
 
 /opt/ros/humble/include/rmw/rmw/events_statuses/offered_deadline_missed.h:
@@ -2246,27 +2260,13 @@ CMakeFiles/ublox_gps_node.dir/src/node_main.cpp.o: /home/rhobtor/PHD/j8_control/
 
 /usr/include/x86_64-linux-gnu/c++/11/bits/cxxabi_tweaks.h:
 
-/usr/include/x86_64-linux-gnu/c++/11/bits/gthr.h:
-
-/usr/include/c++/11/bits/list.tcc:
-
-/home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/ublox/ublox_gps/include/ublox_gps/raw_data_pa.hpp:
-
-/opt/ros/humble/include/rclcpp/rclcpp/experimental/buffers/ring_buffer_implementation.hpp:
-
-/usr/include/asio/detail/work_dispatcher.hpp:
-
-/opt/ros/humble/include/rcl/rcl/error_handling.h:
-
-/opt/ros/humble/include/rclcpp/rclcpp/detail/rmw_implementation_specific_subscription_payload.hpp:
-
-/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
+/opt/ros/humble/include/rcutils/rcutils/types/string_array.h:
 
 /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h:
 
-/opt/ros/humble/include/rcutils/rcutils/types/string_array.h:
+/usr/include/x86_64-linux-gnu/c++/11/bits/gthr.h:
 
-/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/include/ublox_msgs/ublox_msgs/msg/detail/mon_hw6__builder.hpp:
+/usr/include/c++/11/bits/list.tcc:
 
 /usr/include/c++/11/variant:
 

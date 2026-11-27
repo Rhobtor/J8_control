@@ -9,6 +9,7 @@ class MapBridge(QObject):
     removeWaypointIndex = Signal(int)
     mapLayerChanged = Signal(str)
     demCoverageStatus = Signal(str, bool)
+    explorationArea = Signal(str)
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -41,3 +42,7 @@ class MapBridge(QObject):
     @Slot(str, bool)
     def onDemCoverageStatus(self, message: str, valid: bool):
         self.demCoverageStatus.emit(str(message), bool(valid))
+
+    @Slot(str)
+    def onExplorationArea(self, payload: str):
+        self.explorationArea.emit(str(payload))

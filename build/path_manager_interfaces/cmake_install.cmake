@@ -356,10 +356,6 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/rust_packages" TYPE FILE FILES "/home/rhobtor/PHD/j8_control/J8_control/build/path_manager_interfaces/ament_cmake_index/share/ament_index/resource_index/rust_packages/path_manager_interfaces")
-endif()
-
-if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/path_manager_interfaces" TYPE DIRECTORY FILES "/home/rhobtor/PHD/j8_control/J8_control/build/path_manager_interfaces/rosidl_generator_rs/path_manager_interfaces/rust")
 endif()
 

@@ -69,13 +69,14 @@ include car_interfaces__rs/CMakeFiles/car_interfaces__rs.dir/progress.make
 car_interfaces__rs/CMakeFiles/car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/src/lib.rs
 car_interfaces__rs/CMakeFiles/car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/build.rs
 car_interfaces__rs/CMakeFiles/car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/Cargo.toml
-car_interfaces__rs/CMakeFiles/car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/src/msg.rs
-car_interfaces__rs/CMakeFiles/car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/src/msg/rmw.rs
 
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/lib/rosidl_generator_rs/rosidl_generator_rs
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action.rs.em
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action/rmw.rs.em
+rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/build.rs.em
+rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/Cargo.toml.em
+rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/lib.rs.em
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg.rs.em
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg/rmw.rs.em
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/srv.rs.em
@@ -84,7 +85,6 @@ rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/msg_rmw.rs.em
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_idiomatic.rs.em
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
-rosidl_generator_rs/car_interfaces/rust/src/lib.rs: rosidl_adapter/car_interfaces/msg/Graph.idl
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: rosidl_adapter/car_interfaces/msg/Graph.idl
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/geometry_msgs/msg/Accel.idl
 rosidl_generator_rs/car_interfaces/rust/src/lib.rs: /opt/ros/humble/share/geometry_msgs/msg/AccelStamped.idl
@@ -160,18 +160,10 @@ rosidl_generator_rs/car_interfaces/rust/build.rs: rosidl_generator_rs/car_interf
 rosidl_generator_rs/car_interfaces/rust/Cargo.toml: rosidl_generator_rs/car_interfaces/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/car_interfaces/rust/Cargo.toml
 
-rosidl_generator_rs/car_interfaces/rust/src/msg.rs: rosidl_generator_rs/car_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/car_interfaces/rust/src/msg.rs
-
-rosidl_generator_rs/car_interfaces/rust/src/msg/rmw.rs: rosidl_generator_rs/car_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/car_interfaces/rust/src/msg/rmw.rs
-
 car_interfaces__rs: car_interfaces__rs/CMakeFiles/car_interfaces__rs
 car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/Cargo.toml
 car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/build.rs
 car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/src/lib.rs
-car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/src/msg.rs
-car_interfaces__rs: rosidl_generator_rs/car_interfaces/rust/src/msg/rmw.rs
 car_interfaces__rs: car_interfaces__rs/CMakeFiles/car_interfaces__rs.dir/build.make
 .PHONY : car_interfaces__rs
 

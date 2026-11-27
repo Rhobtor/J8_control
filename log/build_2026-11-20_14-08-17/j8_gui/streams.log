@@ -1,0 +1,43 @@
+[2.497s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/src/test_gui_j8/src/j8_gui': PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/j8_gui build --build-base /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build install --record /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/install.log --install-scripts $base/lib/j8_gui --single-version-externally-managed install_data
+[2.874s] running egg_info
+[2.893s] writing ../../../../build/j8_gui/j8_gui.egg-info/PKG-INFO
+[2.894s] writing dependency_links to ../../../../build/j8_gui/j8_gui.egg-info/dependency_links.txt
+[2.894s] writing entry points to ../../../../build/j8_gui/j8_gui.egg-info/entry_points.txt
+[2.895s] writing requirements to ../../../../build/j8_gui/j8_gui.egg-info/requires.txt
+[2.895s] writing top-level names to ../../../../build/j8_gui/j8_gui.egg-info/top_level.txt
+[2.932s] reading manifest file '../../../../build/j8_gui/j8_gui.egg-info/SOURCES.txt'
+[2.933s] writing manifest file '../../../../build/j8_gui/j8_gui.egg-info/SOURCES.txt'
+[2.934s] running build
+[2.934s] running build_py
+[2.934s] copying j8_gui/__init__.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui
+[2.934s] copying j8_gui/ros_api.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui
+[2.934s] copying j8_gui/gui_node.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui
+[2.935s] copying j8_gui/app/state_widget.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui/app
+[2.935s] copying j8_gui/app/followzed_widget.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui/app
+[2.935s] copying j8_gui/app/__init__.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui/app
+[2.935s] copying j8_gui/app/person_manager_widget.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui/app
+[2.935s] copying j8_gui/app/map_bridge.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui/app
+[2.936s] copying j8_gui/app/geo_local.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui/app
+[2.936s] copying j8_gui/app/control_widget.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui/app
+[2.936s] copying j8_gui/app/main_window.py -> /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build/lib/j8_gui/app
+[2.936s] running install
+[2.943s] running install_lib
+[2.961s] running install_data
+[2.961s] copying resource/j8_gui -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/ament_index/resource_index/packages
+[2.961s] copying package.xml -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/j8_gui
+[2.961s] copying j8_gui/resources/map.html -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/j8_gui/resources
+[2.962s] copying resource/j8_gui -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/ament_index/resource_index/packages
+[2.962s] copying package.xml -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/j8_gui
+[2.962s] copying j8_gui/resources/map.html -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/j8_gui/resources
+[2.962s] copying j8_gui/resources/vendor/leaflet/leaflet.js -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/j8_gui/resources/vendor/leaflet
+[2.963s] copying j8_gui/resources/vendor/leaflet/leaflet.css -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/j8_gui/resources/vendor/leaflet
+[2.963s] copying j8_gui/resources/vendor/leaflet/images/marker-icon.png -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/j8_gui/resources/vendor/leaflet/images
+[2.963s] copying j8_gui/resources/vendor/leaflet/images/marker-icon-2x.png -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/j8_gui/resources/vendor/leaflet/images
+[2.963s] copying j8_gui/resources/vendor/leaflet/images/marker-shadow.png -> /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/share/j8_gui/resources/vendor/leaflet/images
+[2.963s] running install_egg_info
+[2.984s] removing '/home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/lib/python3.10/site-packages/j8_gui-0.1.0-py3.10.egg-info' (and everything under it)
+[2.984s] Copying ../../../../build/j8_gui/j8_gui.egg-info to /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/lib/python3.10/site-packages/j8_gui-0.1.0-py3.10.egg-info
+[2.986s] running install_scripts
+[3.363s] Installing gui script to /home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/lib/j8_gui
+[3.363s] writing list of installed files to '/home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/install.log'
+[3.366s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/src/test_gui_j8/src/j8_gui' returned '0': PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rhobtor/PHD/j8_control/J8_control/install/j8_gui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/j8_gui build --build-base /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/build install --record /home/rhobtor/PHD/j8_control/J8_control/build/j8_gui/install.log --install-scripts $base/lib/j8_gui --single-version-externally-managed install_data

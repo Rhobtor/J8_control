@@ -69,15 +69,14 @@ include argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_inte
 argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs
 argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/build.rs
 argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/Cargo.toml
-argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/msg.rs
-argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/msg/rmw.rs
-argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/srv.rs
-argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/srv/rmw.rs
 
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/lib/rosidl_generator_rs/rosidl_generator_rs
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action.rs.em
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action/rmw.rs.em
+rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/build.rs.em
+rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/Cargo.toml.em
+rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/lib.rs.em
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg.rs.em
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg/rmw.rs.em
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/srv.rs.em
@@ -86,11 +85,6 @@ rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/hu
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/msg_rmw.rs.em
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_idiomatic.rs.em
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
-rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: rosidl_adapter/argj801_ctl_platform_interfaces/srv/SetVelocity.idl
-rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: rosidl_adapter/argj801_ctl_platform_interfaces/srv/GetVelocity.idl
-rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: rosidl_adapter/argj801_ctl_platform_interfaces/srv/EmergencyStop.idl
-rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: rosidl_adapter/argj801_ctl_platform_interfaces/msg/CmdThrottleMsg.idl
-rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: rosidl_adapter/argj801_ctl_platform_interfaces/msg/KinematicDebugMsg.idl
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: rosidl_adapter/argj801_ctl_platform_interfaces/srv/SetVelocity.idl
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: rosidl_adapter/argj801_ctl_platform_interfaces/srv/GetVelocity.idl
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs: rosidl_adapter/argj801_ctl_platform_interfaces/srv/EmergencyStop.idl
@@ -105,26 +99,10 @@ rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/build.rs: rosidl_genera
 rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/Cargo.toml: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/Cargo.toml
 
-rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/msg.rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/msg.rs
-
-rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/msg/rmw.rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/msg/rmw.rs
-
-rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/srv.rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/srv.rs
-
-rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/srv/rmw.rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/srv/rmw.rs
-
 argj801_ctl_platform_interfaces__rs: argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_interfaces__rs
 argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/Cargo.toml
 argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/build.rs
 argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/lib.rs
-argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/msg.rs
-argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/msg/rmw.rs
-argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/srv.rs
-argj801_ctl_platform_interfaces__rs: rosidl_generator_rs/argj801_ctl_platform_interfaces/rust/src/srv/rmw.rs
 argj801_ctl_platform_interfaces__rs: argj801_ctl_platform_interfaces__rs/CMakeFiles/argj801_ctl_platform_interfaces__rs.dir/build.make
 .PHONY : argj801_ctl_platform_interfaces__rs
 

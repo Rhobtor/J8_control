@@ -2,8 +2,6 @@ file(REMOVE_RECURSE
   "../rosidl_generator_rs/security_check_interfaces/rust/Cargo.toml"
   "../rosidl_generator_rs/security_check_interfaces/rust/build.rs"
   "../rosidl_generator_rs/security_check_interfaces/rust/src/lib.rs"
-  "../rosidl_generator_rs/security_check_interfaces/rust/src/srv.rs"
-  "../rosidl_generator_rs/security_check_interfaces/rust/src/srv/rmw.rs"
   "CMakeFiles/security_check_interfaces__rs"
 )
 

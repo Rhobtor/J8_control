@@ -318,14 +318,7 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node.cpp.o: /home/rho
   /usr/include/strings.h \
   /opt/ros/humble/include/rcutils/rcutils/snprintf.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -335,7 +328,14 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node.cpp.o: /home/rho
   /opt/ros/humble/include/rmw/rmw/events_statuses/offered_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/requested_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -753,11 +753,11 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node.cpp.o: /home/rho
   /opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/vector3__traits.hpp \
   /opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/twist__type_support.hpp \
   /opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
-  /usr/include/GeographicLib/Geocentric.hpp \
-  /usr/include/GeographicLib/Constants.hpp \
-  /usr/include/GeographicLib/Config.h \
-  /usr/include/GeographicLib/Math.hpp \
-  /usr/include/GeographicLib/UTMUPS.hpp
+  /usr/local/include/GeographicLib/Geocentric.hpp \
+  /usr/local/include/GeographicLib/Constants.hpp \
+  /usr/local/include/GeographicLib/Config.h \
+  /usr/local/include/GeographicLib/Math.hpp \
+  /usr/local/include/GeographicLib/UTMUPS.hpp
 
 CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /home/rhobtor/PHD/j8_control/J8_control/src/ctl_mission/ctl_mission/src/FSM_states/path_record_node_main.cpp \
   /usr/include/stdc-predef.h \
@@ -1075,14 +1075,7 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
   /usr/include/strings.h \
   /opt/ros/humble/include/rcutils/rcutils/snprintf.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -1092,7 +1085,14 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
   /opt/ros/humble/include/rmw/rmw/events_statuses/offered_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/requested_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -1515,7 +1515,11 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 
 /home/rhobtor/PHD/j8_control/J8_control/src/ctl_mission/ctl_mission/src/FSM_states/path_record_node_main.cpp:
 
-/usr/include/GeographicLib/Geocentric.hpp:
+/usr/local/include/GeographicLib/Math.hpp:
+
+/usr/local/include/GeographicLib/Config.h:
+
+/usr/local/include/GeographicLib/Geocentric.hpp:
 
 /opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/rosidl_generator_cpp__visibility_control.hpp:
 
@@ -1674,6 +1678,8 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_value__type_support.hpp:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_value__builder.hpp:
+
+/usr/local/include/GeographicLib/UTMUPS.hpp:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__type_support.hpp:
 
@@ -1853,8 +1859,6 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 
 /usr/include/c++/11/bits/erase_if.h:
 
-/usr/include/GeographicLib/UTMUPS.hpp:
-
 /usr/include/stdint.h:
 
 /usr/include/c++/11/bits/cpp_type_traits.h:
@@ -1927,8 +1931,6 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 
 /usr/include/stdlib.h:
 
-/usr/include/GeographicLib/Config.h:
-
 /opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_status__struct.hpp:
 
 /usr/include/c++/11/string_view:
@@ -1960,8 +1962,6 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 /opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:
 
 /usr/include/c++/11/unordered_map:
-
-/usr/include/GeographicLib/Math.hpp:
 
 /usr/include/c++/11/cctype:
 
@@ -2188,6 +2188,8 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 /opt/ros/humble/include/lifecycle_msgs/lifecycle_msgs/msg/transition_event.h:
 
 /usr/include/c++/11/mutex:
+
+/usr/local/include/GeographicLib/Constants.hpp:
 
 /usr/include/stdc-predef.h:
 
@@ -2563,8 +2565,6 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 
 /opt/ros/humble/include/rcutils/rcutils/visibility_control_macros.h:
 
-/usr/include/GeographicLib/Constants.hpp:
-
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/set_parameters__traits.hpp:
 
 /opt/ros/humble/include/rcutils/rcutils/types/rcutils_ret.h:
@@ -2611,8 +2611,6 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 
 /opt/ros/humble/include/rcutils/rcutils/time.h:
 
-/opt/ros/humble/include/rcutils/rcutils/types.h:
-
 /opt/ros/humble/include/rclcpp/rclcpp/detail/resolve_enable_topic_statistics.hpp:
 
 /opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/rosidl_generator_cpp__visibility_control.hpp:
@@ -2620,22 +2618,6 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 /opt/ros/humble/include/rcutils/rcutils/types/char_array.h:
 
 /usr/include/c++/11/variant:
-
-/opt/ros/humble/include/rcutils/rcutils/types/hash_map.h:
-
-/opt/ros/humble/include/rcutils/rcutils/types/string_array.h:
-
-/opt/ros/humble/include/rcutils/rcutils/qsort.h:
-
-/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
-
-/opt/ros/humble/include/rclcpp/rclcpp/detail/rmw_implementation_specific_subscription_payload.hpp:
-
-/opt/ros/humble/include/rmw/rmw/rmw.h:
-
-/usr/include/c++/11/bits/ostream.tcc:
-
-/opt/ros/humble/include/rclcpp/rclcpp/experimental/buffers/ring_buffer_implementation.hpp:
 
 /opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/pose__traits.hpp:
 
@@ -2678,6 +2660,24 @@ CMakeFiles/path_record_node.dir/src/FSM_states/path_record_node_main.cpp.o: /hom
 /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:
 
 /opt/ros/humble/include/rmw/rmw/events_statuses/requested_deadline_missed.h:
+
+/opt/ros/humble/include/rcutils/rcutils/types.h:
+
+/opt/ros/humble/include/rcutils/rcutils/types/hash_map.h:
+
+/opt/ros/humble/include/rcutils/rcutils/types/string_array.h:
+
+/opt/ros/humble/include/rcutils/rcutils/qsort.h:
+
+/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
+
+/opt/ros/humble/include/rclcpp/rclcpp/detail/rmw_implementation_specific_subscription_payload.hpp:
+
+/opt/ros/humble/include/rmw/rmw/rmw.h:
+
+/usr/include/c++/11/bits/ostream.tcc:
+
+/opt/ros/humble/include/rclcpp/rclcpp/experimental/buffers/ring_buffer_implementation.hpp:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/set_parameters.hpp:
 

@@ -209,14 +209,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_lcm_sensors_buil
  /opt/ros/humble/include/rmw/rmw/types.h \
  /opt/ros/humble/include/rcutils/rcutils/logging.h \
  /opt/ros/humble/include/rcutils/rcutils/time.h \
- /opt/ros/humble/include/rcutils/rcutils/types.h \
- /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
  /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
- /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
- /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
- /opt/ros/humble/include/rcutils/rcutils/qsort.h \
- /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
- /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
  /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
  /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
  /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -234,7 +227,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_lcm_sensors_buil
  /opt/ros/humble/include/rmw/rmw/ret_types.h \
  /opt/ros/humble/include/rmw/rmw/security_options.h \
  /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+ /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
  /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+ /opt/ros/humble/include/rcutils/rcutils/types.h \
+ /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+ /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+ /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+ /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+ /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
  /opt/ros/humble/include/rmw/rmw/time.h \
  /opt/ros/humble/include/rcl/rcl/visibility_control.h \
  /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -442,7 +442,6 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_lcm_sensors_buil
  /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/include/argj801_sensors/argj801_sensors_interface.hpp \
  /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/src/argj801_lcm/include/argj801_lcm/LCM_interface.hpp \
  /usr/local/include/lcm/lcm-cpp.hpp /usr/local/include/lcm/lcm.h \
- /usr/local/include/lcm/lcm_c_namespace.h \
  /usr/local/include/lcm/lcm_version.h /usr/local/include/lcm/lcm_export.h \
  /usr/local/include/lcm/eventlog.h \
  /usr/local/include/lcm/lcm-cpp-impl.hpp \

@@ -356,10 +356,6 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/rust_packages" TYPE FILE FILES "/home/rhobtor/PHD/j8_control/J8_control/build/car_interfaces/ament_cmake_index/share/ament_index/resource_index/rust_packages/car_interfaces")
-endif()
-
-if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/car_interfaces" TYPE DIRECTORY FILES "/home/rhobtor/PHD/j8_control/J8_control/build/car_interfaces/rosidl_generator_rs/car_interfaces/rust")
 endif()
 

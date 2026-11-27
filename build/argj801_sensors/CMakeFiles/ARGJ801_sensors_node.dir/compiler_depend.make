@@ -255,14 +255,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_camera_builder.c
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -280,7 +273,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_camera_builder.c
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -938,14 +938,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_camera_interface
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -963,7 +956,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_camera_interface
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -1577,14 +1577,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_lcm_sensors_buil
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -1602,7 +1595,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_lcm_sensors_buil
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -1824,7 +1824,6 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_lcm_sensors_buil
   /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/src/argj801_lcm/include/argj801_lcm/LCM_interface.hpp \
   /usr/local/include/lcm/lcm-cpp.hpp \
   /usr/local/include/lcm/lcm.h \
-  /usr/local/include/lcm/lcm_c_namespace.h \
   /usr/local/include/lcm/lcm_version.h \
   /usr/local/include/lcm/lcm_export.h \
   /usr/local/include/lcm/eventlog.h \
@@ -2135,7 +2134,6 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_sensor_interface
   /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/src/argj801_lcm/include/argj801_lcm/LCM_interface.hpp \
   /usr/local/include/lcm/lcm-cpp.hpp \
   /usr/local/include/lcm/lcm.h \
-  /usr/local/include/lcm/lcm_c_namespace.h \
   /usr/local/include/lcm/lcm_version.h \
   /usr/local/include/lcm/lcm_export.h \
   /usr/local/include/lcm/eventlog.h \
@@ -2312,14 +2310,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_sensor_interface
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -2337,7 +2328,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_sensor_interface
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -2882,14 +2880,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_sensors_node.cpp
   /usr/include/strings.h \
   /opt/ros/humble/include/rcutils/rcutils/snprintf.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -2899,7 +2890,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_sensors_node.cpp
   /opt/ros/humble/include/rmw/rmw/events_statuses/offered_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/requested_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -3326,7 +3324,6 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_sensors_node.cpp
   /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/src/argj801_lcm/include/argj801_lcm/LCM_interface.hpp \
   /usr/local/include/lcm/lcm-cpp.hpp \
   /usr/local/include/lcm/lcm.h \
-  /usr/local/include/lcm/lcm_c_namespace.h \
   /usr/local/include/lcm/lcm_version.h \
   /usr/local/include/lcm/lcm_export.h \
   /usr/local/include/lcm/eventlog.h \
@@ -3801,14 +3798,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/CompressedImage.cpp.o: /home/rhobto
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -3826,7 +3816,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/CompressedImage.cpp.o: /home/rhobto
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -4268,14 +4265,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/LidarData.cpp.o: /home/rhobtor/PHD/
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -4293,7 +4283,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/LidarData.cpp.o: /home/rhobtor/PHD/
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -4735,14 +4732,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/MotorTelemetry.cpp.o: /home/rhobtor
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -4760,7 +4750,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/MotorTelemetry.cpp.o: /home/rhobtor
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -5202,14 +5199,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/OdometerData.cpp.o: /home/rhobtor/P
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -5227,7 +5217,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/OdometerData.cpp.o: /home/rhobtor/P
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -5669,14 +5666,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/Twist.cpp.o: /home/rhobtor/PHD/j8_c
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -5694,7 +5684,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/data/Twist.cpp.o: /home/rhobtor/PHD/j8_c
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -6201,14 +6198,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/main.cpp.o: /home/rhobtor/PHD/j8_control
   /usr/include/strings.h \
   /opt/ros/humble/include/rcutils/rcutils/snprintf.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -6218,7 +6208,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/main.cpp.o: /home/rhobtor/PHD/j8_control
   /opt/ros/humble/include/rmw/rmw/events_statuses/offered_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/requested_deadline_missed.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -6673,7 +6670,6 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/main.cpp.o: /home/rhobtor/PHD/j8_control
   /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/src/argj801_lcm/include/argj801_lcm/LCM_interface.hpp \
   /usr/local/include/lcm/lcm-cpp.hpp \
   /usr/local/include/lcm/lcm.h \
-  /usr/local/include/lcm/lcm_c_namespace.h \
   /usr/local/include/lcm/lcm_version.h \
   /usr/local/include/lcm/lcm_export.h \
   /usr/local/include/lcm/eventlog.h \
@@ -7148,14 +7144,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/visitor/SensorDataVisitor.cpp.o: /home/r
   /opt/ros/humble/include/rmw/rmw/types.h \
   /opt/ros/humble/include/rcutils/rcutils/logging.h \
   /opt/ros/humble/include/rcutils/rcutils/time.h \
-  /opt/ros/humble/include/rcutils/rcutils/types.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
   /opt/ros/humble/include/rcutils/rcutils/types/char_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
-  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
-  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h \
   /opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h \
   /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h \
@@ -7173,7 +7162,14 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/visitor/SensorDataVisitor.cpp.o: /home/r
   /opt/ros/humble/include/rmw/rmw/ret_types.h \
   /opt/ros/humble/include/rmw/rmw/security_options.h \
   /opt/ros/humble/include/rmw/rmw/serialized_message.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/uint8_array.h \
   /opt/ros/humble/include/rmw/rmw/subscription_content_filter_options.h \
+  /opt/ros/humble/include/rcutils/rcutils/types.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/array_list.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/hash_map.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_array.h \
+  /opt/ros/humble/include/rcutils/rcutils/qsort.h \
+  /opt/ros/humble/include/rcutils/rcutils/types/string_map.h \
   /opt/ros/humble/include/rmw/rmw/time.h \
   /opt/ros/humble/include/rcl/rcl/visibility_control.h \
   /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h \
@@ -7771,8 +7767,6 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/visitor/SensorDataVisitor.cpp.o: /home/r
 
 /usr/local/include/lcm/lcm_export.h:
 
-/usr/local/include/lcm/lcm_c_namespace.h:
-
 /usr/local/include/lcm/lcm.h:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameters__builder.hpp:
@@ -8007,6 +8001,10 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/visitor/SensorDataVisitor.cpp.o: /home/r
 
 /usr/include/c++/11/bits/specfun.h:
 
+/usr/include/x86_64-linux-gnu/c++/11/bits/cxxabi_tweaks.h:
+
+/opt/ros/humble/include/rclcpp/rclcpp/timer.hpp:
+
 /opt/ros/humble/include/rclcpp/rclcpp/detail/resolve_enable_topic_statistics.hpp:
 
 /opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/rosidl_generator_cpp__visibility_control.hpp:
@@ -8048,6 +8046,8 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/visitor/SensorDataVisitor.cpp.o: /home/r
 /usr/lib/gcc/x86_64-linux-gnu/11/include/stdbool.h:
 
 /usr/include/x86_64-linux-gnu/bits/local_lim.h:
+
+/opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h:
 
 /opt/ros/humble/include/diagnostic_msgs/diagnostic_msgs/msg/detail/diagnostic_status__traits.hpp:
 
@@ -8238,8 +8238,6 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/visitor/SensorDataVisitor.cpp.o: /home/r
 /usr/include/c++/11/bits/ptr_traits.h:
 
 /usr/include/c++/11/bits/hashtable_policy.h:
-
-/opt/ros/humble/include/rcutils/rcutils/types.h:
 
 /usr/include/c++/11/bits/hashtable.h:
 
@@ -8474,6 +8472,12 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/visitor/SensorDataVisitor.cpp.o: /home/r
 /opt/ros/humble/include/rcutils/rcutils/allocator.h:
 
 /usr/include/c++/11/bits/functexcept.h:
+
+/usr/include/c++/11/bits/list.tcc:
+
+/opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h:
+
+/usr/include/x86_64-linux-gnu/c++/11/bits/gthr.h:
 
 /usr/include/c++/11/bits/stl_raw_storage_iter.h:
 
@@ -8801,44 +8805,6 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/visitor/SensorDataVisitor.cpp.o: /home/r
 
 /opt/ros/humble/include/rclcpp/rclcpp/init_options.hpp:
 
-/usr/include/opencv4/opencv2/core/types_c.h:
-
-/opt/ros/humble/include/rcutils/rcutils/types/string_array.h:
-
-/home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/src/data/LidarData.cpp:
-
-/usr/include/opencv4/opencv2/dnn.hpp:
-
-/usr/include/x86_64-linux-gnu/bits/time.h:
-
-/usr/include/opencv4/opencv2/core/hal/interface.h:
-
-/opt/ros/humble/include/rcutils/rcutils/qsort.h:
-
-/opt/ros/humble/include/rclcpp/rclcpp/detail/rmw_implementation_specific_subscription_payload.hpp:
-
-/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
-
-/opt/ros/humble/include/rmw/rmw/rmw.h:
-
-/usr/include/c++/11/bits/ostream.tcc:
-
-/opt/ros/humble/include/rclcpp/rclcpp/experimental/buffers/ring_buffer_implementation.hpp:
-
-/home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/include/data/Lidar.hpp:
-
-/usr/include/c++/11/bits/list.tcc:
-
-/usr/include/x86_64-linux-gnu/c++/11/bits/gthr.h:
-
-/opt/ros/humble/include/rmw/rmw/events_statuses/events_statuses.h:
-
-/usr/include/x86_64-linux-gnu/c++/11/bits/cxxabi_tweaks.h:
-
-/opt/ros/humble/include/rclcpp/rclcpp/timer.hpp:
-
-/opt/ros/humble/include/rmw/rmw/events_statuses/incompatible_qos.h:
-
 /opt/ros/humble/include/rmw/rmw/qos_policy_kind.h:
 
 /opt/ros/humble/include/rclcpp/rclcpp/create_generic_publisher.hpp:
@@ -8884,6 +8850,34 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/visitor/SensorDataVisitor.cpp.o: /home/r
 /usr/include/opencv4/opencv2/flann/ground_truth.h:
 
 /usr/include/c++/11/bits/stream_iterator.h:
+
+/opt/ros/humble/include/rcutils/rcutils/types.h:
+
+/usr/include/opencv4/opencv2/core/types_c.h:
+
+/opt/ros/humble/include/rcutils/rcutils/types/string_array.h:
+
+/home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/src/data/LidarData.cpp:
+
+/usr/include/opencv4/opencv2/dnn.hpp:
+
+/usr/include/x86_64-linux-gnu/bits/time.h:
+
+/usr/include/opencv4/opencv2/core/hal/interface.h:
+
+/opt/ros/humble/include/rcutils/rcutils/qsort.h:
+
+/opt/ros/humble/include/rclcpp/rclcpp/detail/rmw_implementation_specific_subscription_payload.hpp:
+
+/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
+
+/opt/ros/humble/include/rmw/rmw/rmw.h:
+
+/usr/include/c++/11/bits/ostream.tcc:
+
+/opt/ros/humble/include/rclcpp/rclcpp/experimental/buffers/ring_buffer_implementation.hpp:
+
+/home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/include/data/Lidar.hpp:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/srv/set_parameters.hpp:
 

@@ -14,7 +14,7 @@ from PySide6.QtCore import QObject, Signal, Qt, QPointF, QTimer
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QPushButton,
     QLineEdit, QFormLayout, QTableWidget, QTableWidgetItem,
-    QComboBox, QSplitter, QFileDialog, QSpinBox, QDoubleSpinBox
+    QComboBox, QSplitter, QStackedWidget, QFileDialog, QSpinBox, QDoubleSpinBox
 )
 from PySide6.QtWidgets import QAbstractItemView
 
@@ -990,7 +990,20 @@ class MissionWidget(QWidget):
         self.tbl.setSelectionMode(QAbstractItemView.ExtendedSelection)  # multi-borrado
         self.tbl.cellDoubleClicked.connect(self._on_row_double_clicked) # opcional: doble click borra
 
-        lay.addWidget(self.tbl)
+        self.point_tables = QStackedWidget()
+        self.point_tables.addWidget(self.tbl)
+        exploration_points = QWidget()
+        exploration_layout = QVBoxLayout(exploration_points)
+        exploration_layout.setContentsMargins(0, 0, 0, 0)
+        exploration_layout.addWidget(QLabel('Vértices de exploración (no son waypoints):'))
+        self.exploration_table = QTableWidget(0, 3)
+        self.exploration_table.setHorizontalHeaderLabels(['#', 'Lat', 'Lon'])
+        self.exploration_table.setEditTriggers(QAbstractItemView.NoEditTriggers)
+        self.exploration_table.horizontalHeader().setStretchLastSection(True)
+        exploration_layout.addWidget(self.exploration_table)
+        exploration_layout.addWidget(QLabel('Los controles inferiores corresponden a la ruta de misión.'))
+        self.point_tables.addWidget(exploration_points)
+        lay.addWidget(self.point_tables)
 
         f = QFormLayout()
         self.ed_lat = QLineEdit(); self.ed_lon = QLineEdit()
@@ -1076,6 +1089,15 @@ class MissionWidget(QWidget):
         self._refresh_saved_paths_combo()
 
     # ---- API simple para main_window ----
+    def show_exploration_points(self, enabled: bool):
+        self.point_tables.setCurrentIndex(1 if enabled else 0)
+
+    def set_exploration_points(self, points):
+        self.exploration_table.setRowCount(len(points))
+        for index, (longitude, latitude) in enumerate(points):
+            for column, value in enumerate((str(index + 1), f'{latitude:.7f}', f'{longitude:.7f}')):
+                self.exploration_table.setItem(index, column, QTableWidgetItem(value))
+
     def set_ros(self, ros_side):
         self._ros = ros_side
         if hasattr(self._ros, 'set_fsm_feedback_signals'):

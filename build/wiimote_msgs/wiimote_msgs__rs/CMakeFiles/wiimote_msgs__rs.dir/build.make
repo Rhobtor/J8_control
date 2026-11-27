@@ -69,13 +69,14 @@ include wiimote_msgs__rs/CMakeFiles/wiimote_msgs__rs.dir/progress.make
 wiimote_msgs__rs/CMakeFiles/wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs
 wiimote_msgs__rs/CMakeFiles/wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/build.rs
 wiimote_msgs__rs/CMakeFiles/wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/Cargo.toml
-wiimote_msgs__rs/CMakeFiles/wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/src/msg.rs
-wiimote_msgs__rs/CMakeFiles/wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/src/msg/rmw.rs
 
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/lib/rosidl_generator_rs/rosidl_generator_rs
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action.rs.em
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action/rmw.rs.em
+rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/build.rs.em
+rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/Cargo.toml.em
+rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/lib.rs.em
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg.rs.em
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg/rmw.rs.em
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/srv.rs.em
@@ -84,9 +85,6 @@ rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_g
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/msg_rmw.rs.em
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_idiomatic.rs.em
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
-rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: rosidl_adapter/wiimote_msgs/msg/IrSourceInfo.idl
-rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: rosidl_adapter/wiimote_msgs/msg/State.idl
-rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: rosidl_adapter/wiimote_msgs/msg/TimedSwitch.idl
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: rosidl_adapter/wiimote_msgs/msg/IrSourceInfo.idl
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: rosidl_adapter/wiimote_msgs/msg/State.idl
 rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs: rosidl_adapter/wiimote_msgs/msg/TimedSwitch.idl
@@ -164,17 +162,9 @@ rosidl_generator_rs/wiimote_msgs/rust/build.rs: rosidl_generator_rs/wiimote_msgs
 rosidl_generator_rs/wiimote_msgs/rust/Cargo.toml: rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/wiimote_msgs/rust/Cargo.toml
 
-rosidl_generator_rs/wiimote_msgs/rust/src/msg.rs: rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/wiimote_msgs/rust/src/msg.rs
-
-rosidl_generator_rs/wiimote_msgs/rust/src/msg/rmw.rs: rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/wiimote_msgs/rust/src/msg/rmw.rs
-
 wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/Cargo.toml
 wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/build.rs
 wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/src/lib.rs
-wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/src/msg.rs
-wiimote_msgs__rs: rosidl_generator_rs/wiimote_msgs/rust/src/msg/rmw.rs
 wiimote_msgs__rs: wiimote_msgs__rs/CMakeFiles/wiimote_msgs__rs
 wiimote_msgs__rs: wiimote_msgs__rs/CMakeFiles/wiimote_msgs__rs.dir/build.make
 .PHONY : wiimote_msgs__rs

@@ -445,7 +445,7 @@ ARGJ801_sensors_node: /usr/lib/x86_64-linux-gnu/libopencv_flann.so.4.5.4d
 ARGJ801_sensors_node: /usr/lib/x86_64-linux-gnu/libopencv_photo.so.4.5.4d
 ARGJ801_sensors_node: /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.4.5.4d
 ARGJ801_sensors_node: /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.5.4d
-ARGJ801_sensors_node: /usr/local/lib/liblcm.so.1.5.1
+ARGJ801_sensors_node: /usr/local/lib/liblcm.so.1.5.0
 ARGJ801_sensors_node: /usr/lib/x86_64-linux-gnu/libyaml-cpp.so.0.7.0
 ARGJ801_sensors_node: CMakeFiles/ARGJ801_sensors_node.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable ARGJ801_sensors_node"

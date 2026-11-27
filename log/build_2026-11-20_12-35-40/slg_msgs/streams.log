@@ -1,0 +1,279 @@
+[0.032s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/slg_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/slg_msgs -- -j16 -l16
+[0.847s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.847s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.847s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.847s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.847s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.847s] -- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)
+[0.847s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.848s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.133s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.678s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.708s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.744s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.744s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.744s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.266s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.304s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[2.366s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.366s] -- Configured cppcheck include dirs: /home/rhobtor/PHD/j8_control/J8_control/src/lidar_process_pkgs/slg_msgs/include;$<BUILD_INTERFACE:/home/rhobtor/PHD/j8_control/J8_control/src/lidar_process_pkgs/slg_msgs/include>
+[2.366s] -- Configured cppcheck exclude dirs and/or files: 
+[2.370s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.371s] -- Configured cpplint exclude dirs and/or files: 
+[2.372s] -- Added test 'lint_cmake' to check CMake code style
+[2.372s] -- Added test 'uncrustify' to check C / C++ code style
+[2.373s] -- Configured uncrustify additional arguments: 
+[2.373s] -- Added test 'xmllint' to check XML markup files
+[2.378s] -- Configuring done
+[2.669s] -- Generating done
+[2.760s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/slg_msgs
+[2.902s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_generator_c[0m
+[2.916s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[2.925s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[2.943s] [  2%] Built target slg_msgs__cpp
+[2.953s] [  4%] Built target slg_msgs__rs
+[2.960s] [  8%] Built target gtest_main
+[2.972s] [ 10%] [32mBuilding C object CMakeFiles/slg_msgs__rosidl_generator_c.dir/rosidl_generator_c/slg_msgs/msg/detail/segment_array__functions.c.o[0m
+[2.977s] [ 12%] [32mBuilding C object CMakeFiles/slg_msgs__rosidl_generator_c.dir/rosidl_generator_c/slg_msgs/msg/detail/segment__functions.c.o[0m
+[2.990s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[3.023s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_typesupport_cpp[0m
+[3.026s] [ 16%] Built target gtest
+[3.033s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_typesupport_introspection_cpp[0m
+[3.047s] [ 16%] Built target ament_cmake_python_copy_slg_msgs
+[3.047s] [ 18%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slg_msgs/msg/detail/dds_fastrtps/segment__type_support.cpp.o[0m
+[3.052s] [ 20%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slg_msgs/msg/detail/dds_fastrtps/segment_array__type_support.cpp.o[0m
+[3.087s] [35m[1mConsolidate compiler generated dependencies of target test_polygon[0m
+[3.110s] [ 22%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slg_msgs/msg/detail/segment_array__type_support.cpp.o[0m
+[3.111s] [ 24%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slg_msgs/msg/detail/segment__type_support.cpp.o[0m
+[3.111s] [ 26%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slg_msgs/msg/segment__type_support.cpp.o[0m
+[3.120s] [ 28%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slg_msgs/msg/segment_array__type_support.cpp.o[0m
+[3.123s] [35m[1mConsolidate compiler generated dependencies of target test_point2d[0m
+[3.188s] [ 30%] [32mBuilding CXX object test/CMakeFiles/test_polygon.dir/test_polygon.cpp.o[0m
+[3.222s] [ 32%] [32mBuilding CXX object test/CMakeFiles/test_point2d.dir/test_point2d.cpp.o[0m
+[3.814s] [ 34%] [32m[1mLinking C shared library libslg_msgs__rosidl_generator_c.so[0m
+[4.129s] [ 36%] Built target slg_msgs__rosidl_generator_c
+[4.194s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_typesupport_fastrtps_c[0m
+[4.222s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_typesupport_c[0m
+[4.251s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_typesupport_introspection_c[0m
+[4.279s] [ 38%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slg_msgs/msg/detail/segment__type_support_c.cpp.o[0m
+[4.287s] [ 40%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/slg_msgs/msg/segment_array__type_support.cpp.o[0m
+[4.287s] [ 42%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/slg_msgs/msg/segment__type_support.cpp.o[0m
+[4.295s] [ 44%] [32mBuilding CXX object CMakeFiles/slg_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slg_msgs/msg/detail/segment_array__type_support_c.cpp.o[0m
+[4.321s] [ 46%] [32mBuilding C object CMakeFiles/slg_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slg_msgs/msg/detail/segment__type_support.c.o[0m
+[4.351s] running egg_info
+[4.355s] [ 48%] [32mBuilding C object CMakeFiles/slg_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slg_msgs/msg/detail/segment_array__type_support.c.o[0m
+[4.541s] [ 50%] [32m[1mLinking CXX shared library libslg_msgs__rosidl_typesupport_c.so[0m
+[4.572s] writing slg_msgs.egg-info/PKG-INFO
+[4.585s] writing dependency_links to slg_msgs.egg-info/dependency_links.txt
+[4.585s] writing top-level names to slg_msgs.egg-info/top_level.txt
+[4.790s] [ 52%] [32m[1mLinking C shared library libslg_msgs__rosidl_typesupport_introspection_c.so[0m
+[4.897s] [ 54%] [32m[1mLinking CXX shared library libslg_msgs__rosidl_typesupport_cpp.so[0m
+[4.988s] [ 56%] Built target slg_msgs__rosidl_typesupport_c
+[5.052s] [ 58%] Built target slg_msgs__rosidl_typesupport_introspection_c
+[5.125s] [ 60%] Built target slg_msgs__rosidl_typesupport_cpp
+[5.244s] [35m[1mConsolidate compiler generated dependencies of target test_segment2d[0m
+[5.279s] reading manifest file 'slg_msgs.egg-info/SOURCES.txt'
+[5.279s] writing manifest file 'slg_msgs.egg-info/SOURCES.txt'
+[5.385s] [ 62%] [32mBuilding CXX object test/CMakeFiles/test_segment2d.dir/test_segment2d.cpp.o[0m
+[5.517s] [ 62%] Built target ament_cmake_python_build_slg_msgs_egg
+[7.175s] [ 64%] [32m[1mLinking CXX shared library libslg_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[7.378s] [ 66%] [32m[1mLinking CXX shared library libslg_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[7.742s] [ 68%] Built target slg_msgs__rosidl_typesupport_introspection_cpp
+[7.785s] [ 70%] [32m[1mLinking CXX shared library libslg_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[7.918s] [ 72%] Built target slg_msgs__rosidl_typesupport_fastrtps_cpp
+[8.348s] [ 74%] Built target slg_msgs__rosidl_typesupport_fastrtps_c
+[8.489s] [ 74%] Built target slg_msgs
+[8.618s] [ 76%] Built target slg_msgs__py
+[8.668s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_generator_py[0m
+[8.726s] [ 78%] [32mBuilding C object CMakeFiles/slg_msgs__rosidl_generator_py.dir/rosidl_generator_py/slg_msgs/msg/_segment_s.c.o[0m
+[8.737s] [ 80%] [32mBuilding C object CMakeFiles/slg_msgs__rosidl_generator_py.dir/rosidl_generator_py/slg_msgs/msg/_segment_array_s.c.o[0m
+[9.800s] [ 82%] [32m[1mLinking C shared library rosidl_generator_py/slg_msgs/libslg_msgs__rosidl_generator_py.so[0m
+[10.013s] [ 82%] Built target slg_msgs__rosidl_generator_py
+[10.041s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[10.067s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_typesupport_c__pyext[0m
+[10.070s] [35m[1mConsolidate compiler generated dependencies of target slg_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[10.084s] [ 84%] [32mBuilding C object CMakeFiles/slg_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/slg_msgs/_slg_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[10.120s] [ 86%] [32mBuilding C object CMakeFiles/slg_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/slg_msgs/_slg_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[10.144s] [ 88%] [32mBuilding C object CMakeFiles/slg_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/slg_msgs/_slg_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[10.382s] [ 90%] [32m[1mLinking C shared library rosidl_generator_py/slg_msgs/slg_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[10.496s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/slg_msgs/slg_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[10.618s] [ 92%] Built target slg_msgs__rosidl_typesupport_c__pyext
+[10.709s] [ 92%] Built target slg_msgs__rosidl_typesupport_fastrtps_c__pyext
+[10.796s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/slg_msgs/slg_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[10.956s] [ 94%] Built target slg_msgs__rosidl_typesupport_introspection_c__pyext
+[12.702s] [ 96%] [32m[1mLinking CXX executable test_point2d[0m
+[13.228s] [ 96%] Built target test_point2d
+[15.304s] [ 98%] [32m[1mLinking CXX executable test_polygon[0m
+[15.580s] [ 98%] Built target test_polygon
+[19.779s] [100%] [32m[1mLinking CXX executable test_segment2d[0m
+[20.181s] [100%] Built target test_segment2d
+[20.247s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/slg_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/slg_msgs -- -j16 -l16
+[20.248s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/slg_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/slg_msgs
+[29.882s] -- Install configuration: "Release"
+[29.882s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/ament_index/resource_index/rosidl_interfaces/slg_msgs
+[29.882s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs
+[29.882s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg
+[29.882s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/segment_array.h
+[29.882s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/segment.h
+[29.882s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/rosidl_generator_c__visibility_control.h
+[29.882s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail
+[29.882s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__functions.c
+[29.883s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__type_support.h
+[29.883s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__functions.h
+[29.883s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__functions.c
+[29.883s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__type_support.h
+[29.883s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__struct.h
+[29.883s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__functions.h
+[29.883s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__struct.h
+[29.883s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/environment/library_path.sh
+[29.883s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/environment/library_path.dsv
+[29.883s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_generator_c.so
+[29.883s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_generator_c.so" to ""
+[29.883s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs
+[29.884s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg
+[29.884s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail
+[29.884s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__rosidl_typesupport_fastrtps_c.h
+[29.884s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__rosidl_typesupport_fastrtps_c.h
+[29.884s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[29.884s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_fastrtps_c.so
+[29.884s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[29.884s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs
+[29.884s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg
+[29.884s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[29.887s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail
+[29.889s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__type_support.c
+[29.889s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__type_support.c
+[29.890s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__rosidl_typesupport_introspection_c.h
+[29.890s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__rosidl_typesupport_introspection_c.h
+[29.891s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_introspection_c.so
+[29.891s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_introspection_c.so" to ""
+[29.891s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_c.so
+[29.891s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_c.so" to ""
+[29.891s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs
+[29.891s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg
+[29.891s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[29.891s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/segment_array.hpp
+[29.891s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__type_support.hpp
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__struct.hpp
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__builder.hpp
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__builder.hpp
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__struct.hpp
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__type_support.hpp
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__traits.hpp
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__traits.hpp
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/segment.hpp
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg
+[29.892s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[29.893s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail
+[29.893s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__rosidl_typesupport_fastrtps_cpp.hpp
+[29.893s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__rosidl_typesupport_fastrtps_cpp.hpp
+[29.893s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/dds_fastrtps
+[29.893s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_fastrtps_cpp.so
+[29.893s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[29.893s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs
+[29.893s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg
+[29.893s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail
+[29.893s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__type_support.cpp
+[29.895s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__rosidl_typesupport_introspection_cpp.hpp
+[29.895s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment_array__rosidl_typesupport_introspection_cpp.hpp
+[29.895s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/slg_msgs/msg/detail/segment__type_support.cpp
+[29.895s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_introspection_cpp.so
+[29.895s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[29.895s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_cpp.so
+[29.895s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_typesupport_cpp.so" to ""
+[29.895s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/environment/pythonpath.sh
+[29.895s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/environment/pythonpath.dsv
+[29.895s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs-3.8.0-py3.10.egg-info
+[29.896s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs-3.8.0-py3.10.egg-info/top_level.txt
+[29.896s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs-3.8.0-py3.10.egg-info/SOURCES.txt
+[29.896s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs-3.8.0-py3.10.egg-info/PKG-INFO
+[29.896s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs-3.8.0-py3.10.egg-info/dependency_links.txt
+[29.896s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs
+[29.896s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/slg_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[29.896s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/_slg_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[29.896s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/_slg_msgs_s.ep.rosidl_typesupport_c.c
+[29.896s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/_slg_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[29.896s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/__init__.py
+[29.896s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/slg_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[29.896s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/slg_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[29.897s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg
+[29.897s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg/_segment_array_s.c
+[29.897s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg/__init__.py
+[29.897s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg/_segment_array.py
+[29.897s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg/_segment_s.c
+[29.897s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg/_segment.py
+[29.897s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/libslg_msgs__rosidl_generator_py.so
+[29.897s] Listing '/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs'...
+[29.897s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/__init__.py'...
+[29.897s] Listing '/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg'...
+[29.901s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg/__init__.py'...
+[29.901s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg/_segment.py'...
+[29.902s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/msg/_segment_array.py'...
+[29.902s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/slg_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[29.902s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/slg_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[29.902s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/slg_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[29.902s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/slg_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[29.902s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/slg_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[29.902s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/local/lib/python3.10/dist-packages/slg_msgs/slg_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[29.902s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_generator_py.so
+[29.902s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/lib/libslg_msgs__rosidl_generator_py.so" to ""
+[29.902s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/rust
+[29.902s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/rust/src
+[29.903s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/rust/src/lib.rs
+[29.903s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/rust/src/msg.rs
+[29.903s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/rust/src/msg
+[29.903s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/rust/src/msg/rmw.rs
+[29.903s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/rust/Cargo.toml
+[29.903s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/rust/build.rs
+[29.903s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/msg/Segment.idl
+[29.903s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/msg/SegmentArray.idl
+[29.904s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/msg/Segment.msg
+[29.904s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/msg/SegmentArray.msg
+[29.904s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs
+[29.904s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/segment2D.hpp
+[29.904s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/polygon.hpp
+[29.904s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/include/slg_msgs/point2D.hpp
+[29.904s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/ament_index/resource_index/package_run_dependencies/slg_msgs
+[29.904s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/ament_index/resource_index/parent_prefix_path/slg_msgs
+[29.904s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/environment/ament_prefix_path.sh
+[29.905s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/environment/ament_prefix_path.dsv
+[29.906s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/environment/path.sh
+[29.906s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/environment/path.dsv
+[29.906s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/local_setup.bash
+[29.906s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/local_setup.sh
+[29.906s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/local_setup.zsh
+[29.906s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/local_setup.dsv
+[29.907s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/package.dsv
+[29.907s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/ament_index/resource_index/packages/slg_msgs
+[29.907s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgs__rosidl_generator_cExport.cmake
+[29.907s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgs__rosidl_generator_cExport-release.cmake
+[29.909s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[29.909s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[29.911s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgs__rosidl_typesupport_introspection_cExport.cmake
+[29.912s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[29.912s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgs__rosidl_typesupport_cExport.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgs__rosidl_typesupport_cExport-release.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgs__rosidl_generator_cppExport.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgs__rosidl_typesupport_cppExport.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgs__rosidl_typesupport_cppExport-release.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgs__rosidl_generator_pyExport.cmake
+[29.914s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgs__rosidl_generator_pyExport-release.cmake
+[29.915s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/export_slg_msgsExport.cmake
+[29.915s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/rosidl_cmake-extras.cmake
+[29.915s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[29.915s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[29.915s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[29.915s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[29.915s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[29.915s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[29.915s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[29.915s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgsConfig.cmake
+[29.916s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/cmake/slg_msgsConfig-version.cmake
+[29.916s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/slg_msgs/share/slg_msgs/package.xml
+[30.034s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/slg_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/slg_msgs

@@ -1,0 +1,174 @@
+[0.080s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/car_cpp': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces:/home/rhobtor/zed/install/zed_ros2:/home/rhobtor/zed/install/zed_wrapper:/home/rhobtor/zed/install/zed_components:/home/rhobtor/zed/install/zed_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/car_cpp -- -j16 -l16
+[14.518s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[14.518s] -- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)
+[14.518s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[14.518s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[14.521s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[14.525s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[14.531s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[14.536s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[14.536s] -- Found rmw_cyclonedds_cpp: 1.3.6 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[14.537s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[14.537s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[14.537s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[14.538s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[14.539s] -- Looking for ignition-math6 -- found version 6.16.0
+[14.544s] -- Searching for dependencies of ignition-math6
+[14.544s] -- Looking for OGRE...
+[14.545s] -- Found Ogre Ghadamon (1.9.0)
+[14.547s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[14.547s] -- Looking for OGRE_Paging...
+[14.548s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[14.548s] -- Looking for OGRE_Terrain...
+[14.548s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[14.548s] -- Looking for OGRE_Property...
+[14.548s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[14.548s] -- Looking for OGRE_RTShaderSystem...
+[14.548s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[14.556s] -- Looking for OGRE_Volume...
+[14.556s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[14.556s] -- Looking for OGRE_Overlay...
+[14.557s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[14.557s] -- Looking for ignition-math6 -- found version 6.16.0
+[14.557s] -- Looking for ignition-transport8 -- found version 8.2.1
+[14.557s] -- Searching for dependencies of ignition-transport8
+[14.557s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[14.557s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[14.562s] -- Checking for module 'libzmq >= 4'
+[14.562s] --   Found libzmq , version 4.3.4
+[14.562s] -- Checking for module 'uuid'
+[14.562s] --   Found uuid, version 2.37.2
+[14.563s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[14.563s] -- Searching for dependencies of ignition-msgs5
+[14.565s] -- Looking for ignition-math6 -- found version 6.16.0
+[14.565s] -- Checking for module 'tinyxml2'
+[14.565s] --   Found tinyxml2, version 9.0.0
+[14.566s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[14.566s] -- Looking for ignition-common3 -- found version 3.14.0
+[14.566s] -- Searching for dependencies of ignition-common3
+[14.566s] -- Looking for dlfcn.h - found
+[14.566s] -- Looking for libdl - found
+[14.570s] -- Searching for <ignition-common3> component [graphics]
+[14.570s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[14.570s] -- Searching for dependencies of ignition-common3-graphics
+[14.570s] -- Looking for ignition-math6 -- found version 6.16.0
+[14.570s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[14.570s] -- Searching for dependencies of ignition-fuel_tools4
+[14.570s] -- Checking for module 'jsoncpp'
+[14.570s] --   Found jsoncpp, version 1.9.5
+[14.571s] -- Checking for module 'libzip'
+[14.571s] --   Found libzip, version 1.7.3
+[14.571s] -- Looking for ignition-common3 -- found version 3.14.0
+[14.571s] -- Looking for ignition-math6 -- found version 6.16.0
+[14.571s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[14.571s] -- Gazebo version: 11.10
+[14.571s] -- Found pluginlib: 5.1.5 (/opt/ros/humble/share/pluginlib/cmake)
+[14.571s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[14.571s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[14.572s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[14.572s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[14.578s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[14.578s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[14.578s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[14.578s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[14.578s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[14.578s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[14.578s] -- Found Qhull version 8.0.2
+[14.579s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[14.579s] -- Found visualization_msgs: 4.9.2 (/opt/ros/humble/share/visualization_msgs/cmake)
+[14.579s] -- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+[14.579s] -- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+[14.579s] -- Found geographic_msgs: 1.0.6 (/opt/ros/humble/share/geographic_msgs/cmake)
+[14.579s] -- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+[14.579s] -- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)
+[14.579s] -- Found tf2_geometry_msgs: 0.25.24 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[14.579s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[14.579s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[14.580s] -- Looking for ignition-math6 -- found version 6.16.0
+[14.580s] -- Looking for ignition-common3 -- found version 3.14.0
+[14.580s] -- Found car_interfaces: 0.0.0 (/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces/share/car_interfaces/cmake)
+[14.580s] -- Found grid_map_ros: 2.0.1 (/opt/ros/humble/share/grid_map_ros/cmake)
+[14.580s] -- Configuring done
+[14.580s] -- Generating done
+[14.580s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/car_cpp
+[14.580s] [35m[1mConsolidate compiler generated dependencies of target frontier_values[0m
+[14.580s] [  5%] [32mBuilding CXX object CMakeFiles/frontier_values.dir/src/frontier_values.cpp.o[0m
+[31.731s] [ 11%] [32m[1mLinking CXX executable frontier_values[0m
+[32.632s] [ 11%] Built target frontier_values
+[32.654s] [35m[1mConsolidate compiler generated dependencies of target move_plugin[0m
+[32.752s] [ 16%] [32mBuilding CXX object CMakeFiles/move_plugin.dir/src/move_object.cpp.o[0m
+[45.273s] [ 22%] [32m[1mLinking CXX shared library libmove_plugin.so[0m
+[45.676s] [ 22%] Built target move_plugin
+[45.693s] [35m[1mConsolidate compiler generated dependencies of target drive_plugin[0m
+[45.730s] [ 27%] [32mBuilding CXX object CMakeFiles/drive_plugin.dir/src/diffdrive_plugin_multi_wheel.cpp.o[0m
+[59.679s] [ 33%] [32m[1mLinking CXX shared library libdrive_plugin.so[0m
+[61.158s] [ 33%] Built target drive_plugin
+[61.172s] [35m[1mConsolidate compiler generated dependencies of target termical_camera[0m
+[61.174s] [35m[1mConsolidate compiler generated dependencies of target termical_camera_ffmpeg_pipe[0m
+[61.174s] [35m[1mConsolidate compiler generated dependencies of target velodyne_noise_filter_node[0m
+[61.178s] [35m[1mConsolidate compiler generated dependencies of target joints_plugin[0m
+[61.200s] [ 38%] [32mBuilding CXX object CMakeFiles/termical_camera_ffmpeg_pipe.dir/src/termical_hikmicro_ffmpeg_pipe.cpp.o[0m
+[61.201s] [ 44%] [32mBuilding CXX object CMakeFiles/termical_camera.dir/src/termical_hikmicro.cpp.o[0m
+[61.205s] [ 50%] [32mBuilding CXX object CMakeFiles/velodyne_noise_filter_node.dir/src/velodyne_noise_filter_node.cpp.o[0m
+[61.240s] [ 55%] [32mBuilding CXX object CMakeFiles/joints_plugin.dir/src/joints.cpp.o[0m
+[66.337s] [ 61%] [32m[1mLinking CXX executable termical_camera_ffmpeg_pipe[0m
+[66.527s] [ 61%] Built target termical_camera_ffmpeg_pipe
+[67.484s] [ 66%] [32m[1mLinking CXX executable termical_camera[0m
+[67.968s] [ 66%] Built target termical_camera
+[71.167s] [ 72%] [32m[1mLinking CXX executable velodyne_noise_filter_node[0m
+[71.847s] [ 72%] Built target velodyne_noise_filter_node
+[71.885s] [35m[1mConsolidate compiler generated dependencies of target voxel_grid_node[0m
+[71.891s] [35m[1mConsolidate compiler generated dependencies of target check_goal[0m
+[71.963s] [ 77%] [32mBuilding CXX object CMakeFiles/voxel_grid_node.dir/src/voxel_grid_node.cpp.o[0m
+[71.965s] [ 83%] [32mBuilding CXX object CMakeFiles/check_goal.dir/src/check_goal.cpp.o[0m
+[75.508s] [ 88%] [32m[1mLinking CXX shared library libjoints_plugin.so[0m
+[76.650s] [ 88%] Built target joints_plugin
+[85.336s] [ 94%] [32m[1mLinking CXX executable check_goal[0m
+[86.461s] [ 94%] Built target check_goal
+[86.537s] [100%] [32m[1mLinking CXX executable voxel_grid_node[0m
+[87.003s] [100%] Built target voxel_grid_node
+[87.015s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/car_cpp' returned '0': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces:/home/rhobtor/zed/install/zed_ros2:/home/rhobtor/zed/install/zed_wrapper:/home/rhobtor/zed/install/zed_components:/home/rhobtor/zed/install/zed_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/car_cpp -- -j16 -l16
+[87.017s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/car_cpp': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces:/home/rhobtor/zed/install/zed_ros2:/home/rhobtor/zed/install/zed_wrapper:/home/rhobtor/zed/install/zed_components:/home/rhobtor/zed/install/zed_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/car_cpp
+[87.019s] -- Install configuration: ""
+[87.019s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/frontier_values
+[87.027s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/frontier_values" to ""
+[87.027s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/check_goal
+[87.032s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/check_goal" to ""
+[87.032s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/voxel_grid_node
+[87.037s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/voxel_grid_node" to ""
+[87.037s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/velodyne_noise_filter_node
+[87.043s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/velodyne_noise_filter_node" to ""
+[87.043s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/termical_camera
+[87.045s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/termical_camera" to ""
+[87.045s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/termical_camera_ffmpeg_pipe
+[87.046s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/car_cpp/termical_camera_ffmpeg_pipe" to ""
+[87.046s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/libmove_plugin.so
+[87.049s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/libmove_plugin.so" to ""
+[87.049s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/libdrive_plugin.so
+[87.060s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/libdrive_plugin.so" to ""
+[87.060s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/libjoints_plugin.so
+[87.064s] -- Set non-toolchain portion of runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/lib/libjoints_plugin.so" to ""
+[87.064s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/include/
+[87.064s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/include//utilities.hpp
+[87.064s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/include//obstacle_detection.hpp
+[87.064s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/include//visualization.hpp
+[87.064s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/include//motion.hpp
+[87.064s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/include//control_plugin.hpp
+[87.064s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/include//move_ros.hpp
+[87.064s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/include//odometria.hpp
+[87.064s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/ament_index/resource_index/package_run_dependencies/car_cpp
+[87.065s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/ament_index/resource_index/parent_prefix_path/car_cpp
+[87.065s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/environment/ament_prefix_path.sh
+[87.065s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/environment/ament_prefix_path.dsv
+[87.065s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/environment/path.sh
+[87.065s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/environment/path.dsv
+[87.065s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/local_setup.bash
+[87.066s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/local_setup.sh
+[87.066s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/local_setup.zsh
+[87.066s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/local_setup.dsv
+[87.066s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/package.dsv
+[87.066s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/ament_index/resource_index/packages/car_cpp
+[87.066s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/cmake/car_cppConfig.cmake
+[87.067s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/cmake/car_cppConfig-version.cmake
+[87.067s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/car_cpp/share/car_cpp/package.xml
+[87.069s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/car_cpp' returned '0': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces:/home/rhobtor/zed/install/zed_ros2:/home/rhobtor/zed/install/zed_wrapper:/home/rhobtor/zed/install/zed_components:/home/rhobtor/zed/install/zed_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/car_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /opt/st/stm32cubeclt_1.18.0/CMake/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/car_cpp

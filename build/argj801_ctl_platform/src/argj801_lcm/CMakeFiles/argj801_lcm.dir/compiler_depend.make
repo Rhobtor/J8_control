@@ -160,7 +160,6 @@ src/argj801_lcm/CMakeFiles/argj801_lcm.dir/src/LCM_interface.cpp.o: /home/rhobto
   /usr/include/c++/11/bits/stl_bvector.h \
   /usr/include/c++/11/bits/vector.tcc \
   /usr/local/include/lcm/lcm.h \
-  /usr/local/include/lcm/lcm_c_namespace.h \
   /usr/local/include/lcm/lcm_version.h \
   /usr/local/include/lcm/lcm_export.h \
   /usr/local/include/lcm/eventlog.h \
@@ -454,8 +453,6 @@ src/argj801_lcm/CMakeFiles/argj801_lcm.dir/src/LCM_interface.cpp.o: /home/rhobto
 
 /usr/include/c++/11/bits/atomic_base.h:
 
-/usr/include/c++/11/bits/shared_ptr_atomic.h:
-
 /usr/include/c++/11/bits/cxxabi_forced.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h:
@@ -487,6 +484,8 @@ src/argj801_lcm/CMakeFiles/argj801_lcm.dir/src/LCM_interface.cpp.o: /home/rhobto
 /usr/include/time.h:
 
 /usr/include/x86_64-linux-gnu/bits/cpu-set.h:
+
+/home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform/src/argj801_lcm/include/lcmmessages/dat_battery_msg.hpp:
 
 /usr/include/c++/11/ext/concurrence.h:
 
@@ -882,14 +881,6 @@ src/argj801_lcm/CMakeFiles/argj801_lcm.dir/src/LCM_interface.cpp.o: /home/rhobto
 
 /usr/include/c++/11/bits/vector.tcc:
 
-/home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform/src/argj801_lcm/include/lcmmessages/dat_battery_msg.hpp:
-
-/usr/local/include/lcm/lcm_c_namespace.h:
-
-/home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform/src/argj801_lcm/include/lcmmessages/VehicleInformation.hpp:
-
-/home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform/src/argj801_lcm/include/lcmmessages/DiscreteDevice.hpp:
-
 /usr/local/include/lcm/lcm_export.h:
 
 /usr/include/c++/11/bits/stl_relops.h:
@@ -943,6 +934,10 @@ src/argj801_lcm/CMakeFiles/argj801_lcm.dir/src/LCM_interface.cpp.o: /home/rhobto
 /usr/include/yaml-cpp/node/detail/iterator_fwd.h:
 
 /home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform/src/argj801_lcm/include/lcmmessages/header2.hpp:
+
+/home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform/src/argj801_lcm/include/lcmmessages/VehicleInformation.hpp:
+
+/home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform/src/argj801_lcm/include/lcmmessages/DiscreteDevice.hpp:
 
 /usr/include/c++/11/sstream:
 
@@ -1031,3 +1026,5 @@ src/argj801_lcm/CMakeFiles/argj801_lcm.dir/src/LCM_interface.cpp.o: /home/rhobto
 /usr/include/c++/11/memory:
 
 /usr/include/c++/11/bits/unique_ptr.h:
+
+/usr/include/c++/11/bits/shared_ptr_atomic.h:

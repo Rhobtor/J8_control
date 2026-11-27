@@ -69,13 +69,14 @@ include fixposition_driver_ros2__rs/CMakeFiles/fixposition_driver_ros2__rs.dir/p
 fixposition_driver_ros2__rs/CMakeFiles/fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs
 fixposition_driver_ros2__rs/CMakeFiles/fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/build.rs
 fixposition_driver_ros2__rs/CMakeFiles/fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/Cargo.toml
-fixposition_driver_ros2__rs/CMakeFiles/fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg.rs
-fixposition_driver_ros2__rs/CMakeFiles/fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg/rmw.rs
 
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/lib/rosidl_generator_rs/rosidl_generator_rs
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action.rs.em
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action/rmw.rs.em
+rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/build.rs.em
+rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/Cargo.toml.em
+rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/lib.rs.em
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg.rs.em
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg/rmw.rs.em
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/srv.rs.em
@@ -84,8 +85,6 @@ rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/sha
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/msg_rmw.rs.em
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_idiomatic.rs.em
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
-rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: rosidl_adapter/fixposition_driver_ros2/msg/VRTK.idl
-rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: rosidl_adapter/fixposition_driver_ros2/msg/Speed.idl
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: rosidl_adapter/fixposition_driver_ros2/msg/VRTK.idl
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: rosidl_adapter/fixposition_driver_ros2/msg/Speed.idl
 rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs: /opt/ros/humble/share/std_msgs/msg/Bool.idl
@@ -172,18 +171,10 @@ rosidl_generator_rs/fixposition_driver_ros2/rust/build.rs: rosidl_generator_rs/f
 rosidl_generator_rs/fixposition_driver_ros2/rust/Cargo.toml: rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/fixposition_driver_ros2/rust/Cargo.toml
 
-rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg.rs: rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg.rs
-
-rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg/rmw.rs: rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg/rmw.rs
-
 fixposition_driver_ros2__rs: fixposition_driver_ros2__rs/CMakeFiles/fixposition_driver_ros2__rs
 fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/Cargo.toml
 fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/build.rs
 fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/src/lib.rs
-fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg.rs
-fixposition_driver_ros2__rs: rosidl_generator_rs/fixposition_driver_ros2/rust/src/msg/rmw.rs
 fixposition_driver_ros2__rs: fixposition_driver_ros2__rs/CMakeFiles/fixposition_driver_ros2__rs.dir/build.make
 .PHONY : fixposition_driver_ros2__rs
 

@@ -2,8 +2,6 @@ file(REMOVE_RECURSE
   "../rosidl_generator_rs/path_manager_interfaces/rust/Cargo.toml"
   "../rosidl_generator_rs/path_manager_interfaces/rust/build.rs"
   "../rosidl_generator_rs/path_manager_interfaces/rust/src/lib.rs"
-  "../rosidl_generator_rs/path_manager_interfaces/rust/src/srv.rs"
-  "../rosidl_generator_rs/path_manager_interfaces/rust/src/srv/rmw.rs"
   "CMakeFiles/path_manager_interfaces__rs"
 )
 

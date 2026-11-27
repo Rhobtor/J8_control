@@ -69,13 +69,14 @@ include ctl_mission_interfaces__rs/CMakeFiles/ctl_mission_interfaces__rs.dir/pro
 ctl_mission_interfaces__rs/CMakeFiles/ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs
 ctl_mission_interfaces__rs/CMakeFiles/ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/build.rs
 ctl_mission_interfaces__rs/CMakeFiles/ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/Cargo.toml
-ctl_mission_interfaces__rs/CMakeFiles/ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/src/srv.rs
-ctl_mission_interfaces__rs/CMakeFiles/ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/src/srv/rmw.rs
 
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/lib/rosidl_generator_rs/rosidl_generator_rs
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_rs/__init__.py
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action.rs.em
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/action/rmw.rs.em
+rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/build.rs.em
+rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/Cargo.toml.em
+rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/lib.rs.em
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg.rs.em
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/msg/rmw.rs.em
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/srv.rs.em
@@ -84,17 +85,6 @@ rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/shar
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/msg_rmw.rs.em
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_idiomatic.rs.em
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: /opt/ros/humble/share/rosidl_generator_rs/resource/templates/srv_rmw.rs.em
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ChangeMode.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/GetMode.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ChangeSpeed.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ConfigSimpleCtl.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/GetPossibleTransitions.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ChangeController.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ConfigPurePursuitCtrl.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ConfigStanleyCtrl.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ConfigDynamicPureCtrl.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ConfigDynamicLAPureCtrl.idl
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ConfigRegulatedPureCtrl.idl
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ChangeMode.idl
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/GetMode.idl
 rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs: rosidl_adapter/ctl_mission_interfaces/srv/ChangeSpeed.idl
@@ -190,18 +180,10 @@ rosidl_generator_rs/ctl_mission_interfaces/rust/build.rs: rosidl_generator_rs/ct
 rosidl_generator_rs/ctl_mission_interfaces/rust/Cargo.toml: rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/ctl_mission_interfaces/rust/Cargo.toml
 
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/srv.rs: rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/ctl_mission_interfaces/rust/src/srv.rs
-
-rosidl_generator_rs/ctl_mission_interfaces/rust/src/srv/rmw.rs: rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs
-	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_rs/ctl_mission_interfaces/rust/src/srv/rmw.rs
-
 ctl_mission_interfaces__rs: ctl_mission_interfaces__rs/CMakeFiles/ctl_mission_interfaces__rs
 ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/Cargo.toml
 ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/build.rs
 ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/src/lib.rs
-ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/src/srv.rs
-ctl_mission_interfaces__rs: rosidl_generator_rs/ctl_mission_interfaces/rust/src/srv/rmw.rs
 ctl_mission_interfaces__rs: ctl_mission_interfaces__rs/CMakeFiles/ctl_mission_interfaces__rs.dir/build.make
 .PHONY : ctl_mission_interfaces__rs
 
