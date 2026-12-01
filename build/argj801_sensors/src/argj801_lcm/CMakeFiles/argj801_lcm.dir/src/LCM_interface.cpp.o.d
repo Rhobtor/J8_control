@@ -132,6 +132,7 @@ src/argj801_lcm/CMakeFiles/argj801_lcm.dir/src/LCM_interface.cpp.o: \
  /usr/include/c++/11/bits/stl_vector.h \
  /usr/include/c++/11/bits/stl_bvector.h \
  /usr/include/c++/11/bits/vector.tcc /usr/local/include/lcm/lcm.h \
+ /usr/local/include/lcm/lcm_c_namespace.h \
  /usr/local/include/lcm/lcm_version.h /usr/local/include/lcm/lcm_export.h \
  /usr/local/include/lcm/eventlog.h /usr/include/c++/11/functional \
  /usr/include/c++/11/tuple /usr/include/c++/11/utility \

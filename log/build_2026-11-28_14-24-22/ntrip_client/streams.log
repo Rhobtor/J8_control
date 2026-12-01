@@ -1,0 +1,62 @@
+[1.596s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/ntrip_client': PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ntrip_client build --build-base /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build install --record /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/install.log --install-scripts $base/lib/ntrip_client --single-version-externally-managed install_data
+[1.987s] running egg_info
+[1.987s] creating ../../../build/ntrip_client/ntrip_client.egg-info
+[1.987s] writing ../../../build/ntrip_client/ntrip_client.egg-info/PKG-INFO
+[1.987s] writing dependency_links to ../../../build/ntrip_client/ntrip_client.egg-info/dependency_links.txt
+[1.987s] writing requirements to ../../../build/ntrip_client/ntrip_client.egg-info/requires.txt
+[1.987s] writing top-level names to ../../../build/ntrip_client/ntrip_client.egg-info/top_level.txt
+[1.987s] writing manifest file '../../../build/ntrip_client/ntrip_client.egg-info/SOURCES.txt'
+[1.987s] /home/rhobtor/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:287: UserWarning: Unknown distribution option: 'tests_require'
+[1.987s]   warnings.warn(msg)
+[1.987s] /home/rhobtor/.local/lib/python3.10/site-packages/setuptools/dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+[1.988s] !!
+[1.988s] 
+[1.988s]         ********************************************************************************
+[1.988s]         Please consider removing the following classifiers in favor of a SPDX license expression:
+[1.988s] 
+[1.988s]         License :: OSI Approved :: MIT Software License
+[1.988s] 
+[1.988s]         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+[1.988s]         ********************************************************************************
+[1.988s] 
+[1.988s] !!
+[1.988s]   self._finalize_license_expression()
+[2.022s] reading manifest file '../../../build/ntrip_client/ntrip_client.egg-info/SOURCES.txt'
+[2.022s] adding license file 'LICENSE'
+[2.023s] writing manifest file '../../../build/ntrip_client/ntrip_client.egg-info/SOURCES.txt'
+[2.023s] running build
+[2.023s] running build_py
+[2.027s] creating /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/lib/ntrip_client
+[2.027s] copying src/ntrip_client/__init__.py -> /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/lib/ntrip_client
+[2.027s] copying src/ntrip_client/rtcm_parser.py -> /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/lib/ntrip_client
+[2.027s] copying src/ntrip_client/nmea_parser.py -> /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/lib/ntrip_client
+[2.027s] copying src/ntrip_client/ntrip_client.py -> /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/lib/ntrip_client
+[2.027s] running build_scripts
+[2.027s] creating /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/scripts-3.10
+[2.027s] copying and adjusting scripts/ntrip_ros.py -> /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/scripts-3.10
+[2.027s] changing mode of /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/scripts-3.10/ntrip_ros.py from 664 to 775
+[2.027s] running install
+[2.030s] running install_lib
+[2.054s] creating /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client
+[2.055s] copying /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/lib/ntrip_client/__init__.py -> /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client
+[2.055s] copying /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/lib/ntrip_client/rtcm_parser.py -> /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client
+[2.055s] copying /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/lib/ntrip_client/nmea_parser.py -> /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client
+[2.055s] copying /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/lib/ntrip_client/ntrip_client.py -> /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client
+[2.056s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client/__init__.py to __init__.cpython-310.pyc
+[2.056s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client/rtcm_parser.py to rtcm_parser.cpython-310.pyc
+[2.056s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client/nmea_parser.py to nmea_parser.cpython-310.pyc
+[2.057s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client/ntrip_client.py to ntrip_client.cpython-310.pyc
+[2.060s] running install_data
+[2.060s] creating /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/share/ament_index/resource_index/packages
+[2.060s] copying resource/ntrip_client -> /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/share/ament_index/resource_index/packages
+[2.060s] copying package.xml -> /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/share/ntrip_client
+[2.060s] copying launch/ntrip_client_launch.py -> /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/share/ntrip_client
+[2.060s] copying launch/gps_ntrip_launch.py -> /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/share/ntrip_client
+[2.060s] running install_egg_info
+[2.112s] Copying ../../../build/ntrip_client/ntrip_client.egg-info to /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages/ntrip_client-1.2.0-py3.10.egg-info
+[2.112s] running install_scripts
+[2.115s] creating /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/ntrip_client
+[2.115s] copying /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build/scripts-3.10/ntrip_ros.py -> /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/ntrip_client
+[2.115s] changing mode of /home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/ntrip_client/ntrip_ros.py to 775
+[2.116s] writing list of installed files to '/home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/install.log'
+[2.291s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/ntrip_client' returned '0': PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rhobtor/PHD/j8_control/J8_control/install/ntrip_client/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ntrip_client build --build-base /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/build install --record /home/rhobtor/PHD/j8_control/J8_control/build/ntrip_client/install.log --install-scripts $base/lib/ntrip_client --single-version-externally-managed install_data

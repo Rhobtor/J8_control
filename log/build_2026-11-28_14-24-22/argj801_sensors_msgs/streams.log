@@ -1,0 +1,266 @@
+[0.039s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors_msgs -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs
+[1.063s] -- The C compiler identification is GNU 11.4.0
+[1.063s] -- The CXX compiler identification is GNU 11.4.0
+[1.063s] -- Detecting C compiler ABI info
+[1.063s] -- Detecting C compiler ABI info - done
+[1.063s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.063s] -- Detecting C compile features
+[1.063s] -- Detecting C compile features - done
+[1.063s] -- Detecting CXX compiler ABI info
+[1.063s] -- Detecting CXX compiler ABI info - done
+[1.063s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.063s] -- Detecting CXX compile features
+[1.064s] -- Detecting CXX compile features - done
+[1.064s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.064s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.064s] -- Found rosidl_default_runtime: 1.2.1 (/opt/ros/humble/share/rosidl_default_runtime/cmake)
+[1.064s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.064s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.064s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.064s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.065s] -- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)
+[1.257s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.508s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.810s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.834s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.835s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.857s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.857s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.858s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.858s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.874s] -- Found PythonExtra: .so  
+[2.048s] -- Configuring done
+[2.086s] -- Generating done
+[2.099s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs
+[2.145s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors_msgs -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs
+[2.148s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs -- -j20 -l20
+[2.309s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.309s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.309s] [  7%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[2.310s] [  7%] Built target ament_cmake_python_copy_argj801_sensors_msgs
+[2.515s] running egg_info
+[2.546s] creating argj801_sensors_msgs.egg-info
+[2.550s] writing argj801_sensors_msgs.egg-info/PKG-INFO
+[2.550s] writing dependency_links to argj801_sensors_msgs.egg-info/dependency_links.txt
+[2.550s] [  7%] Built target argj801_sensors_msgs__rs
+[2.550s] writing top-level names to argj801_sensors_msgs.egg-info/top_level.txt
+[2.550s] writing manifest file 'argj801_sensors_msgs.egg-info/SOURCES.txt'
+[2.617s] reading manifest file 'argj801_sensors_msgs.egg-info/SOURCES.txt'
+[2.627s] writing manifest file 'argj801_sensors_msgs.egg-info/SOURCES.txt'
+[2.717s] [  7%] Built target ament_cmake_python_build_argj801_sensors_msgs_egg
+[2.801s] [  7%] Built target argj801_sensors_msgs__cpp
+[2.805s] [ 10%] [32mBuilding C object CMakeFiles/argj801_sensors_msgs__rosidl_generator_c.dir/rosidl_generator_c/argj801_sensors_msgs/msg/detail/motor_telemetry__functions.c.o[0m
+[2.817s] [ 12%] [32mBuilding C object CMakeFiles/argj801_sensors_msgs__rosidl_generator_c.dir/rosidl_generator_c/argj801_sensors_msgs/msg/detail/odometer__functions.c.o[0m
+[2.832s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.832s] [ 17%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.838s] [ 20%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.950s] [ 22%] [32m[1mLinking C shared library libargj801_sensors_msgs__rosidl_generator_c.so[0m
+[3.063s] [ 22%] Built target argj801_sensors_msgs__rosidl_generator_c
+[3.094s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.095s] [ 27%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.100s] [ 30%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.500s] [ 32%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/argj801_sensors_msgs/msg/detail/dds_fastrtps/motor_telemetry__type_support.cpp.o[0m
+[3.518s] [ 35%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/argj801_sensors_msgs/msg/detail/dds_fastrtps/odometer__type_support.cpp.o[0m
+[3.538s] [ 37%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/argj801_sensors_msgs/msg/detail/odometer__type_support.cpp.o[0m
+[3.539s] [ 40%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/argj801_sensors_msgs/msg/detail/motor_telemetry__type_support.cpp.o[0m
+[3.656s] [ 42%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/argj801_sensors_msgs/msg/odometer__type_support.cpp.o[0m
+[3.662s] [ 45%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/argj801_sensors_msgs/msg/motor_telemetry__type_support.cpp.o[0m
+[3.785s] [ 47%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/argj801_sensors_msgs/msg/detail/odometer__type_support_c.cpp.o[0m
+[3.789s] [ 50%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/argj801_sensors_msgs/msg/detail/motor_telemetry__type_support_c.cpp.o[0m
+[3.990s] [ 52%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/argj801_sensors_msgs/msg/motor_telemetry__type_support.cpp.o[0m
+[4.005s] [ 55%] [32mBuilding CXX object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/argj801_sensors_msgs/msg/odometer__type_support.cpp.o[0m
+[4.103s] [ 57%] [32m[1mLinking CXX shared library libargj801_sensors_msgs__rosidl_typesupport_c.so[0m
+[4.171s] [ 60%] [32mBuilding C object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/argj801_sensors_msgs/msg/detail/odometer__type_support.c.o[0m
+[4.179s] [ 62%] [32mBuilding C object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/argj801_sensors_msgs/msg/detail/motor_telemetry__type_support.c.o[0m
+[4.192s] [ 62%] Built target argj801_sensors_msgs__rosidl_typesupport_c
+[4.310s] [ 65%] [32m[1mLinking C shared library libargj801_sensors_msgs__rosidl_typesupport_introspection_c.so[0m
+[4.416s] [ 65%] Built target argj801_sensors_msgs__rosidl_typesupport_introspection_c
+[4.420s] [ 67%] [32m[1mLinking CXX shared library libargj801_sensors_msgs__rosidl_typesupport_cpp.so[0m
+[4.551s] [ 67%] Built target argj801_sensors_msgs__rosidl_typesupport_cpp
+[4.711s] [ 70%] [32m[1mLinking CXX shared library libargj801_sensors_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.718s] [ 72%] [32m[1mLinking CXX shared library libargj801_sensors_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[4.744s] [ 75%] [32m[1mLinking CXX shared library libargj801_sensors_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[4.998s] [ 75%] Built target argj801_sensors_msgs__rosidl_typesupport_fastrtps_cpp
+[5.071s] [ 75%] Built target argj801_sensors_msgs__rosidl_typesupport_fastrtps_c
+[5.108s] [ 75%] Built target argj801_sensors_msgs__rosidl_typesupport_introspection_cpp
+[5.164s] [ 75%] Built target argj801_sensors_msgs
+[5.207s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[6.603s] [ 77%] Built target argj801_sensors_msgs__py
+[6.653s] [ 80%] [32mBuilding C object CMakeFiles/argj801_sensors_msgs__rosidl_generator_py.dir/rosidl_generator_py/argj801_sensors_msgs/msg/_motor_telemetry_s.c.o[0m
+[6.655s] [ 82%] [32mBuilding C object CMakeFiles/argj801_sensors_msgs__rosidl_generator_py.dir/rosidl_generator_py/argj801_sensors_msgs/msg/_odometer_s.c.o[0m
+[6.990s] [ 85%] [32m[1mLinking C shared library rosidl_generator_py/argj801_sensors_msgs/libargj801_sensors_msgs__rosidl_generator_py.so[0m
+[7.108s] [ 85%] Built target argj801_sensors_msgs__rosidl_generator_py
+[7.167s] [ 87%] [32mBuilding C object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/argj801_sensors_msgs/_argj801_sensors_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[7.214s] [ 90%] [32mBuilding C object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/argj801_sensors_msgs/_argj801_sensors_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[7.216s] [ 92%] [32mBuilding C object CMakeFiles/argj801_sensors_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/argj801_sensors_msgs/_argj801_sensors_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[7.567s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.601s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.629s] [100%] [32m[1mLinking C shared library rosidl_generator_py/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.784s] [100%] Built target argj801_sensors_msgs__rosidl_typesupport_c__pyext
+[7.808s] [100%] Built target argj801_sensors_msgs__rosidl_typesupport_fastrtps_c__pyext
+[7.809s] [100%] Built target argj801_sensors_msgs__rosidl_typesupport_introspection_c__pyext
+[7.874s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs -- -j20 -l20
+[7.875s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs
+[8.727s] -- Install configuration: ""
+[8.727s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/ament_index/resource_index/rosidl_interfaces/argj801_sensors_msgs
+[8.727s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/rosidl_generator_c__visibility_control.h
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/motor_telemetry.h
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__type_support.h
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__functions.h
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__struct.h
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__struct.h
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__functions.h
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__functions.c
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__functions.c
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__type_support.h
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/odometer.h
+[8.728s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/environment/library_path.sh
+[8.729s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/environment/library_path.dsv
+[8.729s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_generator_c.so
+[8.734s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_generator_c.so" to ""
+[8.734s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs
+[8.734s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg
+[8.734s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[8.734s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail
+[8.734s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__rosidl_typesupport_fastrtps_c.h
+[8.734s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__rosidl_typesupport_fastrtps_c.h
+[8.734s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_fastrtps_c.so
+[8.734s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[8.734s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs
+[8.734s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg
+[8.734s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[8.735s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__rosidl_typesupport_introspection_c.h
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__type_support.c
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__type_support.c
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__rosidl_typesupport_introspection_c.h
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_introspection_c.so
+[8.735s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_introspection_c.so" to ""
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_c.so
+[8.735s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_c.so" to ""
+[8.735s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs
+[8.735s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/motor_telemetry.hpp
+[8.735s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__traits.hpp
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__builder.hpp
+[8.735s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__struct.hpp
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__type_support.hpp
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__builder.hpp
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__traits.hpp
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__struct.hpp
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__type_support.hpp
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/odometer.hpp
+[8.736s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs
+[8.736s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[8.736s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/dds_fastrtps
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__rosidl_typesupport_fastrtps_cpp.hpp
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__rosidl_typesupport_fastrtps_cpp.hpp
+[8.736s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_fastrtps_cpp.so
+[8.736s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[8.737s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs
+[8.737s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg
+[8.737s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail
+[8.737s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__rosidl_typesupport_introspection_cpp.hpp
+[8.737s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/motor_telemetry__type_support.cpp
+[8.750s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__rosidl_typesupport_introspection_cpp.hpp
+[8.750s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/include/argj801_sensors_msgs/argj801_sensors_msgs/msg/detail/odometer__type_support.cpp
+[8.750s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_introspection_cpp.so
+[8.750s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[8.750s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_cpp.so
+[8.750s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_typesupport_cpp.so" to ""
+[8.750s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/environment/pythonpath.sh
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/environment/pythonpath.dsv
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs-0.0.0-py3.10.egg-info
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/__init__.py
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg
+[8.751s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg/_motor_telemetry_s.c
+[8.752s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg/__init__.py
+[8.752s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg/_motor_telemetry.py
+[8.752s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg/_odometer_s.c
+[8.752s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg/_odometer.py
+[8.752s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/libargj801_sensors_msgs__rosidl_generator_py.so
+[8.752s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/_argj801_sensors_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[8.752s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/_argj801_sensors_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[8.752s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/_argj801_sensors_msgs_s.ep.rosidl_typesupport_c.c
+[8.752s] Listing '/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs'...
+[8.752s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/__init__.py'...
+[8.752s] Listing '/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg'...
+[8.752s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg/__init__.py'...
+[8.752s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg/_motor_telemetry.py'...
+[8.752s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/msg/_odometer.py'...
+[8.752s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[8.752s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[8.753s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[8.753s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[8.753s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[8.753s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/local/lib/python3.10/dist-packages/argj801_sensors_msgs/argj801_sensors_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[8.760s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_generator_py.so
+[8.761s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/lib/libargj801_sensors_msgs__rosidl_generator_py.so" to ""
+[8.761s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/rust
+[8.761s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/rust/build.rs
+[8.761s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/rust/src
+[8.761s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/rust/src/msg.rs
+[8.761s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/rust/src/msg
+[8.761s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/rust/src/msg/rmw.rs
+[8.761s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/rust/src/lib.rs
+[8.761s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/rust/Cargo.toml
+[8.761s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/msg/MotorTelemetry.idl
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/msg/Odometer.idl
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/msg/MotorTelemetry.msg
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/msg/Odometer.msg
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/ament_index/resource_index/package_run_dependencies/argj801_sensors_msgs
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/ament_index/resource_index/parent_prefix_path/argj801_sensors_msgs
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/environment/ament_prefix_path.sh
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/environment/ament_prefix_path.dsv
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/environment/path.sh
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/environment/path.dsv
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/local_setup.bash
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/local_setup.sh
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/local_setup.zsh
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/local_setup.dsv
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/package.dsv
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/ament_index/resource_index/packages/argj801_sensors_msgs
+[8.762s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/export_argj801_sensors_msgs__rosidl_generator_cExport.cmake
+[8.763s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/export_argj801_sensors_msgs__rosidl_generator_cExport-noconfig.cmake
+[8.763s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/export_argj801_sensors_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[8.763s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/export_argj801_sensors_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[8.763s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgs__rosidl_typesupport_introspection_cExport.cmake
+[8.763s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[8.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgs__rosidl_typesupport_cExport.cmake
+[8.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[8.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/export_argj801_sensors_msgs__rosidl_generator_cppExport.cmake
+[8.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/export_argj801_sensors_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[8.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/export_argj801_sensors_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[8.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgs__rosidl_typesupport_cppExport.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/export_argj801_sensors_msgs__rosidl_generator_pyExport.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/export_argj801_sensors_msgs__rosidl_generator_pyExport-noconfig.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/rosidl_cmake-extras.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgsConfig.cmake
+[8.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/cmake/argj801_sensors_msgsConfig-version.cmake
+[8.778s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_sensors_msgs/share/argj801_sensors_msgs/package.xml
+[8.850s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/argj801_sensors_msgs

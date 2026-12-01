@@ -14,33 +14,28 @@ if(NOT _exported_typesupport_libraries STREQUAL "")
 
     if(NOT IS_ABSOLUTE "${_library}")
       # search for library target relative to this CMake file
-      unset(_wiimote_msgs_exported_typesupport_library)
-      unset(_wiimote_msgs_exported_typesupport_library CACHE)
+      set(_lib "NOTFOUND")
       find_library(
-        _wiimote_msgs_exported_typesupport_library NAMES "${_library}"
+        _lib NAMES "${_library}"
         PATHS "${wiimote_msgs_DIR}/../../../lib"
         NO_DEFAULT_PATH NO_CMAKE_FIND_ROOT_PATH
       )
 
-      if(NOT _wiimote_msgs_exported_typesupport_library)
+      if(NOT _lib)
         # the library wasn't found
         message(FATAL_ERROR
           "Package 'wiimote_msgs' exports the typesupport library '${_library}' which couldn't be found")
-      elseif(NOT IS_ABSOLUTE "${_wiimote_msgs_exported_typesupport_library}")
+      elseif(NOT IS_ABSOLUTE "${_lib}")
         # the found library must be an absolute path
         message(FATAL_ERROR
-          "Package 'wiimote_msgs' found the typesupport library '${_library}' at '${_wiimote_msgs_exported_typesupport_library}' "
+          "Package 'wiimote_msgs' found the typesupport library '${_library}' at '${_lib}' "
           "which is not an absolute path")
-      elseif(NOT EXISTS "${_wiimote_msgs_exported_typesupport_library}")
+      elseif(NOT EXISTS "${_lib}")
         # the found library must exist
-        message(FATAL_ERROR
-          "Package 'wiimote_msgs' found the typesupport library '${_wiimote_msgs_exported_typesupport_library}' which doesn't exist")
+        message(FATAL_ERROR "Package 'wiimote_msgs' found the typesupport library '${_lib}' which doesn't exist")
       else()
-        list(APPEND wiimote_msgs_LIBRARIES${_suffix} ${_cfg} "${_wiimote_msgs_exported_typesupport_library}")
+        list(APPEND wiimote_msgs_LIBRARIES${_suffix} ${_cfg} "${_lib}")
       endif()
-
-      unset(_wiimote_msgs_exported_typesupport_library)
-      unset(_wiimote_msgs_exported_typesupport_library CACHE)
 
     else()
       if(NOT EXISTS "${_library}")

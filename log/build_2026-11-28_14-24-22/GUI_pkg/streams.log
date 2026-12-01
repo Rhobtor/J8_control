@@ -1,0 +1,70 @@
+[1.615s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/src/GUI_pkg': PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/GUI_pkg build --build-base /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build install --record /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/install.log --install-scripts $base/lib/GUI_pkg --single-version-externally-managed
+[1.775s] /home/rhobtor/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:287: UserWarning: Unknown distribution option: 'tests_require'
+[1.775s]   warnings.warn(msg)
+[1.829s] running egg_info
+[1.845s] creating ../../build/GUI_pkg/GUI_pkg.egg-info
+[1.846s] writing ../../build/GUI_pkg/GUI_pkg.egg-info/PKG-INFO
+[1.846s] writing dependency_links to ../../build/GUI_pkg/GUI_pkg.egg-info/dependency_links.txt
+[1.846s] writing entry points to ../../build/GUI_pkg/GUI_pkg.egg-info/entry_points.txt
+[1.846s] writing requirements to ../../build/GUI_pkg/GUI_pkg.egg-info/requires.txt
+[1.846s] writing top-level names to ../../build/GUI_pkg/GUI_pkg.egg-info/top_level.txt
+[1.846s] writing manifest file '../../build/GUI_pkg/GUI_pkg.egg-info/SOURCES.txt'
+[1.879s] reading manifest file '../../build/GUI_pkg/GUI_pkg.egg-info/SOURCES.txt'
+[1.880s] writing manifest file '../../build/GUI_pkg/GUI_pkg.egg-info/SOURCES.txt'
+[1.891s] running build
+[1.891s] running build_py
+[1.891s] creating /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.891s] copying GUI_pkg/__init__.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.891s] copying GUI_pkg/ros_classes.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.891s] copying GUI_pkg/gui_node.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.891s] copying GUI_pkg/mainwindow.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.892s] copying GUI_pkg/tabs.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.892s] copying GUI_pkg/ui_tabs.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.892s] copying GUI_pkg/zoom_image_handler.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.892s] copying GUI_pkg/geonav_conversions.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.892s] copying GUI_pkg/path_utils.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.892s] copying GUI_pkg/profile_analisys.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.892s] copying GUI_pkg/profiler.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.892s] copying GUI_pkg/ui_form.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg
+[1.892s] creating /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/cythonized_code
+[1.892s] copying GUI_pkg/cythonized_code/__init__.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/cythonized_code
+[1.892s] copying GUI_pkg/cythonized_code/setup.py -> /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/cythonized_code
+[1.892s] running install
+[1.892s] running install_lib
+[1.909s] creating /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.909s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/__init__.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.909s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/ros_classes.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.910s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/gui_node.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.910s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/mainwindow.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.910s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/tabs.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.910s] creating /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/cythonized_code
+[1.910s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/cythonized_code/__init__.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/cythonized_code
+[1.911s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/cythonized_code/setup.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/cythonized_code
+[1.911s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/ui_tabs.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.911s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/zoom_image_handler.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.912s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/geonav_conversions.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.912s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/path_utils.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.913s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/profile_analisys.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.913s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/profiler.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.913s] copying /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build/lib/GUI_pkg/ui_form.py -> /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg
+[1.913s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/__init__.py to __init__.cpython-310.pyc
+[1.913s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/ros_classes.py to ros_classes.cpython-310.pyc
+[1.917s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/gui_node.py to gui_node.cpython-310.pyc
+[1.917s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/mainwindow.py to mainwindow.cpython-310.pyc
+[1.926s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/tabs.py to tabs.cpython-310.pyc
+[1.930s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/cythonized_code/__init__.py to __init__.cpython-310.pyc
+[1.930s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/cythonized_code/setup.py to setup.cpython-310.pyc
+[1.931s] Sorry: IndentationError: unexpected indent (tabs.py, line 415)
+[1.931s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/ui_tabs.py to ui_tabs.cpython-310.pyc
+[1.934s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/zoom_image_handler.py to zoom_image_handler.cpython-310.pyc
+[1.934s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/geonav_conversions.py to geonav_conversions.cpython-310.pyc
+[1.935s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/path_utils.py to path_utils.cpython-310.pyc
+[1.935s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/profile_analisys.py to profile_analisys.cpython-310.pyc
+[1.936s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/profiler.py to profiler.cpython-310.pyc
+[1.936s] byte-compiling /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg/ui_form.py to ui_form.cpython-310.pyc
+[1.938s] running install_egg_info
+[1.950s] Copying ../../build/GUI_pkg/GUI_pkg.egg-info to /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages/GUI_pkg-0.0.0-py3.10.egg-info
+[1.951s] running install_scripts
+[1.976s] Installing gui_node script to /home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/GUI_pkg
+[1.977s] writing list of installed files to '/home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/install.log'
+[2.009s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/src/GUI_pkg' returned '0': PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rhobtor/PHD/j8_control/J8_control/install/GUI_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/GUI_pkg build --build-base /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/build install --record /home/rhobtor/PHD/j8_control/J8_control/build/GUI_pkg/install.log --install-scripts $base/lib/GUI_pkg --single-version-externally-managed

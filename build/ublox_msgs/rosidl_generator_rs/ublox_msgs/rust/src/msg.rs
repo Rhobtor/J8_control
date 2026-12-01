@@ -133,7 +133,7 @@ impl rosidl_runtime_rs::Message for AidALM {
       std::borrow::Cow::Owned(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         svid: msg.svid,
         week: msg.week,
-        dwrd: msg.dwrd.into(),
+        dwrd: msg.dwrd.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
       svid: msg.svid,
@@ -147,9 +147,7 @@ impl rosidl_runtime_rs::Message for AidALM {
     Self {
       svid: msg.svid,
       week: msg.week,
-      dwrd: msg.dwrd
-          .into_iter()
-          .collect(),
+      dwrd: msg.dwrd.into(),
     }
   }
 }
@@ -227,9 +225,9 @@ impl rosidl_runtime_rs::Message for AidEPH {
       std::borrow::Cow::Owned(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         svid: msg.svid,
         how: msg.how,
-        sf1d: msg.sf1d.into(),
-        sf2d: msg.sf2d.into(),
-        sf3d: msg.sf3d.into(),
+        sf1d: msg.sf1d.as_slice().into(),
+        sf2d: msg.sf2d.as_slice().into(),
+        sf3d: msg.sf3d.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
       svid: msg.svid,
@@ -245,15 +243,9 @@ impl rosidl_runtime_rs::Message for AidEPH {
     Self {
       svid: msg.svid,
       how: msg.how,
-      sf1d: msg.sf1d
-          .into_iter()
-          .collect(),
-      sf2d: msg.sf2d
-          .into_iter()
-          .collect(),
-      sf3d: msg.sf3d
-          .into_iter()
-          .collect(),
+      sf1d: msg.sf1d.into(),
+      sf2d: msg.sf2d.into(),
+      sf3d: msg.sf3d.into(),
     }
   }
 }
@@ -3704,8 +3696,8 @@ impl rosidl_runtime_rs::Message for EsfMEAS {
         time_tag: msg.time_tag,
         flags: msg.flags,
         id: msg.id,
-        data: msg.data.into(),
-        calib_t_tag: msg.calib_t_tag.into(),
+        data: msg.data.as_slice().into(),
+        calib_t_tag: msg.calib_t_tag.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
       time_tag: msg.time_tag,
@@ -3722,12 +3714,8 @@ impl rosidl_runtime_rs::Message for EsfMEAS {
       time_tag: msg.time_tag,
       flags: msg.flags,
       id: msg.id,
-      data: msg.data
-          .into_iter()
-          .collect(),
-      calib_t_tag: msg.calib_t_tag
-          .into_iter()
-          .collect(),
+      data: msg.data.into(),
+      calib_t_tag: msg.calib_t_tag.into(),
     }
   }
 }
@@ -4346,7 +4334,7 @@ impl rosidl_runtime_rs::Message for Inf {
   fn into_rmw_message(msg_cow: std::borrow::Cow<'_, Self>) -> std::borrow::Cow<'_, Self::RmwMsg> {
     match msg_cow {
       std::borrow::Cow::Owned(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
-        str: msg.str.into(),
+        str: msg.str.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         str: msg.str.as_slice().into(),
@@ -4356,9 +4344,7 @@ impl rosidl_runtime_rs::Message for Inf {
 
   fn from_rmw_message(msg: Self::RmwMsg) -> Self {
     Self {
-      str: msg.str
-          .into_iter()
-          .collect(),
+      str: msg.str.into(),
     }
   }
 }
@@ -9166,7 +9152,7 @@ impl rosidl_runtime_rs::Message for RxmALM {
       std::borrow::Cow::Owned(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         svid: msg.svid,
         week: msg.week,
-        dwrd: msg.dwrd.into(),
+        dwrd: msg.dwrd.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
       svid: msg.svid,
@@ -9180,9 +9166,7 @@ impl rosidl_runtime_rs::Message for RxmALM {
     Self {
       svid: msg.svid,
       week: msg.week,
-      dwrd: msg.dwrd
-          .into_iter()
-          .collect(),
+      dwrd: msg.dwrd.into(),
     }
   }
 }
@@ -9253,9 +9237,9 @@ impl rosidl_runtime_rs::Message for RxmEPH {
       std::borrow::Cow::Owned(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         svid: msg.svid,
         how: msg.how,
-        sf1d: msg.sf1d.into(),
-        sf2d: msg.sf2d.into(),
-        sf3d: msg.sf3d.into(),
+        sf1d: msg.sf1d.as_slice().into(),
+        sf2d: msg.sf2d.as_slice().into(),
+        sf3d: msg.sf3d.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
       svid: msg.svid,
@@ -9271,15 +9255,9 @@ impl rosidl_runtime_rs::Message for RxmEPH {
     Self {
       svid: msg.svid,
       how: msg.how,
-      sf1d: msg.sf1d
-          .into_iter()
-          .collect(),
-      sf2d: msg.sf2d
-          .into_iter()
-          .collect(),
-      sf3d: msg.sf3d
-          .into_iter()
-          .collect(),
+      sf1d: msg.sf1d.into(),
+      sf2d: msg.sf2d.into(),
+      sf3d: msg.sf3d.into(),
     }
   }
 }
@@ -9989,7 +9967,7 @@ impl rosidl_runtime_rs::Message for RxmSFRBX {
         chn: msg.chn,
         version: msg.version,
         reserved1: msg.reserved1,
-        dwrd: msg.dwrd.into(),
+        dwrd: msg.dwrd.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
       gnss_id: msg.gnss_id,
@@ -10015,9 +9993,7 @@ impl rosidl_runtime_rs::Message for RxmSFRBX {
       chn: msg.chn,
       version: msg.version,
       reserved1: msg.reserved1,
-      dwrd: msg.dwrd
-          .into_iter()
-          .collect(),
+      dwrd: msg.dwrd.into(),
     }
   }
 }

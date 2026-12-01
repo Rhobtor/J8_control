@@ -723,6 +723,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_sensors_node.cpp
  /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/include/argj801_sensors/argj801_sensors_interface.hpp \
  /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/src/argj801_lcm/include/argj801_lcm/LCM_interface.hpp \
  /usr/local/include/lcm/lcm-cpp.hpp /usr/local/include/lcm/lcm.h \
+ /usr/local/include/lcm/lcm_c_namespace.h \
  /usr/local/include/lcm/lcm_version.h /usr/local/include/lcm/lcm_export.h \
  /usr/local/include/lcm/eventlog.h \
  /usr/local/include/lcm/lcm-cpp-impl.hpp \

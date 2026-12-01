@@ -336,7 +336,7 @@ check_goal: /usr/lib/x86_64-linux-gnu/libboost_atomic.so.1.74.0
 check_goal: /usr/lib/x86_64-linux-gnu/libignition-transport8.so.8.2.1
 check_goal: /usr/lib/x86_64-linux-gnu/libignition-fuel_tools4.so.4.4.0
 check_goal: /usr/lib/x86_64-linux-gnu/libignition-msgs5.so.5.8.1
-check_goal: /usr/lib/x86_64-linux-gnu/libignition-math6.so.6.16.0
+check_goal: /usr/lib/x86_64-linux-gnu/libignition-math6.so.6.17.0
 check_goal: /usr/lib/x86_64-linux-gnu/libprotobuf.so
 check_goal: /usr/lib/x86_64-linux-gnu/libignition-common3.so.3.14.0
 check_goal: /usr/lib/x86_64-linux-gnu/libuuid.so

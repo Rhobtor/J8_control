@@ -732,6 +732,7 @@ CMakeFiles/ARGJ801_ctl_platform.dir/src/main.cpp.o: \
  /usr/include/c++/11/math.h \
  /home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform/src/argj801_lcm/include/argj801_lcm/LCM_interface.hpp \
  /usr/local/include/lcm/lcm-cpp.hpp /usr/local/include/lcm/lcm.h \
+ /usr/local/include/lcm/lcm_c_namespace.h \
  /usr/local/include/lcm/lcm_version.h /usr/local/include/lcm/lcm_export.h \
  /usr/local/include/lcm/eventlog.h \
  /usr/local/include/lcm/lcm-cpp-impl.hpp \

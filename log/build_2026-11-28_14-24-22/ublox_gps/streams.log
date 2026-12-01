@@ -1,0 +1,139 @@
+[0.006s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/ublox/ublox_gps -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps
+[0.041s] -- The C compiler identification is GNU 11.4.0
+[0.076s] -- The CXX compiler identification is GNU 11.4.0
+[0.081s] -- Detecting C compiler ABI info
+[0.124s] -- Detecting C compiler ABI info - done
+[0.128s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.128s] -- Detecting C compile features
+[0.129s] -- Detecting C compile features - done
+[0.130s] -- Detecting CXX compiler ABI info
+[0.182s] -- Detecting CXX compiler ABI info - done
+[0.186s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.186s] -- Detecting CXX compile features
+[0.186s] -- Detecting CXX compile features - done
+[0.187s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.424s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.478s] -- Found asio: /usr/include  
+[0.478s] -- Found diagnostic_msgs: 4.9.2 (/opt/ros/humble/share/diagnostic_msgs/cmake)
+[0.499s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.501s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.507s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.514s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.522s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.544s] -- Found diagnostic_updater: 4.0.7 (/opt/ros/humble/share/diagnostic_updater/cmake)
+[0.566s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.568s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.621s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.638s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.666s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.671s] -- Looking for pthread.h
+[0.718s] -- Looking for pthread.h - found
+[0.718s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.762s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.762s] -- Found Threads: TRUE  
+[0.788s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.796s] -- Found rclcpp_components: 16.0.21 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.811s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.821s] -- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+[0.823s] -- Found ublox_msgs: 2.3.0 (/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/share/ublox_msgs/cmake)
+[0.899s] -- Found rtcm_msgs: 1.1.6 (/opt/ros/humble/share/rtcm_msgs/cmake)
+[0.992s] -- Configuring done
+[1.026s] -- Generating done
+[1.032s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps
+[1.041s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps' returned '0': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/ublox/ublox_gps -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps
+[1.042s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps -- -j20 -l20
+[1.084s] [ 22%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/gps.cpp.o[0m
+[1.085s] [ 22%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/adr_udr_product.cpp.o[0m
+[1.085s] [ 22%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/hpg_rov_product.cpp.o[0m
+[1.085s] [ 22%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/hpg_ref_product.cpp.o[0m
+[1.085s] [ 22%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/hp_pos_rec_product.cpp.o[0m
+[1.085s] [ 27%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/tim_product.cpp.o[0m
+[1.085s] [ 31%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/node.cpp.o[0m
+[1.085s] [ 36%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/gnss.cpp.o[0m
+[1.085s] [ 45%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/raw_data_product.cpp.o[0m
+[1.085s] [ 45%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/raw_data_pa.cpp.o[0m
+[1.085s] [ 54%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/ublox_firmware6.cpp.o[0m
+[1.085s] [ 54%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/ublox_firmware7.cpp.o[0m
+[1.085s] [ 59%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/ublox_firmware9.cpp.o[0m
+[1.085s] [ 63%] [32mBuilding C object CMakeFiles/ublox_gps.dir/src/mkgmtime.c.o[0m
+[1.085s] [ 68%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/ublox_firmware.cpp.o[0m
+[1.085s] [ 72%] [32mBuilding CXX object CMakeFiles/ublox_gps.dir/src/ublox_firmware8.cpp.o[0m
+[24.962s] [ 77%] [32m[1mLinking CXX shared library libublox_gps.so[0m
+[27.419s] [ 77%] Built target ublox_gps
+[27.434s] [ 81%] [32mBuilding CXX object CMakeFiles/ublox_gps_node.dir/src/node_main.cpp.o[0m
+[27.437s] [ 90%] [32mBuilding CXX object CMakeFiles/ublox_logger.dir/src/raw_data_pa.cpp.o[0m
+[27.437s] [ 90%] [32mBuilding CXX object CMakeFiles/ublox_logger.dir/src/logger_node_pa.cpp.o[0m
+[31.082s] [ 95%] [32m[1mLinking CXX executable ublox_gps_node[0m
+[31.964s] [ 95%] Built target ublox_gps_node
+[32.737s] [100%] [32m[1mLinking CXX executable ublox_logger[0m
+[33.072s] [100%] Built target ublox_logger
+[33.220s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps' returned '0': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps -- -j20 -l20
+[33.305s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps
+[33.311s] -- Install configuration: ""
+[33.311s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/lib/libublox_gps.so
+[33.329s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/lib/libublox_gps.so" to ""
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/lib/ublox_gps/ublox_gps_node
+[33.330s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/lib/ublox_gps/ublox_gps_node" to ""
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/lib/ublox_gps/ublox_logger
+[33.330s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/lib/ublox_gps/ublox_logger" to ""
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/mkgmtime.h
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/gps.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/component_interface.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/callback.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/rtcm.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/tim_product.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/fix_diagnostic.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/ublox_firmware.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/hpg_ref_product.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/hpg_rov_product.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/ublox_firmware9.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/worker.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/ublox_firmware7plus.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/ublox_firmware6.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/gnss.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/ublox_firmware8.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/node.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/raw_data_pa.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/fts_product.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/raw_data_product.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/hp_pos_rec_product.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/async_worker.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/adr_udr_product.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/utils.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/ublox_firmware7.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/include/ublox_gps/ublox_gps/ublox_topic_diagnostic.hpp
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/launch
+[33.330s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/launch/ublox_gps_node-composed-launch.py
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/launch/gps_ntrip_nodes-launch.py
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/launch/ublox_gps_rover_node-launch.py
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/launch/ublox_gps_base_node-launch.py
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/launch/ublox_gps_node-launch.py
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/launch/ublox_gps_node-composed-base_launch.py
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/config
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/config/zed_f9p.yaml
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/config/nmea.yaml
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/config/zed_base.yaml
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/config/zed_rover.yaml
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ament_index/resource_index/package_run_dependencies/ublox_gps
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ament_index/resource_index/parent_prefix_path/ublox_gps
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/environment/ament_prefix_path.sh
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/environment/ament_prefix_path.dsv
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/environment/path.sh
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/environment/path.dsv
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/local_setup.bash
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/local_setup.sh
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/local_setup.zsh
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/local_setup.dsv
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/package.dsv
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ament_index/resource_index/packages/ublox_gps
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ament_index/resource_index/rclcpp_components/ublox_gps
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/cmake/export_ublox_gpsExport.cmake
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/cmake/export_ublox_gpsExport-noconfig.cmake
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/cmake/ament_cmake_export_include_directories-extras.cmake
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/cmake/ament_cmake_export_targets-extras.cmake
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/cmake/ublox_gpsConfig.cmake
+[33.331s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/cmake/ublox_gpsConfig-version.cmake
+[33.332s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/ublox_gps/share/ublox_gps/package.xml
+[33.333s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps' returned '0': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs:/home/rhobtor/PHD/j8_control/J8_control/install/ublox_serialization:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/ublox_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/ublox_gps

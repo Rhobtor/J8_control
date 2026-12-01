@@ -34,7 +34,7 @@ impl rosidl_runtime_rs::Message for Graph {
     match msg_cow {
       std::borrow::Cow::Owned(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         nodes: geometry_msgs::msg::PoseArray::into_rmw_message(std::borrow::Cow::Owned(msg.nodes)).into_owned(),
-        edges: msg.edges.into(),
+        edges: msg.edges.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         nodes: geometry_msgs::msg::PoseArray::into_rmw_message(std::borrow::Cow::Borrowed(&msg.nodes)).into_owned(),
@@ -46,9 +46,7 @@ impl rosidl_runtime_rs::Message for Graph {
   fn from_rmw_message(msg: Self::RmwMsg) -> Self {
     Self {
       nodes: geometry_msgs::msg::PoseArray::from_rmw_message(msg.nodes),
-      edges: msg.edges
-          .into_iter()
-          .collect(),
+      edges: msg.edges.into(),
     }
   }
 }

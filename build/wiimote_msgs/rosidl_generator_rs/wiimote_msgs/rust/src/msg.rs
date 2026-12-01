@@ -549,7 +549,7 @@ impl rosidl_runtime_rs::Message for TimedSwitch {
       std::borrow::Cow::Owned(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         switch_mode: msg.switch_mode,
         num_cycles: msg.num_cycles,
-        pulse_pattern: msg.pulse_pattern.into(),
+        pulse_pattern: msg.pulse_pattern.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
       switch_mode: msg.switch_mode,
@@ -563,9 +563,7 @@ impl rosidl_runtime_rs::Message for TimedSwitch {
     Self {
       switch_mode: msg.switch_mode,
       num_cycles: msg.num_cycles,
-      pulse_pattern: msg.pulse_pattern
-          .into_iter()
-          .collect(),
+      pulse_pattern: msg.pulse_pattern.into(),
     }
   }
 }

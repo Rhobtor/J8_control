@@ -14,33 +14,28 @@ if(NOT _exported_typesupport_libraries STREQUAL "")
 
     if(NOT IS_ABSOLUTE "${_library}")
       # search for library target relative to this CMake file
-      unset(_hector_gazebo_plugins_exported_typesupport_library)
-      unset(_hector_gazebo_plugins_exported_typesupport_library CACHE)
+      set(_lib "NOTFOUND")
       find_library(
-        _hector_gazebo_plugins_exported_typesupport_library NAMES "${_library}"
+        _lib NAMES "${_library}"
         PATHS "${hector_gazebo_plugins_DIR}/../../../lib"
         NO_DEFAULT_PATH NO_CMAKE_FIND_ROOT_PATH
       )
 
-      if(NOT _hector_gazebo_plugins_exported_typesupport_library)
+      if(NOT _lib)
         # the library wasn't found
         message(FATAL_ERROR
           "Package 'hector_gazebo_plugins' exports the typesupport library '${_library}' which couldn't be found")
-      elseif(NOT IS_ABSOLUTE "${_hector_gazebo_plugins_exported_typesupport_library}")
+      elseif(NOT IS_ABSOLUTE "${_lib}")
         # the found library must be an absolute path
         message(FATAL_ERROR
-          "Package 'hector_gazebo_plugins' found the typesupport library '${_library}' at '${_hector_gazebo_plugins_exported_typesupport_library}' "
+          "Package 'hector_gazebo_plugins' found the typesupport library '${_library}' at '${_lib}' "
           "which is not an absolute path")
-      elseif(NOT EXISTS "${_hector_gazebo_plugins_exported_typesupport_library}")
+      elseif(NOT EXISTS "${_lib}")
         # the found library must exist
-        message(FATAL_ERROR
-          "Package 'hector_gazebo_plugins' found the typesupport library '${_hector_gazebo_plugins_exported_typesupport_library}' which doesn't exist")
+        message(FATAL_ERROR "Package 'hector_gazebo_plugins' found the typesupport library '${_lib}' which doesn't exist")
       else()
-        list(APPEND hector_gazebo_plugins_LIBRARIES${_suffix} ${_cfg} "${_hector_gazebo_plugins_exported_typesupport_library}")
+        list(APPEND hector_gazebo_plugins_LIBRARIES${_suffix} ${_cfg} "${_lib}")
       endif()
-
-      unset(_hector_gazebo_plugins_exported_typesupport_library)
-      unset(_hector_gazebo_plugins_exported_typesupport_library CACHE)
 
     else()
       if(NOT EXISTS "${_library}")

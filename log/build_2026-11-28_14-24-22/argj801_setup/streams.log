@@ -1,0 +1,52 @@
+[0.381s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argj801_setup -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup
+[1.064s] -- The C compiler identification is GNU 11.4.0
+[1.064s] -- The CXX compiler identification is GNU 11.4.0
+[1.064s] -- Detecting C compiler ABI info
+[1.064s] -- Detecting C compiler ABI info - done
+[1.064s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.064s] -- Detecting C compile features
+[1.065s] -- Detecting C compile features - done
+[1.065s] -- Detecting CXX compiler ABI info
+[1.065s] -- Detecting CXX compiler ABI info - done
+[1.065s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.065s] -- Detecting CXX compile features
+[1.065s] -- Detecting CXX compile features - done
+[1.065s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.065s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.077s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.166s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.167s] -- Added test 'lint_cmake' to check CMake code style
+[1.167s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.167s] -- Added test 'xmllint' to check XML markup files
+[1.168s] -- Configuring done
+[1.170s] -- Generating done
+[1.173s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup
+[1.187s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argj801_setup -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup
+[1.188s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup -- -j20 -l20
+[1.781s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup -- -j20 -l20
+[1.782s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup
+[2.156s] -- Install configuration: ""
+[2.156s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup//launch
+[2.156s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup//launch/README.md
+[2.156s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup//launch/__pycache__
+[2.156s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup//launch/__pycache__/J8_launch.cpython-310.pyc
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup//launch/J8_launch.py
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup//config
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup//config/README.md
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup//config/J8_params.yaml
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/ament_index/resource_index/package_run_dependencies/argj801_setup
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/ament_index/resource_index/parent_prefix_path/argj801_setup
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/environment/ament_prefix_path.sh
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/environment/ament_prefix_path.dsv
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/environment/path.sh
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/environment/path.dsv
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/local_setup.bash
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/local_setup.sh
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/local_setup.zsh
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/local_setup.dsv
+[2.157s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/package.dsv
+[2.158s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/ament_index/resource_index/packages/argj801_setup
+[2.158s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/cmake/argj801_setupConfig.cmake
+[2.158s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/cmake/argj801_setupConfig-version.cmake
+[2.158s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_setup/share/argj801_setup/package.xml
+[2.171s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/argj801_setup

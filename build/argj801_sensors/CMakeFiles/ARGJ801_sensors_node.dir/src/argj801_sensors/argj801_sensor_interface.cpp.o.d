@@ -165,6 +165,7 @@ CMakeFiles/ARGJ801_sensors_node.dir/src/argj801_sensors/argj801_sensor_interface
  /usr/include/c++/11/bits/basic_string.tcc \
  /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/argj801_sensors/argj801_sensors/src/argj801_lcm/include/argj801_lcm/LCM_interface.hpp \
  /usr/local/include/lcm/lcm-cpp.hpp /usr/local/include/lcm/lcm.h \
+ /usr/local/include/lcm/lcm_c_namespace.h \
  /usr/local/include/lcm/lcm_version.h /usr/local/include/lcm/lcm_export.h \
  /usr/local/include/lcm/eventlog.h /usr/include/c++/11/functional \
  /usr/include/c++/11/bits/std_function.h \

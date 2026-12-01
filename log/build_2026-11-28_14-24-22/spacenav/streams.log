@@ -1,0 +1,94 @@
+[0.013s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/spacenav': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/j8_joystick/spacenav -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/spacenav
+[0.279s] -- The C compiler identification is GNU 11.4.0
+[0.279s] -- The CXX compiler identification is GNU 11.4.0
+[0.280s] -- Detecting C compiler ABI info
+[0.288s] -- Detecting C compiler ABI info - done
+[0.302s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.302s] -- Detecting C compile features
+[0.309s] -- Detecting C compile features - done
+[0.311s] -- Detecting CXX compiler ABI info
+[0.489s] -- Detecting CXX compiler ABI info - done
+[0.503s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.503s] -- Detecting CXX compile features
+[0.503s] -- Detecting CXX compile features - done
+[0.507s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.680s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.972s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.053s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.055s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.080s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.100s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.164s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.246s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[2.300s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.304s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.538s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.626s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.774s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.809s] -- Looking for pthread.h
+[3.182s] -- Looking for pthread.h - found
+[3.182s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.437s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.440s] -- Found Threads: TRUE  
+[3.553s] -- Found rclcpp_components: 16.0.21 (/opt/ros/humble/share/rclcpp_components/cmake)
+[3.760s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[3.816s] -- Found SPNAV: /usr/lib/libspnav.so  
+[3.835s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.025s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.025s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/rhobtor/PHD/j8_control/J8_control/src/j8_joystick/spacenav/include>
+[4.025s] -- Configured cppcheck exclude dirs and/or files: 
+[4.032s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.032s] -- Configured cpplint exclude dirs and/or files: 
+[4.032s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.039s] -- Added test 'lint_cmake' to check CMake code style
+[4.039s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.041s] -- Added test 'uncrustify' to check C / C++ code style
+[4.041s] -- Configured uncrustify additional arguments: 
+[4.042s] -- Added test 'xmllint' to check XML markup files
+[4.047s] -- Configuring done
+[4.093s] -- Generating done
+[4.107s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/spacenav
+[4.156s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/spacenav' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/j8_joystick/spacenav -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/spacenav
+[4.157s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/spacenav': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/spacenav -- -j20 -l20
+[5.842s] [ 25%] [32mBuilding CXX object CMakeFiles/spacenav.dir/src/spacenav.cpp.o[0m
+[5.842s] [ 50%] [32mBuilding CXX object CMakeFiles/spacenav_node.dir/rclcpp_components/node_main_spacenav_node.cpp.o[0m
+[11.707s] [ 75%] [32m[1mLinking CXX executable spacenav_node[0m
+[12.174s] [ 75%] Built target spacenav_node
+[13.528s] [100%] [32m[1mLinking CXX shared library libspacenav.so[0m
+[13.755s] [100%] Built target spacenav
+[13.849s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/spacenav' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/spacenav -- -j20 -l20
+[13.851s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/spacenav': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/spacenav
+[15.402s] -- Install configuration: ""
+[15.403s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/lib/libspacenav.so
+[15.403s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/spacenav/lib/libspacenav.so" to ""
+[15.403s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/lib/spacenav/spacenav_node
+[15.403s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/spacenav/lib/spacenav/spacenav_node" to ""
+[15.403s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/include/spacenav
+[15.403s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/include/spacenav/spacenav
+[15.403s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/include/spacenav/spacenav/spacenav.hpp
+[15.403s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav//launch
+[15.404s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav//launch/classic-launch.py
+[15.404s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav//launch/static_deadband-launch.py
+[15.404s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav//launch/no_deadband-launch.py
+[15.405s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/lib/libspacenav.so
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/ament_index/resource_index/package_run_dependencies/spacenav
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/ament_index/resource_index/parent_prefix_path/spacenav
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/environment/ament_prefix_path.sh
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/environment/ament_prefix_path.dsv
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/environment/path.sh
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/environment/path.dsv
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/local_setup.bash
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/local_setup.sh
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/local_setup.zsh
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/local_setup.dsv
+[15.405s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/package.dsv
+[15.406s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/ament_index/resource_index/packages/spacenav
+[15.406s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/ament_index/resource_index/rclcpp_components/spacenav
+[15.406s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/cmake/export_spacenavExport.cmake
+[15.406s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/cmake/export_spacenavExport-noconfig.cmake
+[15.406s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/cmake/ament_cmake_export_targets-extras.cmake
+[15.406s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.406s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/cmake/spacenavConfig.cmake
+[15.406s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/cmake/spacenavConfig-version.cmake
+[15.406s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/spacenav/share/spacenav/package.xml
+[15.413s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/spacenav' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/spacenav

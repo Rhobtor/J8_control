@@ -480,7 +480,7 @@ impl rosidl_runtime_rs::Message for GetPossibleTransitions_Response {
   fn into_rmw_message(msg_cow: std::borrow::Cow<'_, Self>) -> std::borrow::Cow<'_, Self::RmwMsg> {
     match msg_cow {
       std::borrow::Cow::Owned(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
-        possible_transitions: msg.possible_transitions.into(),
+        possible_transitions: msg.possible_transitions.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         possible_transitions: msg.possible_transitions.as_slice().into(),
@@ -490,9 +490,7 @@ impl rosidl_runtime_rs::Message for GetPossibleTransitions_Response {
 
   fn from_rmw_message(msg: Self::RmwMsg) -> Self {
     Self {
-      possible_transitions: msg.possible_transitions
-          .into_iter()
-          .collect(),
+      possible_transitions: msg.possible_transitions.into(),
     }
   }
 }

@@ -2,7 +2,7 @@ circuit1:
   ros__parameters:
 
 
-    goal_points: [7.742,-23.721,0.0,]  # Coordenadas de la meta en Unity
+    goal_points: [54.338,-5.875,0.0,]  # Coordenadas de la meta en Unity
 
     republish_hz: 2.0      # frecuencia a la que re‑publica la meta activa
 

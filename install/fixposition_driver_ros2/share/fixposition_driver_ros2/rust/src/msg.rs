@@ -147,7 +147,7 @@ impl rosidl_runtime_rs::Message for Speed {
   fn into_rmw_message(msg_cow: std::borrow::Cow<'_, Self>) -> std::borrow::Cow<'_, Self::RmwMsg> {
     match msg_cow {
       std::borrow::Cow::Owned(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
-        speeds: msg.speeds.into(),
+        speeds: msg.speeds.as_slice().into(),
       }),
       std::borrow::Cow::Borrowed(msg) => std::borrow::Cow::Owned(Self::RmwMsg {
         speeds: msg.speeds.as_slice().into(),
@@ -157,9 +157,7 @@ impl rosidl_runtime_rs::Message for Speed {
 
   fn from_rmw_message(msg: Self::RmwMsg) -> Self {
     Self {
-      speeds: msg.speeds
-          .into_iter()
-          .collect(),
+      speeds: msg.speeds.into(),
     }
   }
 }

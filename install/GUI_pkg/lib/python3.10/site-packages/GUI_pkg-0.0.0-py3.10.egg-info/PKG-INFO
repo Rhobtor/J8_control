@@ -1,4 +1,4 @@
-Metadata-Version: 2.1
+Metadata-Version: 2.4
 Name: GUI_pkg
 Version: 0.0.0
 Summary: GUI Application with ROS2 Integration
@@ -8,3 +8,8 @@ License: License declaration
 Requires-Dist: setuptools
 Requires-Dist: rclpy
 Requires-Dist: PyQt5
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

@@ -1,0 +1,90 @@
+[0.030s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform
+[3.677s] [0mCMake Deprecation Warning at /usr/local/lib/lcm/cmake/lcmJavaTargets.cmake:3 (cmake_policy):
+[3.679s]   Compatibility with CMake < 2.8.12 will be removed from a future version of
+[3.679s]   CMake.
+[3.679s] 
+[3.679s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[3.679s]   CMake that the project does not need compatibility with older versions.
+[3.679s] Call Stack (most recent call first):
+[3.679s]   /usr/local/lib/lcm/cmake/lcmConfig.cmake:7 (include)
+[3.679s]   src/argj801_lcm/CMakeLists.txt:5 (find_package)
+[3.679s] 
+[3.679s] [0m
+[3.679s] -- The C compiler identification is GNU 11.4.0
+[3.679s] -- The CXX compiler identification is GNU 11.4.0
+[3.679s] -- Detecting C compiler ABI info
+[3.679s] -- Detecting C compiler ABI info - done
+[3.680s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.680s] -- Detecting C compile features
+[3.680s] -- Detecting C compile features - done
+[3.680s] -- Detecting CXX compiler ABI info
+[3.680s] -- Detecting CXX compiler ABI info - done
+[3.680s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.680s] -- Detecting CXX compile features
+[3.680s] -- Detecting CXX compile features - done
+[3.681s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.681s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.681s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[3.681s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.681s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.681s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.681s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.681s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.681s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.681s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.681s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.681s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.681s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.681s] -- Looking for pthread.h
+[3.681s] -- Looking for pthread.h - found
+[3.681s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.681s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.681s] -- Found Threads: TRUE  
+[3.682s] -- Found rclcpp_lifecycle: 16.0.21 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[3.682s] -- Found argj801_ctl_platform_interfaces: 0.0.0 (/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/share/argj801_ctl_platform_interfaces/cmake)
+[3.682s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[3.682s] -- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+[3.682s] -- Found self_test: 4.0.7 (/opt/ros/humble/share/self_test/cmake)
+[3.682s] -- Found diagnostic_updater: 4.0.7 (/opt/ros/humble/share/diagnostic_updater/cmake)
+[3.682s] -- Configuring done
+[3.682s] -- Generating done
+[3.682s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform
+[3.691s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform' returned '0': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argj801_ctl_platform/argj801_ctl_platform -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform
+[3.694s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform -- -j20 -l20
+[3.758s] [ 14%] [32mBuilding CXX object src/argj801_lcm/CMakeFiles/argj801_lcm.dir/src/LCM_interface.cpp.o[0m
+[6.190s] [ 28%] [32m[1mLinking CXX static library libargj801_lcm.a[0m
+[6.234s] [ 28%] Built target argj801_lcm
+[6.249s] [ 42%] [32mBuilding CXX object CMakeFiles/ARGJ801_ctl_platform.dir/src/main.cpp.o[0m
+[9.793s] [ 57%] [32mBuilding CXX object CMakeFiles/ARGJ801_ctl_platform.dir/src/argj801_ctl_platform/argj801_kinematic_model.cpp.o[0m
+[10.085s] [ 71%] [32mBuilding CXX object CMakeFiles/ARGJ801_ctl_platform.dir/src/arduino_interface/serial_arduino.cpp.o[0m
+[10.623s] [ 85%] [32mBuilding CXX object CMakeFiles/ARGJ801_ctl_platform.dir/src/argj801_ctl_platform/argj801_ctl_platform_node.cpp.o[0m
+[20.449s] [100%] [32m[1mLinking CXX executable ARGJ801_ctl_platform[0m
+[21.100s] [100%] Built target ARGJ801_ctl_platform
+[21.109s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform' returned '0': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform -- -j20 -l20
+[21.111s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform
+[21.117s] -- Install configuration: ""
+[21.117s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/lib/argj801_ctl_platform/ARGJ801_ctl_platform
+[21.122s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/lib/argj801_ctl_platform/ARGJ801_ctl_platform" to ""
+[21.122s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform//launch
+[21.122s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform//launch/argj801_ctl_platform_launch.py
+[21.122s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform//config
+[21.122s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform//config/params.yaml
+[21.124s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/ament_index/resource_index/package_run_dependencies/argj801_ctl_platform
+[21.124s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/ament_index/resource_index/parent_prefix_path/argj801_ctl_platform
+[21.124s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/environment/ament_prefix_path.sh
+[21.124s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/environment/ament_prefix_path.dsv
+[21.124s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/environment/path.sh
+[21.124s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/environment/path.dsv
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/local_setup.bash
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/local_setup.sh
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/local_setup.zsh
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/local_setup.dsv
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/package.dsv
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/ament_index/resource_index/packages/argj801_ctl_platform
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/cmake/argj801_ctl_platformConfig.cmake
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/cmake/argj801_ctl_platformConfig-version.cmake
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_ctl_platform/package.xml
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_lcm//config
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_lcm//config/argj801_lcm_config_sensors.yaml
+[21.125s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform/share/argj801_lcm//config/argj801_lcm_config_platform.yaml
+[21.125s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform' returned '0': AMENT_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rhobtor/PHD/j8_control/J8_control/install/argj801_ctl_platform_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/argj801_ctl_platform

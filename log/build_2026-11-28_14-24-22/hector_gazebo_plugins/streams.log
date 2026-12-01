@@ -1,0 +1,400 @@
+[0.591s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/hector_gazebo -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins
+[1.060s] -- The C compiler identification is GNU 11.4.0
+[1.060s] -- The CXX compiler identification is GNU 11.4.0
+[1.060s] -- Detecting C compiler ABI info
+[1.060s] -- Detecting C compiler ABI info - done
+[1.060s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.060s] -- Detecting C compile features
+[1.060s] -- Detecting C compile features - done
+[1.060s] -- Detecting CXX compiler ABI info
+[1.060s] -- Detecting CXX compiler ABI info - done
+[1.060s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.060s] -- Detecting CXX compile features
+[1.060s] -- Detecting CXX compile features - done
+[1.060s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.240s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.386s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[1.428s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.432s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.440s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.452s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.465s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.536s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.552s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.560s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.693s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.828s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.884s] -- Looking for pthread.h
+[3.078s] -- Looking for pthread.h - found
+[3.080s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.310s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.317s] -- Found Threads: TRUE  
+[3.738s] -- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+[3.847s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[3.877s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[3.891s] -- Checking for module 'bullet>=2.82'
+[3.959s] --   Found bullet, version 3.05
+[4.318s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[4.514s] -- Found assimp: /usr/include (found version "5.2.0") 
+[4.555s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[4.648s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[4.705s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[4.710s] -- Looking for ignition-math6 -- found version 6.17.0
+[4.720s] -- Searching for dependencies of ignition-math6
+[4.720s] -- Looking for OGRE...
+[4.720s] -- OGRE_PREFIX_WATCH changed.
+[4.725s] -- Checking for module 'OGRE'
+[4.774s] --   Found OGRE, version 1.9.0
+[4.909s] -- Found Ogre Ghadamon (1.9.0)
+[4.975s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[5.014s] -- Looking for OGRE_Paging...
+[5.044s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[5.044s] -- Looking for OGRE_Terrain...
+[5.075s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[5.075s] -- Looking for OGRE_Property...
+[5.093s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[5.093s] -- Looking for OGRE_RTShaderSystem...
+[5.140s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[5.140s] -- Looking for OGRE_Volume...
+[5.180s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[5.180s] -- Looking for OGRE_Overlay...
+[5.217s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[5.564s] -- Looking for ignition-math6 -- found version 6.17.0
+[5.573s] -- Looking for ignition-transport8 -- found version 8.2.1
+[5.575s] -- Searching for dependencies of ignition-transport8
+[5.612s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[5.639s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[5.648s] -- Checking for module 'libzmq >= 4'
+[5.680s] --   Found libzmq , version 4.3.4
+[5.786s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[5.797s] -- Checking for module 'uuid'
+[5.826s] --   Found uuid, version 2.37.2
+[5.915s] -- Found UUID: TRUE  
+[5.918s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[5.920s] -- Searching for dependencies of ignition-msgs5
+[5.956s] -- Looking for ignition-math6 -- found version 6.17.0
+[5.970s] -- Checking for module 'tinyxml2'
+[5.995s] --   Found tinyxml2, version 9.0.0
+[6.051s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[6.053s] -- Looking for ignition-common3 -- found version 3.14.0
+[6.053s] -- Searching for dependencies of ignition-common3
+[6.055s] -- Looking for dlfcn.h - found
+[6.062s] -- Looking for libdl - found
+[6.063s] -- Found DL: TRUE  
+[6.087s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[6.087s] -- Searching for <ignition-common3> component [graphics]
+[6.093s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[6.093s] -- Searching for dependencies of ignition-common3-graphics
+[6.093s] -- Looking for ignition-math6 -- found version 6.17.0
+[6.100s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[6.100s] -- Searching for dependencies of ignition-fuel_tools4
+[6.300s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[6.322s] -- Checking for module 'jsoncpp'
+[6.371s] --   Found jsoncpp, version 1.9.5
+[6.481s] -- Found JSONCPP: TRUE  
+[6.500s] -- Checking for module 'libzip'
+[6.532s] --   Found libzip, version 1.7.3
+[6.646s] -- Found ZIP: TRUE  
+[6.658s] -- Looking for ignition-common3 -- found version 3.14.0
+[6.661s] -- Looking for ignition-math6 -- found version 6.17.0
+[6.668s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[6.670s] -- Gazebo version: 11.10
+[6.670s] -- Checking for module 'tbb'
+[6.716s] --   Found tbb, version 2021.5.0
+[6.939s] -- Found geographic_msgs: 1.0.6 (/opt/ros/humble/share/geographic_msgs/cmake)
+[7.527s] -- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+[7.621s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[7.695s] -- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+[7.741s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[9.175s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[10.212s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[10.706s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.743s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[10.746s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[10.827s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[10.828s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[10.828s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[10.828s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[10.878s] -- Found PythonExtra: .so  
+[11.382s] -- Configuring done
+[11.532s] -- Generating done
+[11.570s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins
+[11.611s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/hector_gazebo -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins
+[11.614s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins -- -j20 -l20
+[15.519s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[15.519s] [  2%] Built target hector_gazebo_plugins__rs
+[15.519s] [  4%] [32mBuilding CXX object CMakeFiles/hector_gazebo_ros_sonar.dir/src/gazebo_ros_sonar.cpp.o[0m
+[26.878s] [  6%] [32m[1mLinking CXX shared library libhector_gazebo_ros_sonar.so[0m
+[29.710s] [  6%] Built target hector_gazebo_ros_sonar
+[29.727s] [  8%] [32mBuilding CXX object CMakeFiles/hector_gazebo_ros_magnetic.dir/src/gazebo_ros_magnetic.cpp.o[0m
+[39.662s] [ 10%] [32m[1mLinking CXX shared library libhector_gazebo_ros_magnetic.so[0m
+[40.114s] [ 10%] Built target hector_gazebo_ros_magnetic
+[40.138s] [ 12%] [32mBuilding CXX object CMakeFiles/hector_gazebo_reset_plugin.dir/src/reset_plugin.cpp.o[0m
+[45.972s] [ 14%] [32m[1mLinking CXX shared library libhector_gazebo_reset_plugin.so[0m
+[46.262s] [ 14%] Built target hector_gazebo_reset_plugin
+[46.284s] [ 14%] Built target ament_cmake_python_copy_hector_gazebo_plugins
+[46.300s] [ 16%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[46.545s] [ 16%] Built target hector_gazebo_plugins__cpp
+[46.703s] running egg_info
+[46.714s] creating hector_gazebo_plugins.egg-info
+[46.714s] writing hector_gazebo_plugins.egg-info/PKG-INFO
+[46.714s] writing dependency_links to hector_gazebo_plugins.egg-info/dependency_links.txt
+[46.714s] writing top-level names to hector_gazebo_plugins.egg-info/top_level.txt
+[46.714s] writing manifest file 'hector_gazebo_plugins.egg-info/SOURCES.txt'
+[46.747s] reading manifest file 'hector_gazebo_plugins.egg-info/SOURCES.txt'
+[46.747s] writing manifest file 'hector_gazebo_plugins.egg-info/SOURCES.txt'
+[46.767s] [ 16%] Built target ament_cmake_python_build_hector_gazebo_plugins_egg
+[46.776s] [ 18%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[46.952s] [ 20%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hector_gazebo_plugins/srv/set_bias__type_support.cpp.o[0m
+[47.124s] [ 22%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hector_gazebo_plugins/srv/set_reference_geo_pose__type_support.cpp.o[0m
+[47.427s] [ 24%] [32m[1mLinking CXX shared library libhector_gazebo_plugins__rosidl_typesupport_cpp.so[0m
+[47.462s] [ 24%] Built target hector_gazebo_plugins__rosidl_typesupport_cpp
+[47.472s] [ 26%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[47.666s] [ 28%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hector_gazebo_plugins/srv/detail/set_bias__type_support.cpp.o[0m
+[47.886s] [ 30%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__type_support.cpp.o[0m
+[48.105s] [ 32%] [32m[1mLinking CXX shared library libhector_gazebo_plugins__rosidl_typesupport_introspection_cpp.so[0m
+[48.148s] [ 32%] Built target hector_gazebo_plugins__rosidl_typesupport_introspection_cpp
+[48.164s] [ 34%] [32mBuilding CXX object CMakeFiles/hector_gazebo_ros_gps.dir/src/gazebo_ros_gps.cpp.o[0m
+[59.467s] [ 36%] [32m[1mLinking CXX shared library libhector_gazebo_ros_gps.so[0m
+[60.229s] [ 36%] Built target hector_gazebo_ros_gps
+[60.242s] [ 40%] [34m[1mGenerating C code for ROS interfaces[0m
+[60.242s] [ 40%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[60.249s] [ 42%] [32mBuilding CXX object CMakeFiles/hector_gazebo_ros_imu.dir/src/gazebo_ros_imu.cpp.o[0m
+[60.567s] [ 44%] [32mBuilding C object CMakeFiles/hector_gazebo_plugins__rosidl_generator_c.dir/rosidl_generator_c/hector_gazebo_plugins/srv/detail/set_bias__functions.c.o[0m
+[60.568s] [ 46%] [32mBuilding C object CMakeFiles/hector_gazebo_plugins__rosidl_generator_c.dir/rosidl_generator_c/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__functions.c.o[0m
+[60.587s] [ 48%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hector_gazebo_plugins/srv/detail/dds_fastrtps/set_reference_geo_pose__type_support.cpp.o[0m
+[60.589s] [ 50%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hector_gazebo_plugins/srv/detail/dds_fastrtps/set_bias__type_support.cpp.o[0m
+[60.676s] [ 52%] [32m[1mLinking C shared library libhector_gazebo_plugins__rosidl_generator_c.so[0m
+[60.723s] [ 52%] Built target hector_gazebo_plugins__rosidl_generator_c
+[60.735s] [ 56%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[60.735s] [ 56%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[60.737s] [ 58%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[61.006s] [ 60%] [32m[1mLinking CXX shared library libhector_gazebo_plugins__rosidl_typesupport_fastrtps_cpp.so[0m
+[61.019s] [ 62%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_c.dir/rosidl_typesupport_c/hector_gazebo_plugins/srv/set_bias__type_support.cpp.o[0m
+[61.019s] [ 64%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_c.dir/rosidl_typesupport_c/hector_gazebo_plugins/srv/set_reference_geo_pose__type_support.cpp.o[0m
+[61.059s] [ 66%] [32m[1mLinking CXX shared library libhector_gazebo_plugins__rosidl_typesupport_c.so[0m
+[61.077s] [ 70%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__type_support_c.cpp.o[0m
+[61.077s] [ 70%] [32mBuilding CXX object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hector_gazebo_plugins/srv/detail/set_bias__type_support_c.cpp.o[0m
+[61.113s] [ 70%] Built target hector_gazebo_plugins__rosidl_typesupport_c
+[61.124s] [ 74%] [32mBuilding C object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hector_gazebo_plugins/srv/detail/set_bias__type_support.c.o[0m
+[61.124s] [ 74%] [32mBuilding C object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__type_support.c.o[0m
+[61.152s] [ 74%] Built target hector_gazebo_plugins__rosidl_typesupport_fastrtps_cpp
+[61.211s] [ 76%] [32m[1mLinking C shared library libhector_gazebo_plugins__rosidl_typesupport_introspection_c.so[0m
+[61.247s] [ 76%] Built target hector_gazebo_plugins__rosidl_typesupport_introspection_c
+[61.437s] [ 78%] [32m[1mLinking CXX shared library libhector_gazebo_plugins__rosidl_typesupport_fastrtps_c.so[0m
+[61.546s] [ 78%] Built target hector_gazebo_plugins__rosidl_typesupport_fastrtps_c
+[61.572s] [ 78%] Built target hector_gazebo_plugins
+[61.600s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[61.970s] [ 80%] Built target hector_gazebo_plugins__py
+[61.998s] [ 82%] [32mBuilding C object CMakeFiles/hector_gazebo_plugins__rosidl_generator_py.dir/rosidl_generator_py/hector_gazebo_plugins/srv/_set_bias_s.c.o[0m
+[62.001s] [ 84%] [32mBuilding C object CMakeFiles/hector_gazebo_plugins__rosidl_generator_py.dir/rosidl_generator_py/hector_gazebo_plugins/srv/_set_reference_geo_pose_s.c.o[0m
+[62.117s] [ 86%] [32m[1mLinking C shared library rosidl_generator_py/hector_gazebo_plugins/libhector_gazebo_plugins__rosidl_generator_py.so[0m
+[62.167s] [ 86%] Built target hector_gazebo_plugins__rosidl_generator_py
+[62.195s] [ 88%] [32mBuilding C object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/hector_gazebo_plugins/_hector_gazebo_plugins_s.ep.rosidl_typesupport_c.c.o[0m
+[62.203s] [ 90%] [32mBuilding C object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/hector_gazebo_plugins/_hector_gazebo_plugins_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[62.203s] [ 92%] [32mBuilding C object CMakeFiles/hector_gazebo_plugins__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/hector_gazebo_plugins/_hector_gazebo_plugins_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[62.287s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[62.318s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[62.321s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[62.344s] [ 98%] Built target hector_gazebo_plugins__rosidl_typesupport_fastrtps_c__pyext
+[62.369s] [ 98%] Built target hector_gazebo_plugins__rosidl_typesupport_introspection_c__pyext
+[62.371s] [ 98%] Built target hector_gazebo_plugins__rosidl_typesupport_c__pyext
+[72.345s] [100%] [32m[1mLinking CXX shared library libhector_gazebo_ros_imu.so[0m
+[73.656s] [100%] Built target hector_gazebo_ros_imu
+[73.674s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins -- -j20 -l20
+[73.685s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins
+[73.698s] -- Install configuration: ""
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/ament_index/resource_index/rosidl_interfaces/hector_gazebo_plugins
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/set_reference_geo_pose.h
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__functions.c
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__struct.h
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__functions.h
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__type_support.h
+[73.698s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__type_support.h
+[73.699s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__functions.h
+[73.702s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__struct.h
+[73.702s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__functions.c
+[73.702s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/set_bias.h
+[73.702s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg
+[73.702s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg/rosidl_generator_c__visibility_control.h
+[73.702s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/environment/library_path.sh
+[73.702s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/environment/library_path.dsv
+[73.702s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_generator_c.so
+[73.702s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_generator_c.so" to ""
+[73.702s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins
+[73.703s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv
+[73.703s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__rosidl_typesupport_fastrtps_c.h
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__rosidl_typesupport_fastrtps_c.h
+[73.703s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_fastrtps_c.so
+[73.703s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_fastrtps_c.so" to ""
+[73.703s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins
+[73.703s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/set_reference_geo_pose.hpp
+[73.703s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__type_support.hpp
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__struct.hpp
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__builder.hpp
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__traits.hpp
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__type_support.hpp
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__builder.hpp
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__struct.hpp
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__traits.hpp
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/set_bias.hpp
+[73.703s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg
+[73.703s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg/rosidl_generator_cpp__visibility_control.hpp
+[73.704s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins
+[73.704s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv
+[73.704s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail
+[73.704s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/dds_fastrtps
+[73.708s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__rosidl_typesupport_fastrtps_cpp.hpp
+[73.708s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[73.708s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg
+[73.708s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[73.708s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_fastrtps_cpp.so
+[73.708s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_fastrtps_cpp.so" to ""
+[73.708s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins
+[73.708s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv
+[73.708s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail
+[73.708s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__rosidl_typesupport_introspection_c.h
+[73.708s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__type_support.c
+[73.712s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__rosidl_typesupport_introspection_c.h
+[73.712s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__type_support.c
+[73.712s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg
+[73.712s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[73.712s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_introspection_c.so
+[73.712s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_introspection_c.so" to ""
+[73.712s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_c.so
+[73.712s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_c.so" to ""
+[73.712s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins
+[73.713s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv
+[73.713s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail
+[73.713s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__rosidl_typesupport_introspection_cpp.hpp
+[73.713s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__rosidl_typesupport_introspection_cpp.hpp
+[73.713s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_bias__type_support.cpp
+[73.713s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/hector_gazebo_plugins/hector_gazebo_plugins/srv/detail/set_reference_geo_pose__type_support.cpp
+[73.713s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_introspection_cpp.so
+[73.713s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_introspection_cpp.so" to ""
+[73.713s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_cpp.so
+[73.713s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_typesupport_cpp.so" to ""
+[73.713s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/environment/pythonpath.sh
+[73.713s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/environment/pythonpath.dsv
+[73.713s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins-0.5.4-py3.10.egg-info
+[73.717s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins-0.5.4-py3.10.egg-info/dependency_links.txt
+[73.717s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins-0.5.4-py3.10.egg-info/top_level.txt
+[73.717s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins-0.5.4-py3.10.egg-info/PKG-INFO
+[73.717s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins-0.5.4-py3.10.egg-info/SOURCES.txt
+[73.717s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins
+[73.717s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[73.717s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/__init__.py
+[73.717s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[73.717s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/_hector_gazebo_plugins_s.ep.rosidl_typesupport_introspection_c.c
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv/__init__.py
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv/_set_reference_geo_pose_s.c
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv/_set_bias.py
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv/_set_reference_geo_pose.py
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv/_set_bias_s.c
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/libhector_gazebo_plugins__rosidl_generator_py.so
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/_hector_gazebo_plugins_s.ep.rosidl_typesupport_c.c
+[73.718s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/_hector_gazebo_plugins_s.ep.rosidl_typesupport_fastrtps_c.c
+[73.763s] Listing '/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins'...
+[73.763s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/__init__.py'...
+[73.763s] Listing '/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv'...
+[73.763s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv/__init__.py'...
+[73.763s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv/_set_bias.py'...
+[73.763s] Compiling '/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/srv/_set_reference_geo_pose.py'...
+[73.770s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[73.770s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[73.770s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[73.770s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[73.771s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[73.771s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/local/lib/python3.10/dist-packages/hector_gazebo_plugins/hector_gazebo_plugins_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[73.771s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_generator_py.so
+[73.771s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_plugins__rosidl_generator_py.so" to ""
+[73.771s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/rust
+[73.771s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/rust/build.rs
+[73.771s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/rust/src
+[73.771s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/rust/src/srv.rs
+[73.771s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/rust/src/srv
+[73.771s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/rust/src/srv/rmw.rs
+[73.772s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/rust/src/lib.rs
+[73.772s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/rust/Cargo.toml
+[73.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/srv/SetBias.idl
+[73.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/srv/SetReferenceGeoPose.idl
+[73.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/srv/SetBias.srv
+[73.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/srv/SetBias_Request.msg
+[73.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/srv/SetBias_Response.msg
+[73.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/srv/SetReferenceGeoPose.srv
+[73.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/srv/SetReferenceGeoPose_Request.msg
+[73.775s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/srv/SetReferenceGeoPose_Response.msg
+[73.776s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/gazebo_ros_imu.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/gazebo_ros_force_based_move.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/gazebo_ros_magnetic.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/reset_plugin.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/update_timer.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/diffdrive_plugin_6w.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/sensor_model.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/gazebo_ros_sonar.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/diffdrive_plugin_multi_wheel.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/servo_plugin.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/gnss_config.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/include/gazebo_ros_gps.h
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_reset_plugin.so
+[73.776s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_reset_plugin.so" to ""
+[73.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_ros_imu.so
+[73.781s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_ros_imu.so" to ""
+[73.781s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_ros_magnetic.so
+[73.785s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_ros_magnetic.so" to ""
+[73.785s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_ros_gps.so
+[73.790s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_ros_gps.so" to ""
+[73.791s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_ros_sonar.so
+[73.793s] -- Set runtime path of "/home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/lib/libhector_gazebo_ros_sonar.so" to ""
+[73.793s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/ament_index/resource_index/package_run_dependencies/hector_gazebo_plugins
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/ament_index/resource_index/parent_prefix_path/hector_gazebo_plugins
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/environment/ament_prefix_path.sh
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/environment/ament_prefix_path.dsv
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/environment/path.sh
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/environment/path.dsv
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/local_setup.bash
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/local_setup.sh
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/local_setup.zsh
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/local_setup.dsv
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/package.dsv
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/ament_index/resource_index/packages/hector_gazebo_plugins
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/export_hector_gazebo_plugins__rosidl_generator_cExport.cmake
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/export_hector_gazebo_plugins__rosidl_generator_cExport-noconfig.cmake
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/export_hector_gazebo_plugins__rosidl_typesupport_fastrtps_cExport.cmake
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/export_hector_gazebo_plugins__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/export_hector_gazebo_plugins__rosidl_generator_cppExport.cmake
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/export_hector_gazebo_plugins__rosidl_typesupport_fastrtps_cppExport.cmake
+[73.795s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/export_hector_gazebo_plugins__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[73.796s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_plugins__rosidl_typesupport_introspection_cExport.cmake
+[73.796s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_plugins__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[73.796s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_plugins__rosidl_typesupport_cExport.cmake
+[73.796s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_plugins__rosidl_typesupport_cExport-noconfig.cmake
+[73.796s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_plugins__rosidl_typesupport_introspection_cppExport.cmake
+[73.796s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_plugins__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[73.796s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_plugins__rosidl_typesupport_cppExport.cmake
+[73.796s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_plugins__rosidl_typesupport_cppExport-noconfig.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/export_hector_gazebo_plugins__rosidl_generator_pyExport.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/export_hector_gazebo_plugins__rosidl_generator_pyExport-noconfig.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/rosidl_cmake-extras.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/ament_cmake_export_dependencies-extras.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/ament_cmake_export_include_directories-extras.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/ament_cmake_export_libraries-extras.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/ament_cmake_export_targets-extras.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_pluginsConfig.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/cmake/hector_gazebo_pluginsConfig-version.cmake
+[73.797s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/hector_gazebo_plugins/share/hector_gazebo_plugins/package.xml
+[73.803s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/hector_gazebo_plugins

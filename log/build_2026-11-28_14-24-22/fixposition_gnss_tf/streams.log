@@ -1,0 +1,31 @@
+[0.040s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/Fixposition_driver_pkg/fixposition_gnss_tf-main -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf
+[1.063s] -- The CXX compiler identification is GNU 11.4.0
+[1.063s] -- Detecting CXX compiler ABI info
+[1.063s] -- Detecting CXX compiler ABI info - done
+[1.064s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.064s] -- Detecting CXX compile features
+[1.064s] -- Detecting CXX compile features - done
+[1.064s] -- Configuring done
+[1.064s] -- Generating done
+[1.064s] -- Build files have been written to: /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf
+[1.084s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rhobtor/PHD/j8_control/J8_control/src/argo_drivers_pkgs/Fixposition_driver_pkg/fixposition_gnss_tf-main -DCMAKE_INSTALL_PREFIX=/home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf
+[1.086s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf -- -j20 -l20
+[1.196s] [ 50%] [32mBuilding CXX object CMakeFiles/fixposition_gnss_tf.dir/src/gnss_tf.cpp.o[0m
+[2.585s] [100%] [32m[1mLinking CXX shared library libfixposition_gnss_tf.so[0m
+[2.672s] [100%] Built target fixposition_gnss_tf
+[2.708s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf -- -j20 -l20
+[2.709s] Invoking command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf
+[6.776s] -- Install configuration: "Release"
+[6.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/./include
+[6.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/./include/fixposition_gnss_tf
+[6.776s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/./include/fixposition_gnss_tf/gnss_tf.hpp
+[6.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/libfixposition_gnss_tf.so
+[6.777s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/libfixposition_gnss_tf.so
+[6.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/cmake/fixposition_gnss_tf/fixposition_gnss_tf-targets.cmake
+[6.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/cmake/fixposition_gnss_tf/fixposition_gnss_tf-targets-release.cmake
+[6.777s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/include/fixposition_gnss_tf
+[6.777s] -- Up-to-date: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/include/fixposition_gnss_tf/gnss_tf.hpp
+[6.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/share/fixposition_gnss_tf/package.xml
+[6.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/cmake/fixposition_gnss_tf/fixposition_gnss_tf-config.cmake
+[6.777s] -- Installing: /home/rhobtor/PHD/j8_control/J8_control/install/fixposition_gnss_tf/lib/cmake/fixposition_gnss_tf/fixposition_gnss_tf-config-version.cmake
+[6.796s] Invoked command in '/home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rhobtor/PHD/j8_control/J8_control/build/fixposition_gnss_tf
