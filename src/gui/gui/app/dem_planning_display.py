@@ -14,7 +14,7 @@ class DemPlanningDisplay:
 
     def receive_state(self, state: str, error: str = '') -> None:
         self.state = state
-        self.error = error if state == 'FAILED' else ''
+        self.error = error if state in ('FAILED', 'PROVISIONAL') else ''
 
     def receive_path(self, point_count: int) -> None:
         self.point_count = point_count
@@ -24,6 +24,8 @@ class DemPlanningDisplay:
             return 'DEM: calculando ruta…', '#8a5a00'
         if self.state == 'REACHED':
             return 'DEM: objetivo alcanzado (1 m)', '#187a37'
+        if self.state == 'PROVISIONAL':
+            return 'DEM: intención provisional, ruta no validada', '#8a5a00'
         if self.state == 'FAILED':
             location = 'destino' if 'goal' in self.error else 'ruta'
             for marker, reason in (

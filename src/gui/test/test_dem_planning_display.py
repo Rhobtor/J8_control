@@ -33,6 +33,14 @@ def test_empty_or_delayed_path_does_not_hide_failure():
         assert display.error == 'No admissible approach'
 
 
+def test_provisional_intention_does_not_display_old_route_as_ready():
+    display = DemPlanningDisplay('READY', 90)
+    display.receive_state('PROVISIONAL', 'No admissible approach')
+    display.receive_path(90)
+    assert display.status() == ('DEM: intención provisional, ruta no validada', '#8a5a00')
+    assert display.error == 'No admissible approach'
+
+
 def test_new_goal_resets_route_count_and_error():
     display = DemPlanningDisplay('FAILED', 90, 'Old failure')
     display.planning()
